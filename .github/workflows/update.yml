@@ -1,0 +1,51 @@
+
+name: Update fish prices
+
+
+
+on:
+
+  schedule:
+
+    - cron: "15 */6 * * *"
+
+  workflow_dispatch:
+
+
+
+permissions:
+
+  contents: write
+
+
+
+jobs:
+
+  update:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Fetch prices and build page
+
+        run: cargo run --release -- --once --force
+
+      - name: Commit changes
+
+        run: |
+
+          git config user.name "fish-bot"
+
+          git config user.email "fish-bot@users.noreply.github.com"
+
+          git add -A
+
+          git diff --cached --quiet || (git commit -m "Update prices" && git push)
+
