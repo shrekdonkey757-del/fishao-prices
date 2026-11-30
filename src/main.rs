@@ -620,11 +620,11 @@ fn build_rows(store: &Store) -> Vec<Row> {
 
                     .unwrap_or_else(|| format!("Fish #{id}")),
 
-                min: fi.and_then(|f| f.min).unwrap_or(p.min),
+                min: p.min,
 
-                avg: fi.and_then(|f| f.avg),
+                avg: None,
 
-                max: fi.and_then(|f| f.max).unwrap_or(p.max),
+                max: p.max,
 
                 latest: p.last_price,
 

@@ -39,13 +39,13 @@ th{cursor:pointer;position:sticky;top:0;background:var(--bg);user-select:none}
 
 <h1>Fishao Market Prices</h1>
 
-<div class="sub">Updated __UPDATED__ &middot; <span id="count"></span> &middot; Today in green = top quarter of the fish's range, red = bottom quarter</div>
+<div class="sub">Updated __UPDATED__ &middot; <span id="count"></span> &middot; Min/Max = lowest/highest seen since tracking began. Today: green = near its high, red = near its low</div>
 
 <input id="q" placeholder="Search fish..." autofocus>
 
 <div class="wrap"><table><thead><tr>
 
-<th data-k="name">Fish</th><th data-k="min">Min</th><th data-k="avg">Avg</th><th data-k="max">Max</th><th data-k="latest">Today</th><th data-k="shiny">Shiny</th>
+<th data-k="name">Fish</th><th data-k="min">Min</th><th data-k="max">Max</th><th data-k="latest">Today</th><th data-k="shiny">Shiny</th>
 
 </tr></thead><tbody id="rows"></tbody></table></div>
 
@@ -91,9 +91,7 @@ function render() {
 
     const idTag = f.name.includes("#" + f.id) ? "" : ' <span class="id">#' + f.id + '</span>';
 
-    return "<tr><td>" + esc(f.name) + idTag + "</td><td>" + f.min + "</td><td>" +
-
-      (f.avg == null ? "-" : f.avg) + "</td><td>" + f.max +
+    return "<tr><td>" + esc(f.name) + idTag + "</td><td>" + f.min + "</td><td>" + f.max +
 
       '</td><td class="' + cls + '">' + f.latest + "</td><td>" + f.shiny + "</td></tr>";
 
