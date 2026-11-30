@@ -1,0 +1,104 @@
+Last updated: 2026-11-30
+
+Fish                                  Min        Max     Latest
+---------------------------------------------------------------
+African Arowana                        42         42         42
+Amur Pike                             141        141        141
+Angler Monkfish                       513        513        513
+Aspidorhynchus                        144        144        144
+Atlantic Herring                        5          5          5
+Australian Barracuda                  160        160        160
+Austrolebias Adloffi                   18         18         18
+Barbel                                 46         46         46
+Betta Brownorum                         6          6          6
+Birdbeak Dogfish                      152        152        152
+Black Diamond Cichlid                 519        519        519
+Blackbar Soldierfish                   53         53         53
+Blackfin Pearlfish                     16         16         16
+Blue Panchax                           19         19         19
+Bluestripe Pipefish                    35         35         35
+Bridled Leatherjacket                 135        135        135
+Bullet Tuna                            38         38         38
+Checkerboard Wrasse                   508        508        508
+Cheirolepis                           144        144        144
+Chinese Sturgeon                      304        304        304
+Coelacanth                            524        524        524
+Common Dace                             5          5          5
+Common Octopus                        262        262        262
+Common Rudd                             5          5          5
+Coral Hind                             14         14         14
+Crocodile-tooth Pipefish              106        106        106
+Dab                                    13         13         13
+Dogfish Shark                         305        305        305
+Elongate Tigerfish                     66         66         66
+Emperor Angelfish                      52         52         52
+European Chub                          48         48         48
+European Conger                       523        523        523
+European Perch                          4          4          4
+Fantail Filefish                       47         47         47
+Fourhorned Sculpin                     41         41         41
+French Grunt                           49         49         49
+Freshwater Drum                        65         65         65
+Giant Freshwater Stingray             413        413        413
+Golden Arowana                        107        107        107
+Golden Cave Catfish                   395        395        395
+Golden Pike                           497        497        497
+Grammonus Yunokawai                   467        467        467
+Greater Blue-ringed Octopus            52         52         52
+Green Arowana                         129        129        129
+Hairy Pufferfish                       20         20         20
+Hucho Taimen                          137        137        137
+Ischnacanthus                         153        153        153
+Jack Dempsey                          134        134        134
+Kuhli Loach                           119        119        119
+Leedsichthys                          511        511        511
+Leopard Moray                         132        132        132
+Lionhead Goldfish                     380        380        380
+Livingston's Cichlid                   21         21         21
+Marcusenius Furcidens                 498        498        498
+Mexican Hogfish                        43         43         43
+Midas Cichlid                         126        126        126
+Nassau Grouper                         47         47         47
+Neon Tetra                              6          6          6
+Nile Perch                            228        228        228
+Olive Flounder                         17         17         17
+Orange-Banded Pipefish                434        434        434
+Orange-spotted Snakehead              117        117        117
+Pacific Bluefin Tuna                  519        519        519
+Payara                                477        477        477
+Peacock Bass                           38         38         38
+Pennant Coralfish                      36         36         36
+Peppermint Angelfish                  396        396        396
+Picasso Triggerfish                    52         52         52
+Pickhandle Barracuda                  149        149        149
+Pumpkinseed Sunfish                    19         19         19
+Queen Angelfish                        46         46         46
+Rainbow Parrotfish                    131        131        131
+Rainbowfish                           147        147        147
+Red Wolf Fish                         162        162        162
+RibbonEel                             146        146        146
+Risso's Smooth-head                   275        275        275
+Rock Bass                              20         20         20
+Rusty Parrotfish                      133        133        133
+Salpa Maggiore                        500        500        500
+Sardinella                              5          5          5
+Semionotus                            112        112        112
+Siamese Fighting Fish                  48         48         48
+Smalltooth Sawfish                    535        535        535
+Smooth Trunkfish                       16         16         16
+Stethacanthus                         406        406        406
+Swordfish                             531        531        531
+Tambaqui                               78         78         78
+Taylor's Inflator Filefish             52         52         52
+Texas Cichlid                          20         20         20
+Thelodus                               20         20         20
+Titanichthys                          534        534        534
+Treefish                               45         45         45
+Vandellia                             158        158        158
+Weedy Seadragon                       340        340        340
+Wels Catfish                          155        155        155
+Wrestling Halfbeak                     13         13         13
+Xiphactinus                           157        157        157
+Yellow Perch                            7          7          7
+Yellowtail Wrasse                      17         17         17
+Zebra Moray                            38         38         38

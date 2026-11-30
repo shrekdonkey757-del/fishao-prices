@@ -1,0 +1,605 @@
+{
+  "last_fetch": "2026-11-30",
+  "fish": {
+    "African Arowana": {
+      "min": 42.0,
+      "max": 42.0,
+      "last_price": 42.0,
+      "last_seen": "2026-11-30"
+    },
+    "Amur Pike": {
+      "min": 141.0,
+      "max": 141.0,
+      "last_price": 141.0,
+      "last_seen": "2026-11-30"
+    },
+    "Angler Monkfish": {
+      "min": 513.0,
+      "max": 513.0,
+      "last_price": 513.0,
+      "last_seen": "2026-11-30"
+    },
+    "Aspidorhynchus": {
+      "min": 144.0,
+      "max": 144.0,
+      "last_price": 144.0,
+      "last_seen": "2026-11-30"
+    },
+    "Atlantic Herring": {
+      "min": 5.0,
+      "max": 5.0,
+      "last_price": 5.0,
+      "last_seen": "2026-11-30"
+    },
+    "Australian Barracuda": {
+      "min": 160.0,
+      "max": 160.0,
+      "last_price": 160.0,
+      "last_seen": "2026-11-30"
+    },
+    "Austrolebias Adloffi": {
+      "min": 18.0,
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_seen": "2026-11-30"
+    },
+    "Barbel": {
+      "min": 46.0,
+      "max": 46.0,
+      "last_price": 46.0,
+      "last_seen": "2026-11-30"
+    },
+    "Betta Brownorum": {
+      "min": 6.0,
+      "max": 6.0,
+      "last_price": 6.0,
+      "last_seen": "2026-11-30"
+    },
+    "Birdbeak Dogfish": {
+      "min": 152.0,
+      "max": 152.0,
+      "last_price": 152.0,
+      "last_seen": "2026-11-30"
+    },
+    "Black Diamond Cichlid": {
+      "min": 519.0,
+      "max": 519.0,
+      "last_price": 519.0,
+      "last_seen": "2026-11-30"
+    },
+    "Blackbar Soldierfish": {
+      "min": 53.0,
+      "max": 53.0,
+      "last_price": 53.0,
+      "last_seen": "2026-11-30"
+    },
+    "Blackfin Pearlfish": {
+      "min": 16.0,
+      "max": 16.0,
+      "last_price": 16.0,
+      "last_seen": "2026-11-30"
+    },
+    "Blue Panchax": {
+      "min": 19.0,
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_seen": "2026-11-30"
+    },
+    "Bluestripe Pipefish": {
+      "min": 35.0,
+      "max": 35.0,
+      "last_price": 35.0,
+      "last_seen": "2026-11-30"
+    },
+    "Bridled Leatherjacket": {
+      "min": 135.0,
+      "max": 135.0,
+      "last_price": 135.0,
+      "last_seen": "2026-11-30"
+    },
+    "Bullet Tuna": {
+      "min": 38.0,
+      "max": 38.0,
+      "last_price": 38.0,
+      "last_seen": "2026-11-30"
+    },
+    "Checkerboard Wrasse": {
+      "min": 508.0,
+      "max": 508.0,
+      "last_price": 508.0,
+      "last_seen": "2026-11-30"
+    },
+    "Cheirolepis": {
+      "min": 144.0,
+      "max": 144.0,
+      "last_price": 144.0,
+      "last_seen": "2026-11-30"
+    },
+    "Chinese Sturgeon": {
+      "min": 304.0,
+      "max": 304.0,
+      "last_price": 304.0,
+      "last_seen": "2026-11-30"
+    },
+    "Coelacanth": {
+      "min": 524.0,
+      "max": 524.0,
+      "last_price": 524.0,
+      "last_seen": "2026-11-30"
+    },
+    "Common Dace": {
+      "min": 5.0,
+      "max": 5.0,
+      "last_price": 5.0,
+      "last_seen": "2026-11-30"
+    },
+    "Common Octopus": {
+      "min": 262.0,
+      "max": 262.0,
+      "last_price": 262.0,
+      "last_seen": "2026-11-30"
+    },
+    "Common Rudd": {
+      "min": 5.0,
+      "max": 5.0,
+      "last_price": 5.0,
+      "last_seen": "2026-11-30"
+    },
+    "Coral Hind": {
+      "min": 14.0,
+      "max": 14.0,
+      "last_price": 14.0,
+      "last_seen": "2026-11-30"
+    },
+    "Crocodile-tooth Pipefish": {
+      "min": 106.0,
+      "max": 106.0,
+      "last_price": 106.0,
+      "last_seen": "2026-11-30"
+    },
+    "Dab": {
+      "min": 13.0,
+      "max": 13.0,
+      "last_price": 13.0,
+      "last_seen": "2026-11-30"
+    },
+    "Dogfish Shark": {
+      "min": 305.0,
+      "max": 305.0,
+      "last_price": 305.0,
+      "last_seen": "2026-11-30"
+    },
+    "Elongate Tigerfish": {
+      "min": 66.0,
+      "max": 66.0,
+      "last_price": 66.0,
+      "last_seen": "2026-11-30"
+    },
+    "Emperor Angelfish": {
+      "min": 52.0,
+      "max": 52.0,
+      "last_price": 52.0,
+      "last_seen": "2026-11-30"
+    },
+    "European Chub": {
+      "min": 48.0,
+      "max": 48.0,
+      "last_price": 48.0,
+      "last_seen": "2026-11-30"
+    },
+    "European Conger": {
+      "min": 523.0,
+      "max": 523.0,
+      "last_price": 523.0,
+      "last_seen": "2026-11-30"
+    },
+    "European Perch": {
+      "min": 4.0,
+      "max": 4.0,
+      "last_price": 4.0,
+      "last_seen": "2026-11-30"
+    },
+    "Fantail Filefish": {
+      "min": 47.0,
+      "max": 47.0,
+      "last_price": 47.0,
+      "last_seen": "2026-11-30"
+    },
+    "Fourhorned Sculpin": {
+      "min": 41.0,
+      "max": 41.0,
+      "last_price": 41.0,
+      "last_seen": "2026-11-30"
+    },
+    "French Grunt": {
+      "min": 49.0,
+      "max": 49.0,
+      "last_price": 49.0,
+      "last_seen": "2026-11-30"
+    },
+    "Freshwater Drum": {
+      "min": 65.0,
+      "max": 65.0,
+      "last_price": 65.0,
+      "last_seen": "2026-11-30"
+    },
+    "Giant Freshwater Stingray": {
+      "min": 413.0,
+      "max": 413.0,
+      "last_price": 413.0,
+      "last_seen": "2026-11-30"
+    },
+    "Golden Arowana": {
+      "min": 107.0,
+      "max": 107.0,
+      "last_price": 107.0,
+      "last_seen": "2026-11-30"
+    },
+    "Golden Cave Catfish": {
+      "min": 395.0,
+      "max": 395.0,
+      "last_price": 395.0,
+      "last_seen": "2026-11-30"
+    },
+    "Golden Pike": {
+      "min": 497.0,
+      "max": 497.0,
+      "last_price": 497.0,
+      "last_seen": "2026-11-30"
+    },
+    "Grammonus Yunokawai": {
+      "min": 467.0,
+      "max": 467.0,
+      "last_price": 467.0,
+      "last_seen": "2026-11-30"
+    },
+    "Greater Blue-ringed Octopus": {
+      "min": 52.0,
+      "max": 52.0,
+      "last_price": 52.0,
+      "last_seen": "2026-11-30"
+    },
+    "Green Arowana": {
+      "min": 129.0,
+      "max": 129.0,
+      "last_price": 129.0,
+      "last_seen": "2026-11-30"
+    },
+    "Hairy Pufferfish": {
+      "min": 20.0,
+      "max": 20.0,
+      "last_price": 20.0,
+      "last_seen": "2026-11-30"
+    },
+    "Hucho Taimen": {
+      "min": 137.0,
+      "max": 137.0,
+      "last_price": 137.0,
+      "last_seen": "2026-11-30"
+    },
+    "Ischnacanthus": {
+      "min": 153.0,
+      "max": 153.0,
+      "last_price": 153.0,
+      "last_seen": "2026-11-30"
+    },
+    "Jack Dempsey": {
+      "min": 134.0,
+      "max": 134.0,
+      "last_price": 134.0,
+      "last_seen": "2026-11-30"
+    },
+    "Kuhli Loach": {
+      "min": 119.0,
+      "max": 119.0,
+      "last_price": 119.0,
+      "last_seen": "2026-11-30"
+    },
+    "Leedsichthys": {
+      "min": 511.0,
+      "max": 511.0,
+      "last_price": 511.0,
+      "last_seen": "2026-11-30"
+    },
+    "Leopard Moray": {
+      "min": 132.0,
+      "max": 132.0,
+      "last_price": 132.0,
+      "last_seen": "2026-11-30"
+    },
+    "Lionhead Goldfish": {
+      "min": 380.0,
+      "max": 380.0,
+      "last_price": 380.0,
+      "last_seen": "2026-11-30"
+    },
+    "Livingston's Cichlid": {
+      "min": 21.0,
+      "max": 21.0,
+      "last_price": 21.0,
+      "last_seen": "2026-11-30"
+    },
+    "Marcusenius Furcidens": {
+      "min": 498.0,
+      "max": 498.0,
+      "last_price": 498.0,
+      "last_seen": "2026-11-30"
+    },
+    "Mexican Hogfish": {
+      "min": 43.0,
+      "max": 43.0,
+      "last_price": 43.0,
+      "last_seen": "2026-11-30"
+    },
+    "Midas Cichlid": {
+      "min": 126.0,
+      "max": 126.0,
+      "last_price": 126.0,
+      "last_seen": "2026-11-30"
+    },
+    "Nassau Grouper": {
+      "min": 47.0,
+      "max": 47.0,
+      "last_price": 47.0,
+      "last_seen": "2026-11-30"
+    },
+    "Neon Tetra": {
+      "min": 6.0,
+      "max": 6.0,
+      "last_price": 6.0,
+      "last_seen": "2026-11-30"
+    },
+    "Nile Perch": {
+      "min": 228.0,
+      "max": 228.0,
+      "last_price": 228.0,
+      "last_seen": "2026-11-30"
+    },
+    "Olive Flounder": {
+      "min": 17.0,
+      "max": 17.0,
+      "last_price": 17.0,
+      "last_seen": "2026-11-30"
+    },
+    "Orange-Banded Pipefish": {
+      "min": 434.0,
+      "max": 434.0,
+      "last_price": 434.0,
+      "last_seen": "2026-11-30"
+    },
+    "Orange-spotted Snakehead": {
+      "min": 117.0,
+      "max": 117.0,
+      "last_price": 117.0,
+      "last_seen": "2026-11-30"
+    },
+    "Pacific Bluefin Tuna": {
+      "min": 519.0,
+      "max": 519.0,
+      "last_price": 519.0,
+      "last_seen": "2026-11-30"
+    },
+    "Payara": {
+      "min": 477.0,
+      "max": 477.0,
+      "last_price": 477.0,
+      "last_seen": "2026-11-30"
+    },
+    "Peacock Bass": {
+      "min": 38.0,
+      "max": 38.0,
+      "last_price": 38.0,
+      "last_seen": "2026-11-30"
+    },
+    "Pennant Coralfish": {
+      "min": 36.0,
+      "max": 36.0,
+      "last_price": 36.0,
+      "last_seen": "2026-11-30"
+    },
+    "Peppermint Angelfish": {
+      "min": 396.0,
+      "max": 396.0,
+      "last_price": 396.0,
+      "last_seen": "2026-11-30"
+    },
+    "Picasso Triggerfish": {
+      "min": 52.0,
+      "max": 52.0,
+      "last_price": 52.0,
+      "last_seen": "2026-11-30"
+    },
+    "Pickhandle Barracuda": {
+      "min": 149.0,
+      "max": 149.0,
+      "last_price": 149.0,
+      "last_seen": "2026-11-30"
+    },
+    "Pumpkinseed Sunfish": {
+      "min": 19.0,
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_seen": "2026-11-30"
+    },
+    "Queen Angelfish": {
+      "min": 46.0,
+      "max": 46.0,
+      "last_price": 46.0,
+      "last_seen": "2026-11-30"
+    },
+    "Rainbow Parrotfish": {
+      "min": 131.0,
+      "max": 131.0,
+      "last_price": 131.0,
+      "last_seen": "2026-11-30"
+    },
+    "Rainbowfish": {
+      "min": 147.0,
+      "max": 147.0,
+      "last_price": 147.0,
+      "last_seen": "2026-11-30"
+    },
+    "Red Wolf Fish": {
+      "min": 162.0,
+      "max": 162.0,
+      "last_price": 162.0,
+      "last_seen": "2026-11-30"
+    },
+    "RibbonEel": {
+      "min": 146.0,
+      "max": 146.0,
+      "last_price": 146.0,
+      "last_seen": "2026-11-30"
+    },
+    "Risso's Smooth-head": {
+      "min": 275.0,
+      "max": 275.0,
+      "last_price": 275.0,
+      "last_seen": "2026-11-30"
+    },
+    "Rock Bass": {
+      "min": 20.0,
+      "max": 20.0,
+      "last_price": 20.0,
+      "last_seen": "2026-11-30"
+    },
+    "Rusty Parrotfish": {
+      "min": 133.0,
+      "max": 133.0,
+      "last_price": 133.0,
+      "last_seen": "2026-11-30"
+    },
+    "Salpa Maggiore": {
+      "min": 500.0,
+      "max": 500.0,
+      "last_price": 500.0,
+      "last_seen": "2026-11-30"
+    },
+    "Sardinella": {
+      "min": 5.0,
+      "max": 5.0,
+      "last_price": 5.0,
+      "last_seen": "2026-11-30"
+    },
+    "Semionotus": {
+      "min": 112.0,
+      "max": 112.0,
+      "last_price": 112.0,
+      "last_seen": "2026-11-30"
+    },
+    "Siamese Fighting Fish": {
+      "min": 48.0,
+      "max": 48.0,
+      "last_price": 48.0,
+      "last_seen": "2026-11-30"
+    },
+    "Smalltooth Sawfish": {
+      "min": 535.0,
+      "max": 535.0,
+      "last_price": 535.0,
+      "last_seen": "2026-11-30"
+    },
+    "Smooth Trunkfish": {
+      "min": 16.0,
+      "max": 16.0,
+      "last_price": 16.0,
+      "last_seen": "2026-11-30"
+    },
+    "Stethacanthus": {
+      "min": 406.0,
+      "max": 406.0,
+      "last_price": 406.0,
+      "last_seen": "2026-11-30"
+    },
+    "Swordfish": {
+      "min": 531.0,
+      "max": 531.0,
+      "last_price": 531.0,
+      "last_seen": "2026-11-30"
+    },
+    "Tambaqui": {
+      "min": 78.0,
+      "max": 78.0,
+      "last_price": 78.0,
+      "last_seen": "2026-11-30"
+    },
+    "Taylor's Inflator Filefish": {
+      "min": 52.0,
+      "max": 52.0,
+      "last_price": 52.0,
+      "last_seen": "2026-11-30"
+    },
+    "Texas Cichlid": {
+      "min": 20.0,
+      "max": 20.0,
+      "last_price": 20.0,
+      "last_seen": "2026-11-30"
+    },
+    "Thelodus": {
+      "min": 20.0,
+      "max": 20.0,
+      "last_price": 20.0,
+      "last_seen": "2026-11-30"
+    },
+    "Titanichthys": {
+      "min": 534.0,
+      "max": 534.0,
+      "last_price": 534.0,
+      "last_seen": "2026-11-30"
+    },
+    "Treefish": {
+      "min": 45.0,
+      "max": 45.0,
+      "last_price": 45.0,
+      "last_seen": "2026-11-30"
+    },
+    "Vandellia": {
+      "min": 158.0,
+      "max": 158.0,
+      "last_price": 158.0,
+      "last_seen": "2026-11-30"
+    },
+    "Weedy Seadragon": {
+      "min": 340.0,
+      "max": 340.0,
+      "last_price": 340.0,
+      "last_seen": "2026-11-30"
+    },
+    "Wels Catfish": {
+      "min": 155.0,
+      "max": 155.0,
+      "last_price": 155.0,
+      "last_seen": "2026-11-30"
+    },
+    "Wrestling Halfbeak": {
+      "min": 13.0,
+      "max": 13.0,
+      "last_price": 13.0,
+      "last_seen": "2026-11-30"
+    },
+    "Xiphactinus": {
+      "min": 157.0,
+      "max": 157.0,
+      "last_price": 157.0,
+      "last_seen": "2026-11-30"
+    },
+    "Yellow Perch": {
+      "min": 7.0,
+      "max": 7.0,
+      "last_price": 7.0,
+      "last_seen": "2026-11-30"
+    },
+    "Yellowtail Wrasse": {
+      "min": 17.0,
+      "max": 17.0,
+      "last_price": 17.0,
+      "last_seen": "2026-11-30"
+    },
+    "Zebra Moray": {
+      "min": 38.0,
+      "max": 38.0,
+      "last_price": 38.0,
+      "last_seen": "2026-11-30"
+    }
+  }
+}
