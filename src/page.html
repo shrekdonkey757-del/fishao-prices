@@ -1,0 +1,117 @@
+
+<!doctype html>
+
+<html lang="en"><head><meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Fishao Market Prices</title>
+
+<style>
+
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--muted:#666;--line:#ddd;--good:#1a7f37;--bad:#b42318}
+
+@media (prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#e6e6e6;--muted:#9aa0a6;--line:#2c3237;--good:#4ade80;--bad:#f87171}}
+
+body{font:15px system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0 auto;padding:16px;max-width:900px}
+
+h1{font-size:20px;margin:0 0 4px}
+
+.sub{color:var(--muted);margin-bottom:12px}
+
+input{width:100%;box-sizing:border-box;padding:8px 10px;font-size:15px;margin-bottom:12px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}
+
+table{border-collapse:collapse;width:100%}
+
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+
+th:first-child,td:first-child{text-align:left;white-space:normal}
+
+th{cursor:pointer;position:sticky;top:0;background:var(--bg);user-select:none}
+
+.good{color:var(--good);font-weight:600}.bad{color:var(--bad);font-weight:600}
+
+.id{color:var(--muted)}
+
+.wrap{overflow-x:auto}
+
+</style></head><body>
+
+<h1>Fishao Market Prices</h1>
+
+<div class="sub">Updated __UPDATED__ &middot; <span id="count"></span> &middot; Today in green = top quarter of the fish's range, red = bottom quarter</div>
+
+<input id="q" placeholder="Search fish..." autofocus>
+
+<div class="wrap"><table><thead><tr>
+
+<th data-k="name">Fish</th><th data-k="min">Min</th><th data-k="avg">Avg</th><th data-k="max">Max</th><th data-k="latest">Today</th><th data-k="shiny">Shiny</th>
+
+</tr></thead><tbody id="rows"></tbody></table></div>
+
+<script>
+
+const DATA = __DATA__;
+
+let key = "name", dir = 1;
+
+const rows = document.getElementById("rows");
+
+const q = document.getElementById("q");
+
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+
+function render() {
+
+  const term = q.value.trim().toLowerCase();
+
+  const list = DATA.filter(f => !term || f.name.toLowerCase().includes(term) || String(f.id) === term);
+
+  list.sort((a, b) => {
+
+    const x = a[key], y = b[key];
+
+    return (typeof x === "string" ? x.localeCompare(y) : x - y) * dir;
+
+  });
+
+  document.getElementById("count").textContent = list.length + " fish";
+
+  rows.innerHTML = list.map(f => {
+
+    let cls = "";
+
+    if (f.max > f.min) {
+
+      const pos = (f.latest - f.min) / (f.max - f.min);
+
+      cls = pos >= 0.75 ? "good" : pos <= 0.25 ? "bad" : "";
+
+    }
+
+    const idTag = f.name.includes("#" + f.id) ? "" : ' <span class="id">#' + f.id + '</span>';
+
+    return "<tr><td>" + esc(f.name) + idTag + "</td><td>" + f.min + "</td><td>" +
+
+      (f.avg == null ? "-" : f.avg) + "</td><td>" + f.max +
+
+      '</td><td class="' + cls + '">' + f.latest + "</td><td>" + f.shiny + "</td></tr>";
+
+  }).join("");
+
+}
+
+q.addEventListener("input", render);
+
+document.querySelectorAll("th").forEach(th => th.addEventListener("click", () => {
+
+  const k = th.dataset.k;
+
+  dir = key === k ? -dir : 1; key = k; render();
+
+}));
+
+render();
+
+</script></body></html>
+

@@ -1,0 +1,3689 @@
+{
+  "updated": "2026-12-01",
+  "fish": {
+    "14": {
+      "name": "Piranha",
+      "min": 11.0,
+      "avg": 20.0,
+      "max": 40.0
+    },
+    "15": {
+      "name": "Arapaima",
+      "min": 68.0,
+      "avg": 165.0,
+      "max": 450.0
+    },
+    "16": {
+      "name": "Barbel",
+      "min": 40.0,
+      "avg": 63.0,
+      "max": 120.0
+    },
+    "17": {
+      "name": "Bitterling",
+      "min": 4.0,
+      "avg": 6.0,
+      "max": 9.0
+    },
+    "18": {
+      "name": "Largemouth Bass",
+      "min": 17.0,
+      "avg": 40.0,
+      "max": 75.0
+    },
+    "20": {
+      "name": "Bluegill",
+      "min": 10.0,
+      "avg": 19.0,
+      "max": 41.0
+    },
+    "22": {
+      "name": "Blue Marlin",
+      "min": 124.0,
+      "avg": 265.0,
+      "max": 430.0
+    },
+    "28": {
+      "name": "Common Carp",
+      "min": 26.0,
+      "avg": 60.0,
+      "max": 120.0
+    },
+    "32": {
+      "name": "Wels Catfish",
+      "min": 62.0,
+      "avg": 125.0,
+      "max": 260.0
+    },
+    "33": {
+      "name": "Beluga Sturgeon",
+      "min": 88.0,
+      "avg": 214.0,
+      "max": 852.0
+    },
+    "34": {
+      "name": "Arctic Char",
+      "min": 18.0,
+      "avg": 40.0,
+      "max": 107.0
+    },
+    "35": {
+      "name": "Cherry Salmon",
+      "min": 22.0,
+      "avg": 50.0,
+      "max": 79.0
+    },
+    "36": {
+      "name": "Coelacanth",
+      "min": 53.0,
+      "avg": 120.0,
+      "max": 180.0
+    },
+    "37": {
+      "name": "Crucian Carp",
+      "min": 12.0,
+      "avg": 19.0,
+      "max": 53.0
+    },
+    "38": {
+      "name": "Dab",
+      "min": 14.0,
+      "avg": 23.0,
+      "max": 40.0
+    },
+    "40": {
+      "name": "Common Dace",
+      "min": 9.0,
+      "avg": 15.0,
+      "max": 40.0
+    },
+    "41": {
+      "name": "Golden Dorado",
+      "min": 17.0,
+      "avg": 42.0,
+      "max": 100.0
+    },
+    "42": {
+      "name": "Eel",
+      "min": 30.0,
+      "avg": 75.0,
+      "max": 150.0
+    },
+    "43": {
+      "name": "Freshwater Goby",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 27.0
+    },
+    "44": {
+      "name": "Gar",
+      "min": 27.0,
+      "avg": 66.0,
+      "max": 200.0
+    },
+    "45": {
+      "name": "Giant Snakehead",
+      "min": 25.0,
+      "avg": 50.0,
+      "max": 130.0
+    },
+    "46": {
+      "name": "Goldcarp",
+      "min": 31.0,
+      "avg": 60.0,
+      "max": 120.0
+    },
+    "47": {
+      "name": "Hammerhead Shark",
+      "min": 93.0,
+      "avg": 245.0,
+      "max": 600.0
+    },
+    "48": {
+      "name": "Horse Mackerel",
+      "min": 19.0,
+      "avg": 43.0,
+      "max": 100.0
+    },
+    "49": {
+      "name": "Chinook Salmon",
+      "min": 33.0,
+      "avg": 88.0,
+      "max": 150.0
+    },
+    "50": {
+      "name": "Ocean Sunfish",
+      "min": 74.0,
+      "avg": 180.0,
+      "max": 333.0
+    },
+    "51": {
+      "name": "Yellow Perch",
+      "min": 10.0,
+      "avg": 18.0,
+      "max": 54.0
+    },
+    "52": {
+      "name": "Atlantic Bluefin Tuna",
+      "min": 74.0,
+      "avg": 200.0,
+      "max": 458.0
+    },
+    "54": {
+      "name": "Olive Flounder",
+      "min": 23.0,
+      "avg": 57.0,
+      "max": 103.0
+    },
+    "55": {
+      "name": "Pale Chub",
+      "min": 8.0,
+      "avg": 13.0,
+      "max": 20.0
+    },
+    "56": {
+      "name": "Pond Smelt",
+      "min": 7.0,
+      "avg": 11.0,
+      "max": 20.0
+    },
+    "57": {
+      "name": "Puffer Fish",
+      "min": 15.0,
+      "avg": 21.0,
+      "max": 33.0
+    },
+    "58": {
+      "name": "Rainbow Trout",
+      "min": 21.0,
+      "avg": 42.0,
+      "max": 120.0
+    },
+    "59": {
+      "name": "Red Snapper",
+      "min": 26.0,
+      "avg": 60.0,
+      "max": 100.0
+    },
+    "60": {
+      "name": "Common Salmon",
+      "min": 33.0,
+      "avg": 51.0,
+      "max": 76.0
+    },
+    "61": {
+      "name": "Sea Bass",
+      "min": 38.0,
+      "avg": 80.0,
+      "max": 210.0
+    },
+    "62": {
+      "name": "Shark",
+      "min": 254.0,
+      "avg": 400.0,
+      "max": 792.0
+    },
+    "63": {
+      "name": "Pike",
+      "min": 27.0,
+      "avg": 63.0,
+      "max": 140.0
+    },
+    "64": {
+      "name": "Bream",
+      "min": 21.0,
+      "avg": 40.0,
+      "max": 85.0
+    },
+    "65": {
+      "name": "Orangespotted Sunfish",
+      "min": 10.0,
+      "avg": 14.0,
+      "max": 40.0
+    },
+    "66": {
+      "name": "Tench",
+      "min": 14.0,
+      "avg": 30.0,
+      "max": 70.0
+    },
+    "67": {
+      "name": "Black Acara",
+      "min": 8.0,
+      "avg": 12.0,
+      "max": 35.0
+    },
+    "68": {
+      "name": "Spotted Sorubim",
+      "min": 42.0,
+      "avg": 90.0,
+      "max": 170.0
+    },
+    "69": {
+      "name": "Electric Eel",
+      "min": 43.0,
+      "avg": 88.0,
+      "max": 200.0
+    },
+    "70": {
+      "name": "Blackfin Pearlfish",
+      "min": 3.0,
+      "avg": 4.0,
+      "max": 7.0
+    },
+    "71": {
+      "name": "Marbled Headstander",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 14.0
+    },
+    "72": {
+      "name": "Pike Cichlid",
+      "min": 10.0,
+      "avg": 12.0,
+      "max": 18.0
+    },
+    "73": {
+      "name": "Sergeant Major",
+      "min": 10.0,
+      "avg": 15.0,
+      "max": 23.0
+    },
+    "74": {
+      "name": "Honeycomb Cowfish",
+      "min": 16.0,
+      "avg": 25.0,
+      "max": 50.0
+    },
+    "75": {
+      "name": "Barracuda",
+      "min": 53.0,
+      "avg": 125.0,
+      "max": 200.0
+    },
+    "76": {
+      "name": "Tarpon Atlantic",
+      "min": 98.0,
+      "avg": 180.0,
+      "max": 250.0
+    },
+    "77": {
+      "name": "Rainbow Runner",
+      "min": 49.0,
+      "avg": 110.0,
+      "max": 180.0
+    },
+    "80": {
+      "name": "Pacuma Toadfish",
+      "min": 19.0,
+      "avg": 30.0,
+      "max": 57.0
+    },
+    "81": {
+      "name": "Leerfish",
+      "min": 44.0,
+      "avg": 100.0,
+      "max": 200.0
+    },
+    "82": {
+      "name": "Coral Hind",
+      "min": 12.0,
+      "avg": 20.0,
+      "max": 45.0
+    },
+    "83": {
+      "name": "Sardinella",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 17.0
+    },
+    "84": {
+      "name": "Kaluga Sturgeon",
+      "min": 104.0,
+      "avg": 214.0,
+      "max": 560.0
+    },
+    "85": {
+      "name": "Queen Angelfish",
+      "min": 19.0,
+      "avg": 30.0,
+      "max": 45.0
+    },
+    "86": {
+      "name": "Blue Striped Grunt",
+      "min": 11.0,
+      "avg": 17.0,
+      "max": 28.0
+    },
+    "87": {
+      "name": "Nassau Grouper",
+      "min": 32.0,
+      "avg": 75.0,
+      "max": 122.0
+    },
+    "88": {
+      "name": "French Angelfish",
+      "min": 12.0,
+      "avg": 28.0,
+      "max": 41.0
+    },
+    "89": {
+      "name": "Wenchman",
+      "min": 14.0,
+      "avg": 20.0,
+      "max": 56.0
+    },
+    "90": {
+      "name": "Sargassum Triggerfish",
+      "min": 10.0,
+      "avg": 17.0,
+      "max": 25.0
+    },
+    "91": {
+      "name": "Pearly Razorfish",
+      "min": 9.0,
+      "avg": 20.0,
+      "max": 38.0
+    },
+    "92": {
+      "name": "Bigeye Scad",
+      "min": 16.0,
+      "avg": 23.0,
+      "max": 30.0
+    },
+    "93": {
+      "name": "Ariidae",
+      "min": 21.0,
+      "avg": 38.0,
+      "max": 60.0
+    },
+    "94": {
+      "name": "Livingston's Cichlid",
+      "min": 7.0,
+      "avg": 10.0,
+      "max": 25.0
+    },
+    "95": {
+      "name": "Giant Gourami",
+      "min": 14.0,
+      "avg": 30.0,
+      "max": 70.0
+    },
+    "96": {
+      "name": "Golden Arowana",
+      "min": 31.0,
+      "avg": 80.0,
+      "max": 130.0
+    },
+    "97": {
+      "name": "North African Catfish",
+      "min": 42.0,
+      "avg": 90.0,
+      "max": 170.0
+    },
+    "98": {
+      "name": "Elongate Tigerfish",
+      "min": 20.0,
+      "avg": 37.0,
+      "max": 78.0
+    },
+    "99": {
+      "name": "Cornish Jack",
+      "min": 24.0,
+      "avg": 62.0,
+      "max": 150.0
+    },
+    "100": {
+      "name": "Nile Tilapia",
+      "min": 10.0,
+      "avg": 18.0,
+      "max": 45.0
+    },
+    "101": {
+      "name": "African Butter Catfish",
+      "min": 9.0,
+      "avg": 14.0,
+      "max": 40.0
+    },
+    "102": {
+      "name": "Clownfish",
+      "min": 8.0,
+      "avg": 10.0,
+      "max": 18.0
+    },
+    "105": {
+      "name": "Common Rudd",
+      "min": 10.0,
+      "avg": 14.0,
+      "max": 51.0
+    },
+    "107": {
+      "name": "Nile Perch",
+      "min": 52.0,
+      "avg": 129.0,
+      "max": 196.0
+    },
+    "108": {
+      "name": "Walleye",
+      "min": 19.0,
+      "avg": 40.0,
+      "max": 107.0
+    },
+    "109": {
+      "name": "Peacock Bass",
+      "min": 33.0,
+      "avg": 77.0,
+      "max": 100.0
+    },
+    "110": {
+      "name": "Largemouth Yellowfish",
+      "min": 14.0,
+      "avg": 30.0,
+      "max": 83.0
+    },
+    "111": {
+      "name": "Freshwater Drum",
+      "min": 29.0,
+      "avg": 45.0,
+      "max": 95.0
+    },
+    "112": {
+      "name": "Clown Featherback",
+      "min": 30.0,
+      "avg": 60.0,
+      "max": 100.0
+    },
+    "113": {
+      "name": "Chinese False Gudgeon",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 19.0
+    },
+    "114": {
+      "name": "Horseface Loach",
+      "min": 13.0,
+      "avg": 20.0,
+      "max": 30.0
+    },
+    "115": {
+      "name": "Chinese Sturgeon",
+      "min": 62.0,
+      "avg": 320.0,
+      "max": 400.0
+    },
+    "116": {
+      "name": "Catla",
+      "min": 42.0,
+      "avg": 63.0,
+      "max": 132.0
+    },
+    "117": {
+      "name": "Elephantfish",
+      "min": 22.0,
+      "avg": 36.0,
+      "max": 42.0
+    },
+    "118": {
+      "name": "Opah",
+      "min": 40.0,
+      "avg": 90.0,
+      "max": 200.0
+    },
+    "119": {
+      "name": "Silver Scabbardfish",
+      "min": 64.0,
+      "avg": 117.0,
+      "max": 210.0
+    },
+    "120": {
+      "name": "Thicklip Grey Mullet",
+      "min": 13.0,
+      "avg": 32.0,
+      "max": 75.0
+    },
+    "121": {
+      "name": "Atlantic Herring",
+      "min": 14.0,
+      "avg": 30.0,
+      "max": 45.0
+    },
+    "122": {
+      "name": "Tope Shark",
+      "min": 63.0,
+      "avg": 155.0,
+      "max": 193.0
+    },
+    "123": {
+      "name": "European Conger",
+      "min": 82.0,
+      "avg": 150.0,
+      "max": 300.0
+    },
+    "124": {
+      "name": "Lesser Weever",
+      "min": 8.0,
+      "avg": 10.0,
+      "max": 15.0
+    },
+    "125": {
+      "name": "Haddock",
+      "min": 17.0,
+      "avg": 35.0,
+      "max": 112.0
+    },
+    "126": {
+      "name": "Goldsilk Bream",
+      "min": 20.0,
+      "avg": 35.0,
+      "max": 90.0
+    },
+    "127": {
+      "name": "Electric Catfish",
+      "min": 34.0,
+      "avg": 63.0,
+      "max": 122.0
+    },
+    "128": {
+      "name": "Brown Trout",
+      "min": 13.0,
+      "avg": 20.0,
+      "max": 100.0
+    },
+    "129": {
+      "name": "Alligator Gar",
+      "min": 36.0,
+      "avg": 100.0,
+      "max": 300.0
+    },
+    "130": {
+      "name": "Atlantic Wolffish",
+      "min": 39.0,
+      "avg": 90.0,
+      "max": 150.0
+    },
+    "131": {
+      "name": "Bigmouth Buffalo",
+      "min": 20.0,
+      "avg": 36.0,
+      "max": 123.0
+    },
+    "132": {
+      "name": "Grayling",
+      "min": 20.0,
+      "avg": 35.0,
+      "max": 60.0
+    },
+    "133": {
+      "name": "Flame Angelfish",
+      "min": 8.0,
+      "avg": 12.0,
+      "max": 15.0
+    },
+    "134": {
+      "name": "Golden Perch",
+      "min": 19.0,
+      "avg": 45.0,
+      "max": 76.0
+    },
+    "135": {
+      "name": "Goliath Tigerfish",
+      "min": 41.0,
+      "avg": 100.0,
+      "max": 150.0
+    },
+    "136": {
+      "name": "Green Sawfish",
+      "min": 208.0,
+      "avg": 550.0,
+      "max": 730.0
+    },
+    "137": {
+      "name": "Lake Sturgeon",
+      "min": 33.0,
+      "avg": 98.0,
+      "max": 274.0
+    },
+    "138": {
+      "name": "Lionhead Goldfish",
+      "min": 10.0,
+      "avg": 17.0,
+      "max": 21.0
+    },
+    "139": {
+      "name": "Murray Cod",
+      "min": 29.0,
+      "avg": 60.0,
+      "max": 180.0
+    },
+    "140": {
+      "name": "Oscar",
+      "min": 19.0,
+      "avg": 30.0,
+      "max": 45.0
+    },
+    "141": {
+      "name": "Painted Comber",
+      "min": 18.0,
+      "avg": 25.0,
+      "max": 35.0
+    },
+    "142": {
+      "name": "Payara",
+      "min": 24.0,
+      "avg": 70.0,
+      "max": 120.0
+    },
+    "143": {
+      "name": "Pink Salmon",
+      "min": 20.0,
+      "avg": 51.0,
+      "max": 76.0
+    },
+    "144": {
+      "name": "Sailfish",
+      "min": 88.0,
+      "avg": 240.0,
+      "max": 315.0
+    },
+    "145": {
+      "name": "Sleepy Cod",
+      "min": 12.0,
+      "avg": 20.0,
+      "max": 45.0
+    },
+    "146": {
+      "name": "Sockeye Salmon",
+      "min": 30.0,
+      "avg": 45.0,
+      "max": 84.0
+    },
+    "147": {
+      "name": "Tailspot Ctenopoma",
+      "min": 9.0,
+      "avg": 20.0,
+      "max": 25.0
+    },
+    "148": {
+      "name": "Tambaqui",
+      "min": 23.0,
+      "avg": 60.0,
+      "max": 100.0
+    },
+    "149": {
+      "name": "Weever Fish",
+      "min": 10.0,
+      "avg": 15.0,
+      "max": 35.0
+    },
+    "150": {
+      "name": "Golden Trout",
+      "min": 21.0,
+      "avg": 30.0,
+      "max": 71.0
+    },
+    "151": {
+      "name": "Brook Trout",
+      "min": 16.0,
+      "avg": 26.0,
+      "max": 86.0
+    },
+    "152": {
+      "name": "Tiger Trout",
+      "min": 14.0,
+      "avg": 23.0,
+      "max": 93.0
+    },
+    "154": {
+      "name": "Common Octopus",
+      "min": 78.0,
+      "avg": 135.0,
+      "max": 400.0
+    },
+    "155": {
+      "name": "Occelate River Stingray",
+      "min": 34.0,
+      "avg": 55.0,
+      "max": 100.0
+    },
+    "156": {
+      "name": "Deepwater Sculpin",
+      "min": 11.0,
+      "avg": 15.0,
+      "max": 23.0
+    },
+    "157": {
+      "name": "Mad Barb",
+      "min": 28.0,
+      "avg": 50.0,
+      "max": 100.0
+    },
+    "158": {
+      "name": "Siamese Tigerfish",
+      "min": 16.0,
+      "avg": 30.0,
+      "max": 45.0
+    },
+    "159": {
+      "name": "Sailray",
+      "min": 34.0,
+      "avg": 97.0,
+      "max": 123.0
+    },
+    "160": {
+      "name": "European Flounder",
+      "min": 14.0,
+      "avg": 20.0,
+      "max": 60.0
+    },
+    "161": {
+      "name": "Eastern Mudminnow",
+      "min": 5.0,
+      "avg": 7.0,
+      "max": 15.0
+    },
+    "162": {
+      "name": "European Perch",
+      "min": 13.0,
+      "avg": 18.0,
+      "max": 60.0
+    },
+    "164": {
+      "name": "Goldfish",
+      "min": 9.0,
+      "avg": 12.0,
+      "max": 38.0
+    },
+    "165": {
+      "name": "European Chub",
+      "min": 18.0,
+      "avg": 30.0,
+      "max": 60.0
+    },
+    "166": {
+      "name": "Zander",
+      "min": 28.0,
+      "avg": 42.0,
+      "max": 130.0
+    },
+    "167": {
+      "name": "Black Bullhead",
+      "min": 11.0,
+      "avg": 20.0,
+      "max": 65.0
+    },
+    "168": {
+      "name": "Barreleye",
+      "min": 16.0,
+      "avg": 20.0,
+      "max": 35.0
+    },
+    "169": {
+      "name": "Red Scorpionfish",
+      "min": 17.0,
+      "avg": 30.0,
+      "max": 50.0
+    },
+    "170": {
+      "name": "Dolly Varden",
+      "min": 27.0,
+      "avg": 45.0,
+      "max": 61.0
+    },
+    "171": {
+      "name": "Suckermouth Catfish",
+      "min": 19.0,
+      "avg": 28.0,
+      "max": 50.0
+    },
+    "172": {
+      "name": "Paddlefish",
+      "min": 56.0,
+      "avg": 115.0,
+      "max": 276.0
+    },
+    "173": {
+      "name": "Lionfish",
+      "min": 21.0,
+      "avg": 32.0,
+      "max": 42.0
+    },
+    "174": {
+      "name": "Smooth Trunkfish",
+      "min": 12.0,
+      "avg": 15.0,
+      "max": 50.0
+    },
+    "175": {
+      "name": "Rainbow Parrotfish",
+      "min": 25.0,
+      "avg": 45.0,
+      "max": 120.0
+    },
+    "176": {
+      "name": "Humpback Anglerfish",
+      "min": 10.0,
+      "avg": 12.0,
+      "max": 20.0
+    },
+    "177": {
+      "name": "Mekong Giant Catfish",
+      "min": 50.0,
+      "avg": 140.0,
+      "max": 320.0
+    },
+    "179": {
+      "name": "Rock Bass",
+      "min": 10.0,
+      "avg": 15.0,
+      "max": 43.0
+    },
+    "180": {
+      "name": "Mandarinfish",
+      "min": 5.0,
+      "avg": 6.0,
+      "max": 8.0
+    },
+    "181": {
+      "name": "Smallmouth Bass",
+      "min": 20.0,
+      "avg": 25.0,
+      "max": 53.0
+    },
+    "182": {
+      "name": "Spotted Bass",
+      "min": 19.0,
+      "avg": 33.0,
+      "max": 64.0
+    },
+    "183": {
+      "name": "Common Dolphinfish",
+      "min": 44.0,
+      "avg": 73.0,
+      "max": 190.0
+    },
+    "184": {
+      "name": "Flying Fish",
+      "min": 14.0,
+      "avg": 23.0,
+      "max": 45.0
+    },
+    "185": {
+      "name": "Giant Moray",
+      "min": 48.0,
+      "avg": 118.0,
+      "max": 300.0
+    },
+    "187": {
+      "name": "Bagarius",
+      "min": 25.0,
+      "avg": 90.0,
+      "max": 205.0
+    },
+    "188": {
+      "name": "Freshwater Hatchetfish",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 9.0
+    },
+    "189": {
+      "name": "Black Crappy",
+      "min": 11.0,
+      "avg": 27.0,
+      "max": 49.0
+    },
+    "190": {
+      "name": "Common Bleak",
+      "min": 6.0,
+      "avg": 12.0,
+      "max": 25.0
+    },
+    "191": {
+      "name": "Guppy",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 7.0
+    },
+    "192": {
+      "name": "Giant Barb",
+      "min": 70.0,
+      "avg": 180.0,
+      "max": 295.0
+    },
+    "193": {
+      "name": "Discus",
+      "min": 7.0,
+      "avg": 9.0,
+      "max": 15.0
+    },
+    "194": {
+      "name": "Bagrus Bajad",
+      "min": 29.0,
+      "avg": 50.0,
+      "max": 112.0
+    },
+    "195": {
+      "name": "Black Buffalo",
+      "min": 22.0,
+      "avg": 52.0,
+      "max": 123.0
+    },
+    "196": {
+      "name": "Midas Cichlid",
+      "min": 9.0,
+      "avg": 17.0,
+      "max": 25.0
+    },
+    "197": {
+      "name": "Danube Salmon",
+      "min": 32.0,
+      "avg": 70.0,
+      "max": 165.0
+    },
+    "198": {
+      "name": "Rainbow Darter",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 8.0
+    },
+    "199": {
+      "name": "Marbled Lungfish",
+      "min": 28.0,
+      "avg": 68.0,
+      "max": 100.0
+    },
+    "200": {
+      "name": "African Knifefish",
+      "min": 20.0,
+      "avg": 50.0,
+      "max": 165.0
+    },
+    "201": {
+      "name": "Burbot",
+      "min": 11.0,
+      "avg": 40.0,
+      "max": 60.0
+    },
+    "202": {
+      "name": "Ripsaw Catfish",
+      "min": 8.0,
+      "avg": 39.0,
+      "max": 100.0
+    },
+    "203": {
+      "name": "Vandellia",
+      "min": 7.0,
+      "avg": 15.0,
+      "max": 20.0
+    },
+    "204": {
+      "name": "Tiger Muskellunge",
+      "min": 40.0,
+      "avg": 78.0,
+      "max": 150.0
+    },
+    "205": {
+      "name": "Bull Shark",
+      "min": 180.0,
+      "avg": 245.0,
+      "max": 402.0
+    },
+    "206": {
+      "name": "Giant Freshwater Stingray",
+      "min": 83.0,
+      "avg": 297.0,
+      "max": 460.0
+    },
+    "207": {
+      "name": "Texas Cichlid",
+      "min": 8.0,
+      "avg": 13.0,
+      "max": 30.0
+    },
+    "208": {
+      "name": "Flathead Catfish",
+      "min": 25.0,
+      "avg": 85.0,
+      "max": 155.0
+    },
+    "209": {
+      "name": "Bull Trout",
+      "min": 19.0,
+      "avg": 65.0,
+      "max": 103.0
+    },
+    "210": {
+      "name": "Apache Trout",
+      "min": 7.0,
+      "avg": 20.0,
+      "max": 42.0
+    },
+    "211": {
+      "name": "Blue Catfish",
+      "min": 20.0,
+      "avg": 90.0,
+      "max": 240.0
+    },
+    "212": {
+      "name": "Alpine Bullhead",
+      "min": 4.0,
+      "avg": 8.0,
+      "max": 11.0
+    },
+    "213": {
+      "name": "Zingel Streber",
+      "min": 7.0,
+      "avg": 11.0,
+      "max": 27.0
+    },
+    "214": {
+      "name": "Pumpkinseed Sunfish",
+      "min": 11.0,
+      "avg": 13.0,
+      "max": 25.0
+    },
+    "215": {
+      "name": "Fourhorned Sculpin",
+      "min": 9.0,
+      "avg": 18.0,
+      "max": 30.0
+    },
+    "216": {
+      "name": "Red-Striped Rasbora",
+      "min": 1.0,
+      "avg": 3.0,
+      "max": 6.0
+    },
+    "217": {
+      "name": "Striped Headstander",
+      "min": 5.0,
+      "avg": 9.0,
+      "max": 22.0
+    },
+    "218": {
+      "name": "Blue Lyretail",
+      "min": 2.0,
+      "avg": 3.0,
+      "max": 7.0
+    },
+    "219": {
+      "name": "Whitebarred Catfish",
+      "min": 5.0,
+      "avg": 9.0,
+      "max": 15.0
+    },
+    "220": {
+      "name": "Kuhli Loach",
+      "min": 5.0,
+      "avg": 7.0,
+      "max": 11.0
+    },
+    "221": {
+      "name": "Freshwater Butterflyfish",
+      "min": 5.0,
+      "avg": 7.0,
+      "max": 13.0
+    },
+    "222": {
+      "name": "Fire Eel",
+      "min": 14.0,
+      "avg": 65.0,
+      "max": 120.0
+    },
+    "223": {
+      "name": "Amazon Leaf Fish",
+      "min": 4.0,
+      "avg": 6.0,
+      "max": 12.0
+    },
+    "224": {
+      "name": "Bowfin",
+      "min": 30.0,
+      "avg": 60.0,
+      "max": 109.0
+    },
+    "225": {
+      "name": "White Sturgeon",
+      "min": 95.0,
+      "avg": 250.0,
+      "max": 610.0
+    },
+    "226": {
+      "name": "Hucho Taimen",
+      "min": 58.0,
+      "avg": 92.0,
+      "max": 210.0
+    },
+    "227": {
+      "name": "Giant Oarfish",
+      "min": 607.0,
+      "avg": 922.0,
+      "max": 1756.0
+    },
+    "228": {
+      "name": "Dwarf Pufferfish",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 3.0
+    },
+    "229": {
+      "name": "Rainbowfish",
+      "min": 3.0,
+      "avg": 8.0,
+      "max": 19.0
+    },
+    "230": {
+      "name": "Paroon Shark",
+      "min": 42.0,
+      "avg": 56.0,
+      "max": 320.0
+    },
+    "231": {
+      "name": "Silver Arowana",
+      "min": 38.0,
+      "avg": 62.0,
+      "max": 90.0
+    },
+    "232": {
+      "name": "Asian Arowana",
+      "min": 33.0,
+      "avg": 58.0,
+      "max": 90.0
+    },
+    "233": {
+      "name": "Siamese Fighting Fish",
+      "min": 4.0,
+      "avg": 5.0,
+      "max": 11.0
+    },
+    "234": {
+      "name": "Congo Pufferfish",
+      "min": 7.0,
+      "avg": 11.0,
+      "max": 18.0
+    },
+    "235": {
+      "name": "Hairy Pufferfish",
+      "min": 2.0,
+      "avg": 7.0,
+      "max": 12.0
+    },
+    "236": {
+      "name": "Chaca Chaca Catfish",
+      "min": 11.0,
+      "avg": 19.0,
+      "max": 32.0
+    },
+    "237": {
+      "name": "Freshwater Lionfish",
+      "min": 11.0,
+      "avg": 19.0,
+      "max": 32.0
+    },
+    "238": {
+      "name": "Sharpnose Sevengill Shark",
+      "min": 67.0,
+      "avg": 90.0,
+      "max": 140.0
+    },
+    "239": {
+      "name": "Frilled Shark",
+      "min": 82.0,
+      "avg": 101.0,
+      "max": 215.0
+    },
+    "240": {
+      "name": "Bramble Shark",
+      "min": 101.0,
+      "avg": 179.0,
+      "max": 310.0
+    },
+    "241": {
+      "name": "Dogfish Shark",
+      "min": 72.0,
+      "avg": 100.0,
+      "max": 160.0
+    },
+    "242": {
+      "name": "Prickly Shark",
+      "min": 210.0,
+      "avg": 275.0,
+      "max": 410.0
+    },
+    "243": {
+      "name": "Angel Shark",
+      "min": 69.0,
+      "avg": 155.0,
+      "max": 244.0
+    },
+    "244": {
+      "name": "Horn Shark",
+      "min": 64.0,
+      "avg": 87.0,
+      "max": 200.0
+    },
+    "245": {
+      "name": "Spotted Wobbegong",
+      "min": 60.0,
+      "avg": 180.0,
+      "max": 320.0
+    },
+    "246": {
+      "name": "Zebra Shark",
+      "min": 50.0,
+      "avg": 127.0,
+      "max": 350.0
+    },
+    "247": {
+      "name": "Nurse Shark",
+      "min": 85.0,
+      "avg": 300.0,
+      "max": 430.0
+    },
+    "248": {
+      "name": "Whale Shark",
+      "min": null,
+      "avg": null,
+      "max": null
+    },
+    "249": {
+      "name": "Barbeled Houndshark",
+      "min": 40.0,
+      "avg": 55.0,
+      "max": 82.0
+    },
+    "250": {
+      "name": "Gollumshark",
+      "min": 67.0,
+      "avg": 70.0,
+      "max": 110.0
+    },
+    "251": {
+      "name": "Coral Catshark",
+      "min": 29.0,
+      "avg": 49.0,
+      "max": 70.0
+    },
+    "252": {
+      "name": "Blue Shark",
+      "min": 210.0,
+      "avg": 335.0,
+      "max": 400.0
+    },
+    "253": {
+      "name": "Tiger Shark",
+      "min": 250.0,
+      "avg": 500.0,
+      "max": 750.0
+    },
+    "254": {
+      "name": "Goblin Shark",
+      "min": 158.0,
+      "avg": 210.0,
+      "max": 617.0
+    },
+    "255": {
+      "name": "Basking Shark",
+      "min": 500.0,
+      "avg": 700.0,
+      "max": 1227.0
+    },
+    "256": {
+      "name": "Megamouth Shark",
+      "min": 311.0,
+      "avg": 540.0,
+      "max": 709.0
+    },
+    "257": {
+      "name": "Thresher Shark",
+      "min": 180.0,
+      "avg": 326.0,
+      "max": 760.0
+    },
+    "258": {
+      "name": "Longfin Mako Shark",
+      "min": 122.0,
+      "avg": 200.0,
+      "max": 417.0
+    },
+    "259": {
+      "name": "Great White Shark",
+      "min": 320.0,
+      "avg": 450.0,
+      "max": 792.0
+    },
+    "260": {
+      "name": "Lake Trout",
+      "min": 42.0,
+      "avg": 50.0,
+      "max": 151.0
+    },
+    "261": {
+      "name": "Chinese Paddlefish",
+      "min": 115.0,
+      "avg": 245.0,
+      "max": 701.0
+    },
+    "262": {
+      "name": "Albino Catfish",
+      "min": 107.0,
+      "avg": 182.0,
+      "max": 620.0
+    },
+    "263": {
+      "name": "Silver Carp",
+      "min": 42.0,
+      "avg": 80.0,
+      "max": 140.0
+    },
+    "264": {
+      "name": "South American Lungfish",
+      "min": 47.0,
+      "avg": 81.0,
+      "max": 125.0
+    },
+    "265": {
+      "name": "Ballan Wrasse",
+      "min": 19.0,
+      "avg": 35.0,
+      "max": 66.0
+    },
+    "266": {
+      "name": "Bowmouth Guitarfish",
+      "min": 51.0,
+      "avg": 115.0,
+      "max": 307.0
+    },
+    "267": {
+      "name": "Giant Grouper",
+      "min": 71.0,
+      "avg": 110.0,
+      "max": 305.0
+    },
+    "268": {
+      "name": "Halibut",
+      "min": 82.0,
+      "avg": 117.0,
+      "max": 366.0
+    },
+    "269": {
+      "name": "Humphead Parrotfish",
+      "min": 45.0,
+      "avg": 72.0,
+      "max": 151.0
+    },
+    "270": {
+      "name": "Spotted Handfish",
+      "min": 5.0,
+      "avg": 10.0,
+      "max": 15.0
+    },
+    "271": {
+      "name": "Leafy Seadragon",
+      "min": 12.0,
+      "avg": 22.0,
+      "max": 45.0
+    },
+    "272": {
+      "name": "Muraena Augusti",
+      "min": 33.0,
+      "avg": 62.0,
+      "max": 131.0
+    },
+    "273": {
+      "name": "Persian Sturgeon",
+      "min": 66.0,
+      "avg": 98.0,
+      "max": 235.0
+    },
+    "274": {
+      "name": "Queen Triggerfish",
+      "min": 15.0,
+      "avg": 31.0,
+      "max": 61.0
+    },
+    "275": {
+      "name": "Starry Sturgeon",
+      "min": 39.0,
+      "avg": 95.0,
+      "max": 220.0
+    },
+    "276": {
+      "name": "European Sea Sturgeon",
+      "min": 90.0,
+      "avg": 160.0,
+      "max": 600.0
+    },
+    "277": {
+      "name": "Red-Tail Golden Arowana",
+      "min": 24.0,
+      "avg": 55.0,
+      "max": 94.0
+    },
+    "278": {
+      "name": "Black Arowana",
+      "min": 15.0,
+      "avg": 39.0,
+      "max": 90.0
+    },
+    "279": {
+      "name": "African Arowana",
+      "min": 15.0,
+      "avg": 42.0,
+      "max": 110.0
+    },
+    "280": {
+      "name": "Green Arowana",
+      "min": 15.0,
+      "avg": 31.0,
+      "max": 62.0
+    },
+    "281": {
+      "name": "Green Red Arowana",
+      "min": 25.0,
+      "avg": 72.0,
+      "max": 125.0
+    },
+    "282": {
+      "name": "Yellow-Tail Arowana",
+      "min": 19.0,
+      "avg": 55.0,
+      "max": 104.0
+    },
+    "283": {
+      "name": "Asian Green Arowana",
+      "min": 28.0,
+      "avg": 75.0,
+      "max": 104.0
+    },
+    "284": {
+      "name": "Platinum Golden Arowana",
+      "min": 28.0,
+      "avg": 69.0,
+      "max": 99.0
+    },
+    "285": {
+      "name": "Jardini Arowana",
+      "min": 45.0,
+      "avg": 55.0,
+      "max": 100.0
+    },
+    "286": {
+      "name": "Blue Malayan Arowana",
+      "min": 16.0,
+      "avg": 45.0,
+      "max": 132.0
+    },
+    "287": {
+      "name": "Red Bellied Pacu",
+      "min": 36.0,
+      "avg": 52.0,
+      "max": 92.0
+    },
+    "300": {
+      "name": "Long-nosed Chimaera",
+      "min": 60.0,
+      "avg": 91.0,
+      "max": 140.0
+    },
+    "301": {
+      "name": "Spearfish Remora",
+      "min": 15.0,
+      "avg": 30.0,
+      "max": 50.0
+    },
+    "302": {
+      "name": "Scrawled Filefish",
+      "min": 30.0,
+      "avg": 55.0,
+      "max": 110.0
+    },
+    "303": {
+      "name": "Treefish",
+      "min": 14.0,
+      "avg": 23.0,
+      "max": 41.0
+    },
+    "304": {
+      "name": "RibbonEel",
+      "min": 43.0,
+      "avg": 79.0,
+      "max": 130.0
+    },
+    "305": {
+      "name": "Giant Oceanic Manta Ray",
+      "min": 120.0,
+      "avg": 670.0,
+      "max": 910.0
+    },
+    "306": {
+      "name": "Alabama Sturgeon",
+      "min": 20.0,
+      "avg": 40.0,
+      "max": 79.0
+    },
+    "307": {
+      "name": "Giant Squid",
+      "min": 150.0,
+      "avg": 400.0,
+      "max": 1300.0
+    },
+    "308": {
+      "name": "Swordfish",
+      "min": 101.0,
+      "avg": 300.0,
+      "max": 450.0
+    },
+    "309": {
+      "name": "Gyrodus",
+      "min": 17.0,
+      "avg": 30.0,
+      "max": 55.0
+    },
+    "310": {
+      "name": "Acanthodes",
+      "min": 24.0,
+      "avg": 40.0,
+      "max": 58.0
+    },
+    "311": {
+      "name": "Antiarchi",
+      "min": 20.0,
+      "avg": 30.0,
+      "max": 104.0
+    },
+    "312": {
+      "name": "Dunkleosteus",
+      "min": 180.0,
+      "avg": 459.0,
+      "max": 804.0
+    },
+    "313": {
+      "name": "Xiphactinus",
+      "min": 97.0,
+      "avg": 400.0,
+      "max": 621.0
+    },
+    "314": {
+      "name": "Titanichthys",
+      "min": 211.0,
+      "avg": 301.0,
+      "max": 702.0
+    },
+    "315": {
+      "name": "Thelodus",
+      "min": 11.0,
+      "avg": 13.0,
+      "max": 18.0
+    },
+    "316": {
+      "name": "Osteolepis",
+      "min": 11.0,
+      "avg": 16.0,
+      "max": 23.0
+    },
+    "317": {
+      "name": "Pteraspis",
+      "min": 15.0,
+      "avg": 22.0,
+      "max": 30.0
+    },
+    "318": {
+      "name": "Platysomus",
+      "min": 14.0,
+      "avg": 18.0,
+      "max": 22.0
+    },
+    "319": {
+      "name": "Cheirolepis",
+      "min": 42.0,
+      "avg": 55.0,
+      "max": 65.0
+    },
+    "320": {
+      "name": "Materpiscis",
+      "min": 7.0,
+      "avg": 17.0,
+      "max": 28.0
+    },
+    "321": {
+      "name": "Macropoma",
+      "min": 18.0,
+      "avg": 28.0,
+      "max": 61.0
+    },
+    "322": {
+      "name": "Leedsichthys",
+      "min": 520.0,
+      "avg": 991.0,
+      "max": 1650.0
+    },
+    "323": {
+      "name": "Hyneria",
+      "min": 110.0,
+      "avg": 200.0,
+      "max": 546.0
+    },
+    "324": {
+      "name": "Helicoprion",
+      "min": 101.0,
+      "avg": 281.0,
+      "max": 430.0
+    },
+    "325": {
+      "name": "Megalodon",
+      "min": 1140.0,
+      "avg": 1457.0,
+      "max": 1800.0
+    },
+    "326": {
+      "name": "Arandaspis",
+      "min": 12.0,
+      "avg": 14.0,
+      "max": 16.0
+    },
+    "327": {
+      "name": "Aspidorhynchus",
+      "min": 46.0,
+      "avg": 59.0,
+      "max": 81.0
+    },
+    "328": {
+      "name": "Cladoselache",
+      "min": 98.0,
+      "avg": 116.0,
+      "max": 172.0
+    },
+    "329": {
+      "name": "Cheiracanthus",
+      "min": 21.0,
+      "avg": 28.0,
+      "max": 38.0
+    },
+    "330": {
+      "name": "Cobelodus",
+      "min": 132.0,
+      "avg": 175.0,
+      "max": 210.0
+    },
+    "331": {
+      "name": "Coccosteus",
+      "min": 19.0,
+      "avg": 24.0,
+      "max": 40.0
+    },
+    "332": {
+      "name": "Dapedium",
+      "min": 9.0,
+      "avg": 24.0,
+      "max": 40.0
+    },
+    "333": {
+      "name": "Drepanaspis",
+      "min": 18.0,
+      "avg": 30.0,
+      "max": 96.0
+    },
+    "334": {
+      "name": "Enchodus",
+      "min": 52.0,
+      "avg": 78.0,
+      "max": 155.0
+    },
+    "335": {
+      "name": "Gyrosteus",
+      "min": 104.0,
+      "avg": 300.0,
+      "max": 520.0
+    },
+    "336": {
+      "name": "Moythomasia",
+      "min": 7.0,
+      "avg": 9.0,
+      "max": 11.0
+    },
+    "337": {
+      "name": "Orthacanthus",
+      "min": 122.0,
+      "avg": 175.0,
+      "max": 318.0
+    },
+    "338": {
+      "name": "Pharyngolepis",
+      "min": 7.0,
+      "avg": 13.0,
+      "max": 18.0
+    },
+    "339": {
+      "name": "Pikaia",
+      "min": 4.0,
+      "avg": 5.0,
+      "max": 7.0
+    },
+    "340": {
+      "name": "Saurichthys",
+      "min": 55.0,
+      "avg": 78.0,
+      "max": 130.0
+    },
+    "341": {
+      "name": "Semionotus",
+      "min": 30.0,
+      "avg": 46.0,
+      "max": 73.0
+    },
+    "342": {
+      "name": "Stethacanthus",
+      "min": 63.0,
+      "avg": 75.0,
+      "max": 194.0
+    },
+    "343": {
+      "name": "Xenacanthus",
+      "min": 43.0,
+      "avg": 66.0,
+      "max": 98.0
+    },
+    "400": {
+      "name": "Blue Tang",
+      "min": 7.0,
+      "avg": 15.0,
+      "max": 38.0
+    },
+    "401": {
+      "name": "Hogfish",
+      "min": 16.0,
+      "avg": 44.0,
+      "max": 91.0
+    },
+    "402": {
+      "name": "Trumpetfish",
+      "min": 20.0,
+      "avg": 47.0,
+      "max": 103.0
+    },
+    "403": {
+      "name": "Bluehead Wrasse",
+      "min": 3.0,
+      "avg": 7.0,
+      "max": 15.0
+    },
+    "404": {
+      "name": "Spanish Hogfish",
+      "min": 9.0,
+      "avg": 19.0,
+      "max": 41.0
+    },
+    "405": {
+      "name": "Queen Parrotfish",
+      "min": 16.0,
+      "avg": 32.0,
+      "max": 61.0
+    },
+    "406": {
+      "name": "Blackbar Soldierfish",
+      "min": 9.0,
+      "avg": 14.0,
+      "max": 27.0
+    },
+    "407": {
+      "name": "Sand Tilefish",
+      "min": 12.0,
+      "avg": 23.0,
+      "max": 45.0
+    },
+    "408": {
+      "name": "Yellowhead Wrasse",
+      "min": 4.0,
+      "avg": 12.0,
+      "max": 19.0
+    },
+    "409": {
+      "name": "Glasseye Snapper",
+      "min": 10.0,
+      "avg": 26.0,
+      "max": 53.0
+    },
+    "410": {
+      "name": "Yellow Tang",
+      "min": 7.0,
+      "avg": 11.0,
+      "max": 24.0
+    },
+    "411": {
+      "name": "Fantail Filefish",
+      "min": 3.0,
+      "avg": 6.0,
+      "max": 12.0
+    },
+    "412": {
+      "name": "Blue-spotted Grouper",
+      "min": 15.0,
+      "avg": 31.0,
+      "max": 60.0
+    },
+    "413": {
+      "name": "Bird Wrasse",
+      "min": 9.0,
+      "avg": 17.0,
+      "max": 35.0
+    },
+    "414": {
+      "name": "Moorish Idol",
+      "min": 6.0,
+      "avg": 10.0,
+      "max": 23.0
+    },
+    "415": {
+      "name": "Ornate Butterflyfish",
+      "min": 5.0,
+      "avg": 9.0,
+      "max": 18.0
+    },
+    "416": {
+      "name": "Blue Parrotfish",
+      "min": 29.0,
+      "avg": 55.0,
+      "max": 120.0
+    },
+    "417": {
+      "name": "Picasso Triggerfish",
+      "min": 7.0,
+      "avg": 13.0,
+      "max": 25.0
+    },
+    "418": {
+      "name": "Yellowtail Wrasse",
+      "min": 5.0,
+      "avg": 11.0,
+      "max": 22.0
+    },
+    "419": {
+      "name": "Pinktail Triggerfish",
+      "min": 12.0,
+      "avg": 25.0,
+      "max": 40.0
+    },
+    "420": {
+      "name": "Bermuda Chub",
+      "min": 18.0,
+      "avg": 35.0,
+      "max": 76.0
+    },
+    "421": {
+      "name": "Banded Butterflyfish",
+      "min": 3.0,
+      "avg": 7.0,
+      "max": 15.0
+    },
+    "422": {
+      "name": "Peacock Flounder",
+      "min": 12.0,
+      "avg": 25.0,
+      "max": 51.0
+    },
+    "423": {
+      "name": "Rock Beauty",
+      "min": 6.0,
+      "avg": 12.0,
+      "max": 25.0
+    },
+    "424": {
+      "name": "Spotted Eagle Ray",
+      "min": 125.0,
+      "avg": 250.0,
+      "max": 500.0
+    },
+    "425": {
+      "name": "Bigfin Reef Squid",
+      "min": 10.0,
+      "avg": 20.0,
+      "max": 40.0
+    },
+    "426": {
+      "name": "Midnight Parrotfish",
+      "min": 20.0,
+      "avg": 45.0,
+      "max": 106.0
+    },
+    "427": {
+      "name": "Palometa",
+      "min": 13.0,
+      "avg": 25.0,
+      "max": 50.0
+    },
+    "428": {
+      "name": "Titan Triggerfish",
+      "min": 20.0,
+      "avg": 39.0,
+      "max": 75.0
+    },
+    "429": {
+      "name": "Bluestripe Snapper",
+      "min": 9.0,
+      "avg": 17.0,
+      "max": 40.0
+    },
+    "430": {
+      "name": "Phantom Bannerfish",
+      "min": 4.0,
+      "avg": 8.0,
+      "max": 17.0
+    },
+    "431": {
+      "name": "Oceanic Whitetip Shark",
+      "min": 100.0,
+      "avg": 200.0,
+      "max": 402.0
+    },
+    "432": {
+      "name": "Sandbar Shark",
+      "min": 63.0,
+      "avg": 125.0,
+      "max": 253.0
+    },
+    "433": {
+      "name": "Spot-tail Shark",
+      "min": 64.0,
+      "avg": 131.0,
+      "max": 165.0
+    },
+    "434": {
+      "name": "Cookiecutter Shark",
+      "min": 12.0,
+      "avg": 23.0,
+      "max": 56.0
+    },
+    "435": {
+      "name": "Lemon Shark",
+      "min": 80.0,
+      "avg": 160.0,
+      "max": 340.0
+    },
+    "436": {
+      "name": "Milk Shark",
+      "min": 42.0,
+      "avg": 84.0,
+      "max": 175.0
+    },
+    "437": {
+      "name": "Red-lipped batfish",
+      "min": 9.0,
+      "avg": 21.0,
+      "max": 44.0
+    },
+    "438": {
+      "name": "Orange-Banded Pipefish",
+      "min": 4.0,
+      "avg": 9.0,
+      "max": 19.0
+    },
+    "439": {
+      "name": "Bluespine Unicornfish",
+      "min": 17.0,
+      "avg": 35.0,
+      "max": 72.0
+    },
+    "440": {
+      "name": "Cylindrical lanternshark",
+      "min": 6.0,
+      "avg": 10.0,
+      "max": 21.0
+    },
+    "441": {
+      "name": "Checkerboard Wrasse",
+      "min": 7.0,
+      "avg": 14.0,
+      "max": 27.0
+    },
+    "442": {
+      "name": "Tiger Grouper",
+      "min": 30.0,
+      "avg": 52.0,
+      "max": 105.0
+    },
+    "443": {
+      "name": "Fairy Basslet",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 8.0
+    },
+    "444": {
+      "name": "Graysby",
+      "min": 10.0,
+      "avg": 20.0,
+      "max": 44.0
+    },
+    "445": {
+      "name": "Longnose Butterfly",
+      "min": 5.0,
+      "avg": 11.0,
+      "max": 23.0
+    },
+    "446": {
+      "name": "Bluefin Trevally",
+      "min": 16.0,
+      "avg": 49.0,
+      "max": 117.0
+    },
+    "447": {
+      "name": "Minute Leatherjacket",
+      "min": 1.0,
+      "avg": 3.0,
+      "max": 5.0
+    },
+    "448": {
+      "name": "White-Spotted Damsel",
+      "min": 3.0,
+      "avg": 6.0,
+      "max": 13.0
+    },
+    "449": {
+      "name": "Pennant Coralfish",
+      "min": 9.0,
+      "avg": 14.0,
+      "max": 26.0
+    },
+    "450": {
+      "name": "Mexican Hogfish",
+      "min": 18.0,
+      "avg": 35.0,
+      "max": 76.0
+    },
+    "451": {
+      "name": "Whitespotted boxfish",
+      "min": 6.0,
+      "avg": 12.0,
+      "max": 25.0
+    },
+    "452": {
+      "name": "Black Triggerfish",
+      "min": 11.0,
+      "avg": 23.0,
+      "max": 46.0
+    },
+    "453": {
+      "name": "Blue Ring Angelfish",
+      "min": 12.0,
+      "avg": 18.0,
+      "max": 31.0
+    },
+    "454": {
+      "name": "Devils Hole Pupfish",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 3.0
+    },
+    "455": {
+      "name": "Redtail Catfish",
+      "min": 45.0,
+      "avg": 65.0,
+      "max": 150.0
+    },
+    "456": {
+      "name": "Roosterfish",
+      "min": 51.0,
+      "avg": 85.0,
+      "max": 173.0
+    },
+    "500": {
+      "name": "Zebra Moray",
+      "min": 37.0,
+      "avg": 74.0,
+      "max": 152.0
+    },
+    "501": {
+      "name": "Snowflake Moray",
+      "min": 26.0,
+      "avg": 51.0,
+      "max": 102.0
+    },
+    "502": {
+      "name": "Green Moray",
+      "min": 62.0,
+      "avg": 123.0,
+      "max": 253.0
+    },
+    "503": {
+      "name": "Spotted Moray",
+      "min": 50.0,
+      "avg": 100.0,
+      "max": 196.0
+    },
+    "504": {
+      "name": "Yellowmargin Moray",
+      "min": 38.0,
+      "avg": 70.0,
+      "max": 150.0
+    },
+    "505": {
+      "name": "Leopard Moray",
+      "min": 23.0,
+      "avg": 44.0,
+      "max": 92.0
+    },
+    "506": {
+      "name": "Goldentail Moray",
+      "min": 19.0,
+      "avg": 39.0,
+      "max": 71.0
+    },
+    "507": {
+      "name": "Yellow-mouth Moray",
+      "min": 36.0,
+      "avg": 75.0,
+      "max": 182.0
+    },
+    "508": {
+      "name": "Fangtooth Moray",
+      "min": 26.0,
+      "avg": 51.0,
+      "max": 120.0
+    },
+    "509": {
+      "name": "Paint-Spotted Moray",
+      "min": 30.0,
+      "avg": 65.0,
+      "max": 141.0
+    },
+    "510": {
+      "name": "Whitemouth Moray",
+      "min": 27.0,
+      "avg": 56.0,
+      "max": 123.0
+    },
+    "511": {
+      "name": "Dragon Moray",
+      "min": 20.0,
+      "avg": 42.0,
+      "max": 92.0
+    },
+    "512": {
+      "name": "Chain Moray",
+      "min": 25.0,
+      "avg": 50.0,
+      "max": 165.0
+    },
+    "513": {
+      "name": "Blackcheek Moray",
+      "min": 21.0,
+      "avg": 42.0,
+      "max": 100.0
+    },
+    "514": {
+      "name": "Viper Moray",
+      "min": 60.0,
+      "avg": 119.0,
+      "max": 254.0
+    },
+    "515": {
+      "name": "Yellowhead Moray",
+      "min": 19.0,
+      "avg": 39.0,
+      "max": 80.0
+    },
+    "516": {
+      "name": "White-Eyed Moray",
+      "min": 16.0,
+      "avg": 33.0,
+      "max": 66.0
+    },
+    "517": {
+      "name": "Salpa Maggiore",
+      "min": 6.0,
+      "avg": 12.0,
+      "max": 25.0
+    },
+    "518": {
+      "name": "French Grunt",
+      "min": 5.0,
+      "avg": 10.0,
+      "max": 30.0
+    },
+    "519": {
+      "name": "Harlequin Bass",
+      "min": 7.0,
+      "avg": 14.0,
+      "max": 29.0
+    },
+    "520": {
+      "name": "Schoolmaster Snapper",
+      "min": 11.0,
+      "avg": 20.0,
+      "max": 45.0
+    },
+    "521": {
+      "name": "Sand Diver",
+      "min": 10.0,
+      "avg": 21.0,
+      "max": 46.0
+    },
+    "522": {
+      "name": "Porkfish",
+      "min": 10.0,
+      "avg": 19.0,
+      "max": 41.0
+    },
+    "523": {
+      "name": "Clown Frogfish",
+      "min": 4.0,
+      "avg": 8.0,
+      "max": 15.0
+    },
+    "524": {
+      "name": "Broomtail Wrasse",
+      "min": 16.0,
+      "avg": 32.0,
+      "max": 50.0
+    },
+    "525": {
+      "name": "Mirror Carp",
+      "min": 39.0,
+      "avg": 65.0,
+      "max": 152.0
+    },
+    "526": {
+      "name": "Coho Salmon",
+      "min": 19.0,
+      "avg": 40.0,
+      "max": 99.0
+    },
+    "527": {
+      "name": "Long-finned Eel",
+      "min": 29.0,
+      "avg": 51.0,
+      "max": 120.0
+    },
+    "528": {
+      "name": "Albino Alligator Gar",
+      "min": 60.0,
+      "avg": 120.0,
+      "max": 299.0
+    },
+    "529": {
+      "name": "Japanese Eel",
+      "min": 24.0,
+      "avg": 49.0,
+      "max": 102.0
+    },
+    "530": {
+      "name": "Hybrid Striped Bass",
+      "min": 13.0,
+      "avg": 26.0,
+      "max": 55.0
+    },
+    "531": {
+      "name": "White Bass",
+      "min": 12.0,
+      "avg": 24.0,
+      "max": 49.0
+    },
+    "532": {
+      "name": "Striped Bass",
+      "min": 45.0,
+      "avg": 90.0,
+      "max": 180.0
+    },
+    "533": {
+      "name": "Long-snouted Lancetfish",
+      "min": 53.0,
+      "avg": 107.0,
+      "max": 215.0
+    },
+    "600": {
+      "name": "Grass Carp",
+      "min": 29.0,
+      "avg": 60.0,
+      "max": 160.0
+    },
+    "601": {
+      "name": "Bighead Carp",
+      "min": 32.0,
+      "avg": 70.0,
+      "max": 150.0
+    },
+    "602": {
+      "name": "Mrigal Carp",
+      "min": 20.0,
+      "avg": 60.0,
+      "max": 101.0
+    },
+    "603": {
+      "name": "Black Sharkminnow",
+      "min": 20.0,
+      "avg": 60.0,
+      "max": 90.0
+    },
+    "604": {
+      "name": "Atlantic Needlefish",
+      "min": 21.0,
+      "avg": 60.0,
+      "max": 111.0
+    },
+    "605": {
+      "name": "Gold Nugget Pleco",
+      "min": 14.0,
+      "avg": 23.0,
+      "max": 31.0
+    },
+    "606": {
+      "name": "Senegal Bichir",
+      "min": 13.0,
+      "avg": 48.0,
+      "max": 80.0
+    },
+    "607": {
+      "name": "Piraíba Catfish",
+      "min": 58.0,
+      "avg": 116.0,
+      "max": 360.0
+    },
+    "608": {
+      "name": "Mbu Pufferfish",
+      "min": 22.0,
+      "avg": 35.0,
+      "max": 67.0
+    },
+    "609": {
+      "name": "Black Ghost Knifefish",
+      "min": 14.0,
+      "avg": 28.0,
+      "max": 53.0
+    },
+    "610": {
+      "name": "Zebra Pleco",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 8.0
+    },
+    "611": {
+      "name": "Corydoras Julii",
+      "min": 3.0,
+      "avg": 4.0,
+      "max": 6.0
+    },
+    "612": {
+      "name": "Wrestling Halfbeak",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 8.0
+    },
+    "613": {
+      "name": "Amur Pike",
+      "min": 39.0,
+      "avg": 62.0,
+      "max": 115.0
+    },
+    "614": {
+      "name": "Ayu",
+      "min": 20.0,
+      "avg": 32.0,
+      "max": 70.0
+    },
+    "615": {
+      "name": "Clown Loach",
+      "min": 17.0,
+      "avg": 24.0,
+      "max": 52.0
+    },
+    "616": {
+      "name": "Largetooth Sawfish",
+      "min": 238.0,
+      "avg": 477.0,
+      "max": 705.0
+    },
+    "617": {
+      "name": "Black Molly",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 9.0
+    },
+    "618": {
+      "name": "White Crappie",
+      "min": 12.0,
+      "avg": 25.0,
+      "max": 49.0
+    },
+    "619": {
+      "name": "Clown Killi",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 4.0
+    },
+    "620": {
+      "name": "Frontosa Cichlid",
+      "min": 11.0,
+      "avg": 20.0,
+      "max": 40.0
+    },
+    "621": {
+      "name": "Tire Track Eel",
+      "min": 23.0,
+      "avg": 46.0,
+      "max": 91.0
+    },
+    "700": {
+      "name": "Cyclops Shark",
+      "min": 21.0,
+      "avg": 39.0,
+      "max": 56.0
+    },
+    "701": {
+      "name": "Pelican Eel",
+      "min": 23.0,
+      "avg": 55.0,
+      "max": 89.0
+    },
+    "702": {
+      "name": "Meadia Roseni",
+      "min": 22.0,
+      "avg": 41.0,
+      "max": 76.0
+    },
+    "703": {
+      "name": "Blobfish",
+      "min": 14.0,
+      "avg": 30.0,
+      "max": 46.0
+    },
+    "704": {
+      "name": "Angler Monkfish",
+      "min": 35.0,
+      "avg": 100.0,
+      "max": 210.0
+    },
+    "705": {
+      "name": "Stareater",
+      "min": 9.0,
+      "avg": 16.0,
+      "max": 21.0
+    },
+    "706": {
+      "name": "Sarcastic Fringehead",
+      "min": 12.0,
+      "avg": 14.0,
+      "max": 32.0
+    },
+    "707": {
+      "name": "White-spotted Puffer",
+      "min": 21.0,
+      "avg": 32.0,
+      "max": 50.0
+    },
+    "708": {
+      "name": "Gold-spotted Rabbitfish",
+      "min": 11.0,
+      "avg": 22.0,
+      "max": 43.0
+    },
+    "709": {
+      "name": "Tomato Clownfish",
+      "min": 5.0,
+      "avg": 11.0,
+      "max": 14.0
+    },
+    "710": {
+      "name": "Blue-Green Chromis",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 10.0
+    },
+    "711": {
+      "name": "Potter's Angelfish",
+      "min": 3.0,
+      "avg": 6.0,
+      "max": 11.0
+    },
+    "712": {
+      "name": "Fiddler Ray",
+      "min": 41.0,
+      "avg": 62.0,
+      "max": 90.0
+    },
+    "713": {
+      "name": "Longhorn Cowfish",
+      "min": 12.0,
+      "avg": 25.0,
+      "max": 53.0
+    },
+    "714": {
+      "name": "Cortez Rainbow Wrasse",
+      "min": 8.0,
+      "avg": 13.0,
+      "max": 16.0
+    },
+    "715": {
+      "name": "Black Dragonfish",
+      "min": 5.0,
+      "avg": 41.0,
+      "max": 53.0
+    },
+    "716": {
+      "name": "Orange-spotted Snakehead",
+      "min": 14.0,
+      "avg": 31.0,
+      "max": 40.0
+    },
+    "717": {
+      "name": "Redfin Pickerel",
+      "min": 28.0,
+      "avg": 33.0,
+      "max": 42.0
+    },
+    "718": {
+      "name": "Grass Pickerel",
+      "min": 25.0,
+      "avg": 31.0,
+      "max": 38.0
+    },
+    "719": {
+      "name": "Golden Pike",
+      "min": 27.0,
+      "avg": 63.0,
+      "max": 140.0
+    },
+    "720": {
+      "name": "Butterfly Cichlid",
+      "min": 2.0,
+      "avg": 3.0,
+      "max": 4.0
+    },
+    "721": {
+      "name": "Panther Grouper",
+      "min": 23.0,
+      "avg": 39.0,
+      "max": 70.0
+    },
+    "722": {
+      "name": "Hound Needlefish",
+      "min": 42.0,
+      "avg": 78.0,
+      "max": 150.0
+    },
+    "723": {
+      "name": "Milkfish",
+      "min": 43.0,
+      "avg": 100.0,
+      "max": 170.0
+    },
+    "724": {
+      "name": "Longnose Sawshark",
+      "min": 54.0,
+      "avg": 92.0,
+      "max": 137.0
+    },
+    "725": {
+      "name": "Malawi Eye Biter",
+      "min": 12.0,
+      "avg": 18.0,
+      "max": 23.0
+    },
+    "726": {
+      "name": "Weedy Seadragon",
+      "min": 16.0,
+      "avg": 31.0,
+      "max": 45.0
+    },
+    "727": {
+      "name": "Indian Glass Fish",
+      "min": 4.0,
+      "avg": 7.0,
+      "max": 9.0
+    },
+    "728": {
+      "name": "Australian Ghostshark",
+      "min": 50.0,
+      "avg": 70.0,
+      "max": 150.0
+    },
+    "729": {
+      "name": "Humpback Batfish",
+      "min": 14.0,
+      "avg": 29.0,
+      "max": 65.0
+    },
+    "730": {
+      "name": "Dragon Wrasse",
+      "min": 10.0,
+      "avg": 20.0,
+      "max": 30.0
+    },
+    "731": {
+      "name": "Red Indianfish",
+      "min": 13.0,
+      "avg": 20.0,
+      "max": 27.0
+    },
+    "732": {
+      "name": "Deepsea Lizardfish",
+      "min": 34.0,
+      "avg": 48.0,
+      "max": 70.0
+    },
+    "733": {
+      "name": "Black Alligator Gar",
+      "min": 60.0,
+      "avg": 120.0,
+      "max": 299.0
+    },
+    "734": {
+      "name": "Oriental Sweetlips",
+      "min": 14.0,
+      "avg": 39.0,
+      "max": 72.0
+    },
+    "735": {
+      "name": "Elegant Firefish",
+      "min": 4.0,
+      "avg": 7.0,
+      "max": 9.0
+    },
+    "736": {
+      "name": "Chevron Butterflyfish",
+      "min": 12.0,
+      "avg": 14.0,
+      "max": 20.0
+    },
+    "737": {
+      "name": "Lemonpeel Angelfish",
+      "min": 8.0,
+      "avg": 10.0,
+      "max": 14.0
+    },
+    "738": {
+      "name": "Ocellated Pufferfish",
+      "min": 7.0,
+      "avg": 10.0,
+      "max": 15.0
+    },
+    "739": {
+      "name": "Common Ponyfish ",
+      "min": 14.0,
+      "avg": 20.0,
+      "max": 28.0
+    },
+    "740": {
+      "name": "Neon Tetra",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 5.0
+    },
+    "741": {
+      "name": "Satanoperca",
+      "min": 10.0,
+      "avg": 12.0,
+      "max": 15.0
+    },
+    "742": {
+      "name": "Pearl Danio",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 7.0
+    },
+    "743": {
+      "name": "Giant Kokopu",
+      "min": 22.0,
+      "avg": 30.0,
+      "max": 58.0
+    },
+    "744": {
+      "name": "Amur Sturgeon",
+      "min": 72.0,
+      "avg": 135.0,
+      "max": 320.0
+    },
+    "745": {
+      "name": "Giant Devil Ray",
+      "min": 129.0,
+      "avg": 180.0,
+      "max": 520.0
+    },
+    "746": {
+      "name": "Rusty Parrotfish",
+      "min": 11.0,
+      "avg": 21.0,
+      "max": 41.0
+    },
+    "747": {
+      "name": "Emperor Angelfish",
+      "min": 9.0,
+      "avg": 20.0,
+      "max": 41.0
+    },
+    "748": {
+      "name": "Ornate Ghost Pipefish",
+      "min": 5.0,
+      "avg": 10.0,
+      "max": 16.0
+    },
+    "749": {
+      "name": "Crested Bullhead Shark",
+      "min": 38.0,
+      "avg": 75.0,
+      "max": 150.0
+    },
+    "750": {
+      "name": "Pink Frogfish",
+      "min": 9.0,
+      "avg": 19.0,
+      "max": 38.0
+    },
+    "751": {
+      "name": "Pineapplefish",
+      "min": 8.0,
+      "avg": 14.0,
+      "max": 22.0
+    },
+    "752": {
+      "name": "Marine Betta",
+      "min": 9.0,
+      "avg": 13.0,
+      "max": 20.0
+    },
+    "753": {
+      "name": "Northern Lampfish",
+      "min": 4.0,
+      "avg": 8.0,
+      "max": 13.0
+    },
+    "754": {
+      "name": "Moon Wrasse",
+      "min": 17.0,
+      "avg": 31.0,
+      "max": 45.0
+    },
+    "755": {
+      "name": "Longnose Hawkfish",
+      "min": 5.0,
+      "avg": 7.0,
+      "max": 13.0
+    },
+    "756": {
+      "name": "Yellow Boxfish",
+      "min": 11.0,
+      "avg": 19.0,
+      "max": 45.0
+    },
+    "757": {
+      "name": "Achilles Tang",
+      "min": 9.0,
+      "avg": 13.0,
+      "max": 25.0
+    },
+    "758": {
+      "name": "Yangtze Sturgeon",
+      "min": 43.0,
+      "avg": 73.0,
+      "max": 252.0
+    },
+    "759": {
+      "name": "Persian Carpet Sole",
+      "min": 4.0,
+      "avg": 11.0,
+      "max": 18.0
+    },
+    "760": {
+      "name": "Emperor Red Snapper",
+      "min": 19.0,
+      "avg": 38.0,
+      "max": 116.0
+    },
+    "761": {
+      "name": "Basketfish",
+      "min": 4.0,
+      "avg": 6.0,
+      "max": 15.0
+    },
+    "762": {
+      "name": "Red-striped Goby",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 4.0
+    },
+    "763": {
+      "name": "Siberian Sturgeon",
+      "min": 61.0,
+      "avg": 105.0,
+      "max": 204.0
+    },
+    "764": {
+      "name": "Shortnose Sturgeon",
+      "min": 44.0,
+      "avg": 55.0,
+      "max": 143.0
+    },
+    "765": {
+      "name": "Florida Gar",
+      "min": 42.0,
+      "avg": 59.0,
+      "max": 132.0
+    },
+    "800": {
+      "name": "Yellowfin Tuna",
+      "min": 62.0,
+      "avg": 100.0,
+      "max": 240.0
+    },
+    "801": {
+      "name": "Bigeye Tuna",
+      "min": 120.0,
+      "avg": 180.0,
+      "max": 251.0
+    },
+    "802": {
+      "name": "Pacific Bluefin Tuna",
+      "min": 145.0,
+      "avg": 200.0,
+      "max": 305.0
+    },
+    "803": {
+      "name": "Black Marlin",
+      "min": 265.0,
+      "avg": 300.0,
+      "max": 465.0
+    },
+    "804": {
+      "name": "Striped Marlin",
+      "min": 190.0,
+      "avg": 250.0,
+      "max": 420.0
+    },
+    "805": {
+      "name": "White Marlin",
+      "min": 140.0,
+      "avg": 210.0,
+      "max": 301.0
+    },
+    "806": {
+      "name": "Sharpfin Barracuda",
+      "min": 30.0,
+      "avg": 50.0,
+      "max": 80.0
+    },
+    "807": {
+      "name": "Pelican Barracuda",
+      "min": 33.0,
+      "avg": 44.0,
+      "max": 91.0
+    },
+    "808": {
+      "name": "Yellowtail Barracuda",
+      "min": 19.0,
+      "avg": 30.0,
+      "max": 60.0
+    },
+    "809": {
+      "name": "Bigeye Barracuda",
+      "min": 25.0,
+      "avg": 50.0,
+      "max": 75.0
+    },
+    "810": {
+      "name": "Spotted Gar",
+      "min": 40.0,
+      "avg": 72.0,
+      "max": 150.0
+    },
+    "811": {
+      "name": "Betta Brownorum",
+      "min": 2.0,
+      "avg": 3.0,
+      "max": 4.0
+    },
+    "812": {
+      "name": "Death Valley Pupfish",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 8.0
+    },
+    "813": {
+      "name": "Spotted Pike-characin",
+      "min": 19.0,
+      "avg": 23.0,
+      "max": 32.0
+    },
+    "814": {
+      "name": "Spikefin Goby",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 3.0
+    },
+    "815": {
+      "name": "Pacific Barracuda",
+      "min": 56.0,
+      "avg": 90.0,
+      "max": 145.0
+    },
+    "816": {
+      "name": "Guachanche Barracuda",
+      "min": 56.0,
+      "avg": 70.0,
+      "max": 200.0
+    },
+    "817": {
+      "name": "Heller's Barracuda",
+      "min": 19.0,
+      "avg": 40.0,
+      "max": 80.0
+    },
+    "818": {
+      "name": "Pickhandle Barracuda",
+      "min": 77.0,
+      "avg": 120.0,
+      "max": 150.0
+    },
+    "819": {
+      "name": "Australian Barracuda",
+      "min": 48.0,
+      "avg": 78.0,
+      "max": 103.0
+    },
+    "1001": {
+      "name": "Smalltooth Sawfish",
+      "min": 555.0,
+      "avg": 628.0,
+      "max": 750.0
+    },
+    "1002": {
+      "name": "Common Sawfish",
+      "min": 329.0,
+      "avg": 639.0,
+      "max": 752.0
+    },
+    "1003": {
+      "name": "Spotted Sicklefish",
+      "min": 16.0,
+      "avg": 25.0,
+      "max": 50.0
+    },
+    "1004": {
+      "name": "Blind Cave Eel",
+      "min": 18.0,
+      "avg": 34.0,
+      "max": 40.0
+    },
+    "1005": {
+      "name": "Golden Trevally",
+      "min": 29.0,
+      "avg": 47.0,
+      "max": 120.0
+    },
+    "1006": {
+      "name": "Bonnethead Shark",
+      "min": 55.0,
+      "avg": 72.0,
+      "max": 150.0
+    },
+    "1007": {
+      "name": "Winghead Shark",
+      "min": 96.0,
+      "avg": 120.0,
+      "max": 190.0
+    },
+    "1008": {
+      "name": "Blue-bellied Night Wanderer",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 3.0
+    },
+    "1009": {
+      "name": "American Barrelfish",
+      "min": 22.0,
+      "avg": 45.0,
+      "max": 91.0
+    },
+    "1010": {
+      "name": "Marcusenius Furcidens",
+      "min": 8.0,
+      "avg": 16.0,
+      "max": 29.0
+    },
+    "1011": {
+      "name": "Red Phantom Tetra",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 3.0
+    },
+    "1012": {
+      "name": "Black Diamond Cichlid",
+      "min": 11.0,
+      "avg": 21.0,
+      "max": 29.0
+    },
+    "1013": {
+      "name": "Piraya",
+      "min": 13.0,
+      "avg": 27.0,
+      "max": 50.0
+    },
+    "1014": {
+      "name": "Austrolebias Adloffi",
+      "min": 1.0,
+      "avg": 3.0,
+      "max": 5.0
+    },
+    "1100": {
+      "name": "Candy Basslet",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 6.0
+    },
+    "1101": {
+      "name": "Orangespotted Soapfish",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 6.0
+    },
+    "1102": {
+      "name": "Garish Hind",
+      "min": 16.0,
+      "avg": 24.0,
+      "max": 43.0
+    },
+    "1103": {
+      "name": "Masked Angelfish",
+      "min": 6.0,
+      "avg": 12.0,
+      "max": 21.0
+    },
+    "1104": {
+      "name": "Peppermint Angelfish",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 7.0
+    },
+    "1105": {
+      "name": "Albacore Tuna",
+      "min": 62.0,
+      "avg": 100.0,
+      "max": 140.0
+    },
+    "1106": {
+      "name": "Southern Bluefin Tuna",
+      "min": 79.0,
+      "avg": 160.0,
+      "max": 245.0
+    },
+    "1107": {
+      "name": "Blackfin Tuna",
+      "min": 52.0,
+      "avg": 70.0,
+      "max": 110.0
+    },
+    "1108": {
+      "name": "Longtail Tuna",
+      "min": 39.0,
+      "avg": 70.0,
+      "max": 145.0
+    },
+    "1109": {
+      "name": "Bullet Tuna",
+      "min": 21.0,
+      "avg": 35.0,
+      "max": 50.0
+    },
+    "1110": {
+      "name": "Aphyonidae",
+      "min": 9.0,
+      "avg": 14.0,
+      "max": 23.0
+    },
+    "1111": {
+      "name": "Grideye Fish",
+      "min": 8.0,
+      "avg": 14.0,
+      "max": 16.0
+    },
+    "1112": {
+      "name": "Lavender Mbuna",
+      "min": 4.0,
+      "avg": 8.0,
+      "max": 11.0
+    },
+    "1113": {
+      "name": "Inlecypris Jayarami",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 10.0
+    },
+    "1114": {
+      "name": "Isichthys Henryi",
+      "min": 13.0,
+      "avg": 18.0,
+      "max": 29.0
+    },
+    "1115": {
+      "name": "Whitebar Eelpout",
+      "min": 32.0,
+      "avg": 48.0,
+      "max": 77.0
+    },
+    "1116": {
+      "name": "Blackfin Dartfish",
+      "min": 5.0,
+      "avg": 8.0,
+      "max": 14.0
+    },
+    "1117": {
+      "name": "Gloved Snailfish",
+      "min": 19.0,
+      "avg": 28.0,
+      "max": 42.0
+    },
+    "1118": {
+      "name": "Pangio Mariarum",
+      "min": 5.0,
+      "avg": 6.0,
+      "max": 8.0
+    },
+    "1119": {
+      "name": "Razorback Sucker",
+      "min": 32.0,
+      "avg": 55.0,
+      "max": 91.0
+    },
+    "1120": {
+      "name": "Chilhuil Sea Catfish",
+      "min": 29.0,
+      "avg": 38.0,
+      "max": 51.0
+    },
+    "1121": {
+      "name": "Common Nase",
+      "min": 8.0,
+      "avg": 25.0,
+      "max": 50.0
+    },
+    "1122": {
+      "name": "Common Roach",
+      "min": 7.0,
+      "avg": 18.0,
+      "max": 51.0
+    },
+    "1123": {
+      "name": "Common Minnow",
+      "min": 3.0,
+      "avg": 7.0,
+      "max": 14.0
+    },
+    "1124": {
+      "name": "Atlantic Mackerel",
+      "min": 21.0,
+      "avg": 30.0,
+      "max": 60.0
+    },
+    "1125": {
+      "name": "European Anchovy",
+      "min": 4.0,
+      "avg": 13.0,
+      "max": 20.0
+    },
+    "1126": {
+      "name": "European Sprat",
+      "min": 6.0,
+      "avg": 12.0,
+      "max": 16.0
+    },
+    "1127": {
+      "name": "Eurasian Ruffe",
+      "min": 9.0,
+      "avg": 16.0,
+      "max": 25.0
+    },
+    "1128": {
+      "name": "Peled",
+      "min": 15.0,
+      "avg": 26.0,
+      "max": 50.0
+    },
+    "1129": {
+      "name": "Freshwater Angelfish",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 8.0
+    },
+    "1130": {
+      "name": "Three-spined Stickleback",
+      "min": 2.0,
+      "avg": 5.0,
+      "max": 11.0
+    },
+    "1131": {
+      "name": "Ruby Seadragon",
+      "min": 8.0,
+      "avg": 18.0,
+      "max": 30.0
+    },
+    "1132": {
+      "name": "Barramundi",
+      "min": 29.0,
+      "avg": 60.0,
+      "max": 200.0
+    },
+    "1133": {
+      "name": "Parachaenichthys charcoti",
+      "min": 14.0,
+      "avg": 28.0,
+      "max": 42.0
+    },
+    "1134": {
+      "name": "Spinner Shark",
+      "min": 97.0,
+      "avg": 195.0,
+      "max": 301.0
+    },
+    "1135": {
+      "name": "Blacktip Reef Shark",
+      "min": 50.0,
+      "avg": 100.0,
+      "max": 204.0
+    },
+    "1136": {
+      "name": "Kitefin Shark",
+      "min": 52.0,
+      "avg": 100.0,
+      "max": 180.0
+    },
+    "1137": {
+      "name": "Indonesian Speckled Carpetshark",
+      "min": 12.0,
+      "avg": 23.0,
+      "max": 46.0
+    },
+    "1138": {
+      "name": "Sawback Angelshark",
+      "min": 51.0,
+      "avg": 100.0,
+      "max": 200.0
+    },
+    "1139": {
+      "name": "Greater Blue-ringed Octopus",
+      "min": 1.0,
+      "avg": 3.0,
+      "max": 5.0
+    },
+    "1140": {
+      "name": "Leafscale Gulper Shark",
+      "min": 37.0,
+      "avg": 72.0,
+      "max": 158.0
+    },
+    "1141": {
+      "name": "Dusky Shark",
+      "min": 105.0,
+      "avg": 210.0,
+      "max": 420.0
+    },
+    "1142": {
+      "name": "Banggai Cardinalfish",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 8.0
+    },
+    "1143": {
+      "name": "Blue Dot Jawfish",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 10.0
+    },
+    "1144": {
+      "name": "Chinstrap Jawfish",
+      "min": 4.0,
+      "avg": 6.0,
+      "max": 11.0
+    },
+    "1145": {
+      "name": "Gulf Signal Blenny",
+      "min": 1.0,
+      "avg": 3.0,
+      "max": 5.0
+    },
+    "1146": {
+      "name": "Red Irish lord",
+      "min": 13.0,
+      "avg": 25.0,
+      "max": 51.0
+    },
+    "1147": {
+      "name": "Broad-barred Goby",
+      "min": 1.0,
+      "avg": 2.0,
+      "max": 4.0
+    },
+    "1148": {
+      "name": "Twin-spot Goby",
+      "min": 2.0,
+      "avg": 5.0,
+      "max": 10.0
+    },
+    "1149": {
+      "name": "Allis shad",
+      "min": 19.0,
+      "avg": 40.0,
+      "max": 83.0
+    },
+    "1150": {
+      "name": "Asp",
+      "min": 10.0,
+      "avg": 40.0,
+      "max": 120.0
+    },
+    "1151": {
+      "name": "Sunbleak",
+      "min": 3.0,
+      "avg": 6.0,
+      "max": 12.0
+    },
+    "1152": {
+      "name": "Vimba Bream",
+      "min": 11.0,
+      "avg": 20.0,
+      "max": 50.0
+    },
+    "1153": {
+      "name": "Stone Loach",
+      "min": 5.0,
+      "avg": 12.0,
+      "max": 21.0
+    },
+    "1154": {
+      "name": "Carcharocles chubutensis",
+      "min": 444.0,
+      "avg": 835.0,
+      "max": 1220.0
+    },
+    "1155": {
+      "name": "Cretoxyrhina",
+      "min": 245.0,
+      "avg": 445.0,
+      "max": 700.0
+    },
+    "1156": {
+      "name": "Deltoptychius",
+      "min": 17.0,
+      "avg": 30.0,
+      "max": 45.0
+    },
+    "1157": {
+      "name": "Ischnacanthus",
+      "min": 81.0,
+      "avg": 170.0,
+      "max": 203.0
+    },
+    "1158": {
+      "name": "Ctenurella",
+      "min": 4.0,
+      "avg": 8.0,
+      "max": 13.0
+    },
+    "1159": {
+      "name": "Astraspis",
+      "min": 8.0,
+      "avg": 12.0,
+      "max": 20.0
+    },
+    "1160": {
+      "name": "Boreaspis",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 13.0
+    },
+    "1161": {
+      "name": "Dartmuthia",
+      "min": 11.0,
+      "avg": 16.0,
+      "max": 24.0
+    },
+    "1162": {
+      "name": "Doryaspis arctica",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 15.0
+    },
+    "1163": {
+      "name": "Doryaspis nathorsti",
+      "min": 6.0,
+      "avg": 8.0,
+      "max": 15.0
+    },
+    "1164": {
+      "name": "Parrot Cichlid",
+      "min": 9.0,
+      "avg": 21.0,
+      "max": 32.0
+    },
+    "1165": {
+      "name": "Jack Dempsey",
+      "min": 7.0,
+      "avg": 15.0,
+      "max": 25.0
+    },
+    "1166": {
+      "name": "Guapote",
+      "min": 20.0,
+      "avg": 43.0,
+      "max": 72.0
+    },
+    "1167": {
+      "name": "Jaguar Guapote",
+      "min": 16.0,
+      "avg": 32.0,
+      "max": 55.0
+    },
+    "1168": {
+      "name": "Redhead Cichlid",
+      "min": 11.0,
+      "avg": 22.0,
+      "max": 35.0
+    },
+    "1169": {
+      "name": "Golden Cave Catfish",
+      "min": 6.0,
+      "avg": 11.0,
+      "max": 17.0
+    },
+    "1170": {
+      "name": "Pictus Catfish",
+      "min": 5.0,
+      "avg": 8.0,
+      "max": 11.0
+    },
+    "1171": {
+      "name": "Giant Salmon Carp",
+      "min": 31.0,
+      "avg": 68.0,
+      "max": 130.0
+    },
+    "1172": {
+      "name": "Bridled Leatherjacket",
+      "min": 8.0,
+      "avg": 12.0,
+      "max": 14.0
+    },
+    "1173": {
+      "name": "Risso's Smooth-head",
+      "min": 19.0,
+      "avg": 37.0,
+      "max": 50.0
+    },
+    "1174": {
+      "name": "Boulengerella Cuvieri",
+      "min": 21.0,
+      "avg": 45.0,
+      "max": 88.0
+    },
+    "1175": {
+      "name": "Narrowhead Catshark",
+      "min": 70.0,
+      "avg": 210.0,
+      "max": 300.0
+    },
+    "1176": {
+      "name": "Painted electric ray",
+      "min": 6.0,
+      "avg": 10.0,
+      "max": 14.0
+    },
+    "1177": {
+      "name": "Evermannella Balbo",
+      "min": 10.0,
+      "avg": 14.0,
+      "max": 17.0
+    },
+    "1178": {
+      "name": "Unicorn Crestfish",
+      "min": 55.0,
+      "avg": 95.0,
+      "max": 150.0
+    },
+    "1179": {
+      "name": "Azul Peacock Bass",
+      "min": 15.0,
+      "avg": 40.0,
+      "max": 60.0
+    },
+    "1180": {
+      "name": "Red Wolf Fish",
+      "min": 8.0,
+      "avg": 16.0,
+      "max": 20.0
+    },
+    "1181": {
+      "name": "Spotted Tiger Shovelnose Catfish",
+      "min": 60.0,
+      "avg": 95.0,
+      "max": 140.0
+    },
+    "1182": {
+      "name": "Tadpole Snailfish",
+      "min": 2.0,
+      "avg": 5.0,
+      "max": 6.0
+    },
+    "1183": {
+      "name": "Midwater Eelpout",
+      "min": 8.0,
+      "avg": 12.0,
+      "max": 17.0
+    },
+    "1184": {
+      "name": "Mariana Snailfish",
+      "min": 7.0,
+      "avg": 18.0,
+      "max": 29.0
+    },
+    "1185": {
+      "name": "Dwarf Moray",
+      "min": 10.0,
+      "avg": 20.0,
+      "max": 30.0
+    },
+    "1186": {
+      "name": "Smoothtail Mobula",
+      "min": 108.0,
+      "avg": 154.0,
+      "max": 220.0
+    },
+    "1187": {
+      "name": "Taylor's Inflator Filefish",
+      "min": 3.0,
+      "avg": 4.0,
+      "max": 5.0
+    },
+    "1188": {
+      "name": "Shortdorsal Cutthroat Eel",
+      "min": 38.0,
+      "avg": 67.0,
+      "max": 111.0
+    },
+    "1189": {
+      "name": "Freshwater Moray",
+      "min": 48.0,
+      "avg": 88.0,
+      "max": 150.0
+    },
+    "1190": {
+      "name": "Grammonus Yunokawai",
+      "min": 4.0,
+      "avg": 6.0,
+      "max": 10.0
+    },
+    "1191": {
+      "name": "Green Birdmouth Wrasse",
+      "min": 10.0,
+      "avg": 15.0,
+      "max": 32.0
+    },
+    "1192": {
+      "name": "Red Rainbowfish",
+      "min": 6.0,
+      "avg": 9.0,
+      "max": 12.0
+    },
+    "1193": {
+      "name": "Angler Snake Eel",
+      "min": 5.0,
+      "avg": 10.0,
+      "max": 15.0
+    },
+    "1194": {
+      "name": "Birdbeak Dogfish",
+      "min": 48.0,
+      "avg": 78.0,
+      "max": 122.0
+    },
+    "1195": {
+      "name": "Barnards Lanternfish",
+      "min": 3.0,
+      "avg": 5.0,
+      "max": 12.0
+    },
+    "1196": {
+      "name": "Arrowhead Soapfish",
+      "min": 8.0,
+      "avg": 12.0,
+      "max": 15.0
+    },
+    "1197": {
+      "name": "Fluorescing Goatfish",
+      "min": 14.0,
+      "avg": 28.0,
+      "max": 40.0
+    },
+    "1198": {
+      "name": "Golden Gar",
+      "min": 29.0,
+      "avg": 73.0,
+      "max": 204.0
+    },
+    "1199": {
+      "name": "Bluestripe Pipefish",
+      "min": 2.0,
+      "avg": 4.0,
+      "max": 7.0
+    },
+    "1200": {
+      "name": "Sulawesi Coelacanth",
+      "min": 38.0,
+      "avg": 82.0,
+      "max": 140.0
+    },
+    "1201": {
+      "name": "African Mottled Eel",
+      "min": 28.0,
+      "avg": 80.0,
+      "max": 200.0
+    },
+    "1202": {
+      "name": "Blue Panchax",
+      "min": 2.0,
+      "avg": 5.0,
+      "max": 9.0
+    },
+    "1203": {
+      "name": "Crocodile-tooth Pipefish",
+      "min": 5.0,
+      "avg": 11.0,
+      "max": 18.0
+    }
+  }
+}

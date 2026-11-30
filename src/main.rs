@@ -1,501 +1,946 @@
-use std::{collections::BTreeMap, fs, thread, time::Duration};
+
+use std::{
+
+    collections::{BTreeMap, HashSet},
+
+    fs, thread,
+
+    time::Duration,
+
+};
+
+
 
 use anyhow::{anyhow, bail, Context, Result};
+
 use chrono::Local;
+
+use regex::Regex;
+
 use reqwest::blocking::Client;
+
 use reqwest::header::{HeaderMap, HeaderValue, ACCEPT, ACCEPT_LANGUAGE, REFERER, USER_AGENT};
-use scraper::{Html, Selector};
+
+use reqwest::Url;
+
 use serde::{de::DeserializeOwned, Deserialize, Serialize};
+
 use serde_json::Value;
 
+
+
+const MARKET_PAGE: &str = "https://www.fishao.net/wiki/market";
+
 const MARKET_URL: &str = "https://www.fishao.net/wiki/market/__data.json";
-const FISH_URL: &str = "https://www.fishao.net/wiki/fish"; // + /{id}
+
 const DATA_FILE: &str = "fish_data.json";
-const NAMES_FILE: &str = "fish_names.json";
+
+const INFO_FILE: &str = "fish_info.json";
+
 const TEXT_FILE: &str = "fish_prices.txt";
+
 const HTML_FILE: &str = "docs/index.html";
+
 const CHECK_EVERY: Duration = Duration::from_secs(60 * 60);
 
+
+
 const JSON_ACCEPT: &str = "application/json,text/plain,*/*";
+
 const HTML_ACCEPT: &str = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8";
 
-const PAGE: &str = r##"<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fishao Market Prices</title>
-<style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--muted:#666;--line:#ddd;--low:#1a7f37;--high:#b42318}
-@media (prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#e6e6e6;--muted:#9aa0a6;--line:#2c3237;--low:#4ade80;--high:#f87171}}
-body{font:15px system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0 auto;padding:16px;max-width:900px}
-h1{font-size:20px;margin:0 0 4px}
-.sub{color:var(--muted);margin-bottom:12px}
-input{width:100%;box-sizing:border-box;padding:8px 10px;font-size:15px;margin-bottom:12px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}
-table{border-collapse:collapse;width:100%}
-th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal}
-th{cursor:pointer;position:sticky;top:0;background:var(--bg);user-select:none}
-.low{color:var(--low);font-weight:600}.high{color:var(--high);font-weight:600}
-.id{color:var(--muted)}
-.wrap{overflow-x:auto}
-</style></head><body>
-<h1>Fishao Market Prices</h1>
-<div class="sub">Updated __UPDATED__ &middot; <span id="count"></span> &middot; green = lowest seen, red = highest seen</div>
-<input id="q" placeholder="Search fish..." autofocus>
-<div class="wrap"><table><thead><tr>
-<th data-k="name">Fish</th><th data-k="min">Min</th><th data-k="max">Max</th><th data-k="latest">Today</th><th data-k="shiny">Shiny</th>
-</tr></thead><tbody id="rows"></tbody></table></div>
-<script>
-const DATA = __DATA__;
-let key = "name", dir = 1;
-const rows = document.getElementById("rows");
-const q = document.getElementById("q");
-function esc(s){return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
-function render() {
-  const term = q.value.trim().toLowerCase();
-  const list = DATA.filter(f => !term || f.name.toLowerCase().includes(term) || String(f.id) === term);
-  list.sort((a, b) => {
-    const x = a[key], y = b[key];
-    return (typeof x === "string" ? x.localeCompare(y) : x - y) * dir;
-  });
-  document.getElementById("count").textContent = list.length + " fish";
-  rows.innerHTML = list.map(f => {
-    const cls = f.min === f.max ? "" : f.latest === f.min ? "low" : f.latest === f.max ? "high" : "";
-    const idTag = f.name.includes("#" + f.id) ? "" : ' <span class="id">#' + f.id + '</span>';
-    return "<tr><td>" + esc(f.name) + idTag + "</td><td>" + f.min + "</td><td>" + f.max +
-      '</td><td class="' + cls + '">' + f.latest + "</td><td>" + f.shiny + "</td></tr>";
-  }).join("");
-}
-q.addEventListener("input", render);
-document.querySelectorAll("th").forEach(th => th.addEventListener("click", () => {
-  const k = th.dataset.k;
-  dir = key === k ? -dir : 1; key = k; render();
-}));
-render();
-</script></body></html>"##;
+
+
+const PAGE: &str = include_str!("page.html");
+
+
+
+// ---------- data types ----------
+
+
 
 #[derive(Serialize, Deserialize, Default)]
+
 struct Store {
+
     last_fetch: String,
+
     fish: BTreeMap<u32, FishPrice>,
+
 }
 
+
+
 #[derive(Serialize, Deserialize, Clone)]
+
 struct FishPrice {
+
     min: f64,
+
     max: f64,
+
     last_price: f64,
+
     last_shiny: f64,
+
     last_seen: String,
+
 }
+
+
+
+#[derive(Serialize, Deserialize, Clone, Default)]
+
+struct FishInfo {
+
+    name: String,
+
+    min: Option<f64>,
+
+    avg: Option<f64>,
+
+    max: Option<f64>,
+
+}
+
+
+
+#[derive(Serialize, Deserialize, Default)]
+
+struct InfoStore {
+
+    updated: String,
+
+    fish: BTreeMap<u32, FishInfo>,
+
+}
+
+
+
+struct Row {
+
+    id: u32,
+
+    name: String,
+
+    min: f64,
+
+    avg: Option<f64>,
+
+    max: f64,
+
+    latest: f64,
+
+    shiny: f64,
+
+}
+
+
 
 // ---------- small helpers ----------
 
+
+
 fn load_json<T: DeserializeOwned + Default>(path: &str) -> T {
+
     fs::read_to_string(path)
+
         .ok()
+
         .and_then(|s| serde_json::from_str(&s).ok())
+
         .unwrap_or_default()
+
 }
+
+
 
 fn save_json<T: Serialize>(path: &str, v: &T) -> Result<()> {
+
     fs::write(path, serde_json::to_string_pretty(v)?)?;
+
     Ok(())
+
 }
+
+
 
 fn load_store() -> Store {
+
     load_json(DATA_FILE)
+
 }
+
+
 
 fn make_client() -> Result<Client> {
+
     let mut h = HeaderMap::new();
+
     h.insert(
+
         USER_AGENT,
+
         HeaderValue::from_static(
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 \
-             (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+
         ),
+
     );
+
     h.insert(ACCEPT_LANGUAGE, HeaderValue::from_static("en-US,en;q=0.9"));
 
+
+
     let client = Client::builder()
+
         .default_headers(h)
+
         .cookie_store(true)
+
         .timeout(Duration::from_secs(30))
+
         .build()?;
 
+
+
     // Pick up any session cookies first, like a real visit would.
+
     let _ = client.get("https://www.fishao.net/").send();
+
     Ok(client)
+
 }
+
+
 
 fn fetch_text(client: &Client, url: &str, accept: &str) -> Result<String> {
+
     let resp = client
+
         .get(url)
+
         .header(ACCEPT, accept)
-        .header(REFERER, "https://www.fishao.net/wiki/market")
+
+        .header(REFERER, MARKET_PAGE)
+
         .send()
+
         .context("request failed")?;
+
     let status = resp.status();
+
     let body = resp.text()?;
+
     if !status.is_success() {
+
         let snippet: String = body.chars().take(300).collect();
+
         bail!("HTTP {status}. Response starts with: {snippet}");
+
     }
+
     Ok(body)
+
 }
+
+
+
+fn tail_of(text: &str, start: usize, len: usize) -> &str {
+
+    let mut e = (start + len).min(text.len());
+
+    while !text.is_char_boundary(e) {
+
+        e -= 1;
+
+    }
+
+    &text[start..e]
+
+}
+
+
 
 // ---------- SvelteKit "devalue" decoding ----------
+
 // __data.json stores values in a flat array; objects/arrays hold INDEXES into it.
 
+
+
 fn resolve(data: &[Value], idx: i64, depth: u32) -> Value {
+
     if idx < 0 {
-        return if idx == -6 {
-            Value::from(0)
-        } else {
-            Value::Null
-        };
+
+        return if idx == -6 { Value::from(0) } else { Value::Null };
+
     }
+
     if depth > 60 {
+
         return Value::Null;
+
     }
+
     let Some(v) = data.get(idx as usize) else {
+
         return Value::Null;
+
     };
+
     match v {
+
         Value::Array(items) => {
+
             if matches!(items.first(), Some(Value::String(_))) {
+
                 return Value::Null;
+
             }
+
             Value::Array(
+
                 items
+
                     .iter()
+
                     .map(|i| resolve(data, i.as_i64().unwrap_or(-1), depth + 1))
+
                     .collect(),
+
             )
+
         }
+
         Value::Object(map) => Value::Object(
+
             map.iter()
-                .map(|(k, i)| {
-                    (
-                        k.clone(),
-                        resolve(data, i.as_i64().unwrap_or(-1), depth + 1),
-                    )
-                })
+
+                .map(|(k, i)| (k.clone(), resolve(data, i.as_i64().unwrap_or(-1), depth + 1)))
+
                 .collect(),
+
         ),
+
         other => other.clone(),
+
     }
+
 }
+
+
 
 fn node_roots(json: &Value) -> Vec<Value> {
+
     let mut out = Vec::new();
+
     if let Some(nodes) = json.get("nodes").and_then(|n| n.as_array()) {
+
         for node in nodes {
+
             if let Some(data) = node.get("data").and_then(|d| d.as_array()) {
+
                 out.push(resolve(data, 0, 0));
+
             }
+
         }
+
     }
+
     out
+
 }
 
-// ---------- market parsing ----------
+
+
+// ---------- market prices ----------
+
+
 
 /// Returns (fish id, price, shiny price)
+
 fn parse_market(text: &str) -> Result<Vec<(u32, f64, f64)>> {
+
     let json: Value = serde_json::from_str(text).context("response is not JSON")?;
+
     let root = node_roots(&json)
+
         .into_iter()
+
         .find(|r| r.get("prices").is_some())
+
         .ok_or_else(|| anyhow!("no 'prices' data found in response"))?;
+
     let prices = root["prices"]
+
         .as_object()
+
         .ok_or_else(|| anyhow!("'prices' is not an object"))?;
 
+
+
     let mut out = Vec::new();
+
     for (id, entry) in prices {
+
         let Ok(id) = id.parse::<u32>() else { continue };
-        let Some(price) = entry.get("price").and_then(|v| v.as_f64()) else {
-            continue;
-        };
+
+        let Some(price) = entry.get("price").and_then(|v| v.as_f64()) else { continue };
+
         let shiny = entry.get("shiny").and_then(|v| v.as_f64()).unwrap_or(0.0);
+
         out.push((id, price, shiny));
+
     }
+
     Ok(out)
+
 }
 
-// ---------- fish names (read from each fish page's HTML) ----------
 
-fn clean_text(s: String) -> String {
-    s.split_whitespace().collect::<Vec<_>>().join(" ")
-}
 
-/// Returns (first <h1> text, <title> text) of a page.
-fn page_texts(html: &str) -> (Option<String>, Option<String>) {
-    let doc = Html::parse_document(html);
-    let grab = |sel: &str| {
-        let s = Selector::parse(sel).unwrap();
-        doc.select(&s)
-            .next()
-            .map(|el| clean_text(el.text().collect::<Vec<_>>().join(" ")))
-            .filter(|t| !t.is_empty())
-    };
-    (grab("h1"), grab("title"))
-}
 
-fn extract_name(html: &str) -> Result<String> {
-    let (h1, title) = page_texts(html);
-    if let Some(h) = h1 {
-        return Ok(h);
-    }
-    if let Some(mut t) = title {
-        for sep in [" - ", " | ", " – ", " — "] {
-            if let Some((a, _)) = t.split_once(sep) {
-                t = a.trim().to_string();
-            }
-        }
-        if !t.is_empty() {
-            return Ok(t);
-        }
-    }
-    Err(anyhow!("no <h1> or <title> found on fish page"))
-}
+// ---------- fish names + price ranges (read from the site's script files) ----------
 
-fn fill_names(client: &Client) -> Result<()> {
-    let store = load_store();
-    let mut names: BTreeMap<u32, String> = load_json(NAMES_FILE);
-    let missing: Vec<u32> = store
-        .fish
-        .keys()
-        .filter(|id| !names.contains_key(id))
-        .copied()
+
+
+fn refresh_info(client: &Client) -> Result<()> {
+
+    let base = Url::parse(MARKET_PAGE)?;
+
+    let html = fetch_text(client, MARKET_PAGE, HTML_ACCEPT)?;
+
+
+
+    let abs_re = Regex::new(r#"/_app/[A-Za-z0-9_./~-]+\.js"#)?;
+
+    let rel_re = Regex::new(r#"["'](\.{1,2}/[A-Za-z0-9_./~-]+\.js)["']"#)?;
+
+    let name_re = Regex::new(r#"\{id:(\d+),name:(?:`([^`]*)`|"([^"]*)"|'([^']*)'),rating:"#)?;
+
+    let range_re = Regex::new(r"min:([\d.]+),avg:([\d.]+),max:([\d.]+)")?;
+
+
+
+    let mut queue: Vec<Url> = abs_re
+
+        .find_iter(&html)
+
+        .filter_map(|m| base.join(m.as_str()).ok())
+
         .collect();
-    println!("{} fish names to look up", missing.len());
 
-    let mut fails = 0;
-    for (n, id) in missing.iter().enumerate() {
-        let url = format!("{FISH_URL}/{id}");
-        match fetch_text(client, &url, HTML_ACCEPT).and_then(|t| extract_name(&t)) {
-            Ok(name) => {
-                println!("{id} -> {name}");
-                names.insert(*id, name);
-                fails = 0;
-            }
-            Err(e) => {
-                eprintln!("{id}: {e:#}");
-                fails += 1;
-                if fails >= 5 {
-                    eprintln!("too many failures in a row, stopping");
-                    break;
-                }
-            }
+    let mut seen: HashSet<String> = HashSet::new();
+
+    let mut found: BTreeMap<u32, FishInfo> = BTreeMap::new();
+
+
+
+    while let Some(url) = queue.pop() {
+
+        if seen.len() >= 250 {
+
+            break;
+
         }
-        if n % 20 == 19 {
-            save_json(NAMES_FILE, &names)?;
+
+        if !seen.insert(url.to_string()) {
+
+            continue;
+
         }
-        thread::sleep(Duration::from_millis(700));
+
+        let Ok(text) = client.get(url.clone()).send().and_then(|r| r.text()) else {
+
+            continue;
+
+        };
+
+
+
+        for c in name_re.captures_iter(&text) {
+
+            let Ok(id) = c[1].parse::<u32>() else { continue };
+
+            let name = [2usize, 3, 4]
+
+                .iter()
+
+                .find_map(|i| c.get(*i))
+
+                .map(|m| m.as_str())
+
+                .unwrap_or("")
+
+                .replace("\\'", "'")
+
+                .replace("\\\"", "\"");
+
+            let end = c.get(0).unwrap().end();
+
+            let tail = tail_of(&text, end, 300);
+
+            let tail = tail.split("{id:").next().unwrap_or(tail);
+
+            let (mut mn, mut av, mut mx) = (None, None, None);
+
+            if let Some(r) = range_re.captures(tail) {
+
+                mn = r[1].parse().ok();
+
+                av = r[2].parse().ok();
+
+                mx = r[3].parse().ok();
+
+            }
+
+            if !name.is_empty() {
+
+                found.insert(id, FishInfo { name, min: mn, avg: av, max: mx });
+
+            }
+
+        }
+
+
+
+        for c in rel_re.captures_iter(&text) {
+
+            if let Ok(u) = url.join(&c[1]) {
+
+                queue.push(u);
+
+            }
+
+        }
+
+        for m in abs_re.find_iter(&text) {
+
+            if let Ok(u) = base.join(m.as_str()) {
+
+                queue.push(u);
+
+            }
+
+        }
+
+        thread::sleep(Duration::from_millis(150));
+
     }
-    save_json(NAMES_FILE, &names)?;
-    write_text_file(&store)?;
+
+
+
+    let n = found.len();
+
+    if n < 50 {
+
+        bail!("only found {n} fish in the site's scripts; the site layout may have changed");
+
+    }
+
+
+
+    let mut info: InfoStore = load_json(INFO_FILE);
+
+    for (id, fi) in found {
+
+        info.fish.insert(id, fi);
+
+    }
+
+    info.updated = Local::now().format("%Y-%m-%d").to_string();
+
+    save_json(INFO_FILE, &info)?;
+
+    println!("fish info refreshed: {n} fish found in {} files", seen.len());
+
     Ok(())
+
 }
 
-/// --dumpname 46 : show what the name lookup sees for one fish
-fn dump_name(client: &Client, id: u32) -> Result<()> {
-    let html = fetch_text(client, &format!("{FISH_URL}/{id}"), HTML_ACCEPT)?;
-    let (h1, title) = page_texts(&html);
-    println!("h1:    {:?}", h1);
-    println!("title: {:?}", title);
-    println!("name:  {:?}", extract_name(&html).ok());
-    Ok(())
+
+
+/// Refresh names/ranges if they are a week old, or a new fish appeared (at most once a day).
+
+fn refresh_info_if_needed(client: &Client, prices: &[(u32, f64, f64)]) -> Result<()> {
+
+    let info: InfoStore = load_json(INFO_FILE);
+
+    let today = Local::now().date_naive();
+
+    let age_days = chrono::NaiveDate::parse_from_str(&info.updated, "%Y-%m-%d")
+
+        .map(|d| (today - d).num_days())
+
+        .unwrap_or(i64::MAX);
+
+    let missing = prices.iter().any(|(id, _, _)| !info.fish.contains_key(id));
+
+    if age_days >= 7 || (missing && age_days >= 1) {
+
+        refresh_info(client)
+
+    } else {
+
+        Ok(())
+
+    }
+
 }
 
-/// --dump 46 : print decoded __data.json of one fish page
-fn dump_fish(client: &Client, id: u32) -> Result<()> {
-    let text = fetch_text(client, &format!("{FISH_URL}/{id}/__data.json"), JSON_ACCEPT)?;
-    let json: Value = serde_json::from_str(&text)?;
-    let pretty = serde_json::to_string_pretty(&Value::Array(node_roots(&json)))?;
-    println!("{}", pretty.chars().take(4000).collect::<String>());
-    Ok(())
-}
 
-// ---------- output + update ----------
 
-fn write_html_file(store: &Store) -> Result<()> {
-    let names: BTreeMap<u32, String> = load_json(NAMES_FILE);
-    let rows: Vec<Value> = store
+// ---------- output ----------
+
+
+
+fn build_rows(store: &Store) -> Vec<Row> {
+
+    let info: InfoStore = load_json(INFO_FILE);
+
+    let mut rows: Vec<Row> = store
+
         .fish
+
         .iter()
-        .map(|(id, p)| {
-            let name = names
-                .get(id)
-                .cloned()
-                .unwrap_or_else(|| format!("Fish #{id}"));
-            serde_json::json!({
-                "id": id,
-                "name": name,
-                "min": p.min,
-                "max": p.max,
-                "latest": p.last_price,
-                "shiny": p.last_shiny
-            })
-        })
-        .collect();
-    let data = serde_json::to_string(&rows)?.replace("</", "<\\/");
-    let page = PAGE
-        .replace("__UPDATED__", &store.last_fetch)
-        .replace("__DATA__", &data);
-    fs::create_dir_all("docs")?;
-    fs::write(HTML_FILE, page)?;
-    Ok(())
-}
 
-fn write_text_file(store: &Store) -> Result<()> {
-    let names: BTreeMap<u32, String> = load_json(NAMES_FILE);
-
-    let mut rows: Vec<(String, u32, &FishPrice)> = store
-        .fish
-        .iter()
         .map(|(id, p)| {
-            let name = names
-                .get(id)
-                .cloned()
-                .unwrap_or_else(|| format!("Fish #{id}"));
-            (name, *id, p)
+
+            let fi = info.fish.get(id);
+
+            Row {
+
+                id: *id,
+
+                name: fi
+
+                    .map(|f| f.name.clone())
+
+                    .unwrap_or_else(|| format!("Fish #{id}")),
+
+                min: fi.and_then(|f| f.min).unwrap_or(p.min),
+
+                avg: fi.and_then(|f| f.avg),
+
+                max: fi.and_then(|f| f.max).unwrap_or(p.max),
+
+                latest: p.last_price,
+
+                shiny: p.last_shiny,
+
+            }
+
         })
+
         .collect();
+
     rows.sort_by(|a, b| {
-        a.0.to_lowercase()
-            .cmp(&b.0.to_lowercase())
-            .then(a.1.cmp(&b.1))
+
+        a.name
+
+            .to_lowercase()
+
+            .cmp(&b.name.to_lowercase())
+
+            .then(a.id.cmp(&b.id))
+
     });
 
-    let mut s = String::new();
-    s.push_str(&format!(
-        "Last updated: {}  ({} fish)\n\n",
-        store.last_fetch,
-        rows.len()
-    ));
-    s.push_str(&format!(
-        "{:<32} {:>6} {:>10} {:>10} {:>10}\n",
-        "Fish", "ID", "Min", "Max", "Latest"
-    ));
-    s.push_str(&"-".repeat(72));
-    s.push('\n');
-    for (name, id, p) in rows {
-        s.push_str(&format!(
-            "{:<32} {:>6} {:>10} {:>10} {:>10}\n",
-            name, id, p.min, p.max, p.last_price
-        ));
-    }
-    fs::write(TEXT_FILE, s)?;
-    write_html_file(store)?;
-    Ok(())
+    rows
+
 }
+
+
+
+fn write_html_file(rows: &[Row], updated: &str) -> Result<()> {
+
+    let data: Vec<Value> = rows
+
+        .iter()
+
+        .map(|r| {
+
+            serde_json::json!({
+
+                "id": r.id,
+
+                "name": r.name,
+
+                "min": r.min,
+
+                "avg": r.avg,
+
+                "max": r.max,
+
+                "latest": r.latest,
+
+                "shiny": r.shiny
+
+            })
+
+        })
+
+        .collect();
+
+    let data = serde_json::to_string(&data)?.replace("</", "<\\/");
+
+    let page = PAGE.replace("__UPDATED__", updated).replace("__DATA__", &data);
+
+    fs::create_dir_all("docs")?;
+
+    fs::write(HTML_FILE, page)?;
+
+    Ok(())
+
+}
+
+
+
+fn write_text_file(store: &Store) -> Result<()> {
+
+    let rows = build_rows(store);
+
+
+
+    let mut s = String::new();
+
+    s.push_str(&format!("Last updated: {}  ({} fish)\n\n", store.last_fetch, rows.len()));
+
+    s.push_str(&format!(
+
+        "{:<32} {:>6} {:>8} {:>8} {:>8} {:>8}\n",
+
+        "Fish", "ID", "Min", "Avg", "Max", "Today"
+
+    ));
+
+    s.push_str(&"-".repeat(75));
+
+    s.push('\n');
+
+    for r in &rows {
+
+        let avg = r.avg.map(|a| a.to_string()).unwrap_or_else(|| "-".to_string());
+
+        s.push_str(&format!(
+
+            "{:<32} {:>6} {:>8} {:>8} {:>8} {:>8}\n",
+
+            r.name, r.id, r.min, avg, r.max, r.latest
+
+        ));
+
+    }
+
+    fs::write(TEXT_FILE, s)?;
+
+    write_html_file(&rows, &store.last_fetch)?;
+
+    Ok(())
+
+}
+
+
 
 fn run_update(text: &str) -> Result<usize> {
+
     let prices = parse_market(text)?;
+
     if prices.is_empty() {
+
         bail!("no prices found in response");
+
     }
+
+
 
     let today = Local::now().format("%Y-%m-%d").to_string();
+
     let mut store = load_store();
 
+
+
     for (id, price, shiny) in &prices {
+
         store
+
             .fish
+
             .entry(*id)
+
             .and_modify(|p| {
+
                 p.min = p.min.min(*price);
+
                 p.max = p.max.max(*price);
+
                 p.last_price = *price;
+
                 p.last_shiny = *shiny;
+
                 p.last_seen = today.clone();
+
             })
+
             .or_insert(FishPrice {
+
                 min: *price,
+
                 max: *price,
+
                 last_price: *price,
+
                 last_shiny: *shiny,
+
                 last_seen: today.clone(),
+
             });
+
     }
+
     store.last_fetch = today;
 
+
+
     save_json(DATA_FILE, &store)?;
+
     write_text_file(&store)?;
+
     Ok(prices.len())
+
 }
+
+
+
+fn update_from_web() -> Result<usize> {
+
+    let client = make_client()?;
+
+    let text = fetch_text(&client, MARKET_URL, JSON_ACCEPT)?;
+
+    let prices = parse_market(&text)?;
+
+    if let Err(e) = refresh_info_if_needed(&client, &prices) {
+
+        eprintln!("could not refresh fish names/ranges: {e:#}");
+
+    }
+
+    run_update(&text)
+
+}
+
+
 
 fn main() {
+
     let args: Vec<String> = std::env::args().collect();
+
     let flag = |n: &str| args.iter().any(|a| a == n);
+
     let value = |n: &str| {
+
         args.iter()
+
             .position(|a| a == n)
+
             .and_then(|i| args.get(i + 1))
+
             .cloned()
+
     };
 
+
+
     // --file market.json : parse a saved copy of the __data.json, then exit
+
     if let Some(path) = value("--file") {
+
         let result = fs::read_to_string(&path)
+
             .with_context(|| format!("could not read {path}"))
+
             .and_then(|t| run_update(&t));
+
         match result {
+
             Ok(n) => println!("updated {n} fish from {path}"),
+
             Err(e) => eprintln!("update failed: {e:#}"),
+
         }
+
         return;
+
     }
 
-    // --dumpname 46 : check what the name lookup sees for one fish
-    if let Some(id) = value("--dumpname").and_then(|v| v.parse::<u32>().ok()) {
-        if let Err(e) = make_client().and_then(|c| dump_name(&c, id)) {
-            eprintln!("dumpname failed: {e:#}");
+
+
+    // --info : refresh fish names and price ranges from the site now, then exit
+
+    if flag("--info") {
+
+        let result = make_client()
+
+            .and_then(|c| refresh_info(&c))
+
+            .and_then(|_| write_text_file(&load_store()));
+
+        if let Err(e) = result {
+
+            eprintln!("info refresh failed: {e:#}");
+
         }
+
         return;
+
     }
 
-    // --dump 46 : print decoded data of one fish page
-    if let Some(id) = value("--dump").and_then(|v| v.parse::<u32>().ok()) {
-        if let Err(e) = make_client().and_then(|c| dump_fish(&c, id)) {
-            eprintln!("dump failed: {e:#}");
-        }
-        return;
-    }
 
-    // --names : look up names for fish that don't have one yet (one-time, slow)
-    if flag("--names") {
-        if let Err(e) = make_client().and_then(|c| fill_names(&c)) {
-            eprintln!("name lookup failed: {e:#}");
-        }
-        return;
-    }
 
     let once = flag("--once");
+
     let force = flag("--force");
 
+
+
     loop {
+
         let today = Local::now().format("%Y-%m-%d").to_string();
+
         if force || load_store().last_fetch != today {
-            let result = make_client()
-                .and_then(|c| fetch_text(&c, MARKET_URL, JSON_ACCEPT))
-                .and_then(|t| run_update(&t));
-            match result {
+
+            match update_from_web() {
+
                 Ok(n) => println!("[{today}] updated {n} fish"),
+
                 Err(e) => {
+
                     eprintln!("[{today}] update failed: {e:#}");
+
                     if once {
+
                         std::process::exit(1);
+
                     }
+
                 }
+
             }
+
         }
+
         if once {
+
             break;
+
         }
+
         thread::sleep(CHECK_EVERY);
+
     }
+
 }
+
