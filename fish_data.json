@@ -1,4310 +1,4310 @@
 {
-  "last_fetch": "2026-12-01",
+  "last_fetch": "2026-12-02",
   "fish": {
     "14": {
       "min": 66.0,
-      "max": 138.0,
-      "last_price": 138.0,
-      "last_shiny": 415.0,
-      "last_seen": "2026-12-01"
+      "max": 154.0,
+      "last_price": 154.0,
+      "last_shiny": 461.0,
+      "last_seen": "2026-12-02"
     },
     "15": {
-      "min": 314.0,
+      "min": 245.0,
       "max": 507.0,
-      "last_price": 507.0,
-      "last_shiny": 1522.0,
-      "last_seen": "2026-12-01"
+      "last_price": 245.0,
+      "last_shiny": 736.0,
+      "last_seen": "2026-12-02"
     },
     "16": {
       "min": 25.0,
       "max": 46.0,
-      "last_price": 25.0,
-      "last_shiny": 75.0,
-      "last_seen": "2026-12-01"
+      "last_price": 40.0,
+      "last_shiny": 121.0,
+      "last_seen": "2026-12-02"
     },
     "17": {
       "min": 17.0,
-      "max": 17.0,
-      "last_price": 17.0,
-      "last_shiny": 50.0,
-      "last_seen": "2026-12-01"
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_shiny": 55.0,
+      "last_seen": "2026-12-02"
     },
     "18": {
       "min": 4.0,
       "max": 5.0,
-      "last_price": 5.0,
-      "last_shiny": 15.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4.0,
+      "last_shiny": 12.0,
+      "last_seen": "2026-12-02"
     },
     "20": {
       "min": 3.0,
       "max": 5.0,
-      "last_price": 5.0,
-      "last_shiny": 16.0,
-      "last_seen": "2026-12-01"
+      "last_price": 3.0,
+      "last_shiny": 9.0,
+      "last_seen": "2026-12-02"
     },
     "22": {
-      "min": 1002.0,
+      "min": 560.0,
       "max": 1227.0,
-      "last_price": 1002.0,
-      "last_shiny": 3005.0,
-      "last_seen": "2026-12-01"
+      "last_price": 560.0,
+      "last_shiny": 1681.0,
+      "last_seen": "2026-12-02"
     },
     "28": {
       "min": 13.0,
       "max": 19.0,
-      "last_price": 13.0,
-      "last_shiny": 39.0,
-      "last_seen": "2026-12-01"
+      "last_price": 14.0,
+      "last_shiny": 42.0,
+      "last_seen": "2026-12-02"
     },
     "32": {
       "min": 155.0,
-      "max": 155.0,
-      "last_price": 155.0,
-      "last_shiny": 466.0,
-      "last_seen": "2026-12-01"
+      "max": 157.0,
+      "last_price": 157.0,
+      "last_shiny": 472.0,
+      "last_seen": "2026-12-02"
     },
     "33": {
-      "min": 381.0,
+      "min": 305.0,
       "max": 530.0,
-      "last_price": 530.0,
-      "last_shiny": 1589.0,
-      "last_seen": "2026-12-01"
+      "last_price": 305.0,
+      "last_shiny": 914.0,
+      "last_seen": "2026-12-02"
     },
     "34": {
-      "min": 56.0,
+      "min": 27.0,
       "max": 65.0,
-      "last_price": 65.0,
-      "last_shiny": 196.0,
-      "last_seen": "2026-12-01"
+      "last_price": 27.0,
+      "last_shiny": 81.0,
+      "last_seen": "2026-12-02"
     },
     "35": {
-      "min": 35.0,
+      "min": 32.0,
       "max": 40.0,
-      "last_price": 40.0,
-      "last_shiny": 119.0,
-      "last_seen": "2026-12-01"
+      "last_price": 32.0,
+      "last_shiny": 96.0,
+      "last_seen": "2026-12-02"
     },
     "36": {
-      "min": 476.0,
+      "min": 469.0,
       "max": 524.0,
-      "last_price": 476.0,
-      "last_shiny": 1428.0,
-      "last_seen": "2026-12-01"
+      "last_price": 469.0,
+      "last_shiny": 1407.0,
+      "last_seen": "2026-12-02"
     },
     "37": {
-      "min": 6.0,
+      "min": 5.0,
       "max": 6.0,
-      "last_price": 6.0,
-      "last_shiny": 17.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 14.0,
+      "last_seen": "2026-12-02"
     },
     "38": {
       "min": 8.0,
       "max": 13.0,
-      "last_price": 8.0,
-      "last_shiny": 23.0,
-      "last_seen": "2026-12-01"
+      "last_price": 11.0,
+      "last_shiny": 33.0,
+      "last_seen": "2026-12-02"
     },
     "40": {
       "min": 3.0,
       "max": 5.0,
       "last_price": 3.0,
-      "last_shiny": 10.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 8.0,
+      "last_seen": "2026-12-02"
     },
     "41": {
       "min": 279.0,
-      "max": 454.0,
-      "last_price": 454.0,
-      "last_shiny": 1363.0,
-      "last_seen": "2026-12-01"
+      "max": 462.0,
+      "last_price": 462.0,
+      "last_shiny": 1387.0,
+      "last_seen": "2026-12-02"
     },
     "42": {
-      "min": 38.0,
+      "min": 23.0,
       "max": 53.0,
-      "last_price": 38.0,
-      "last_shiny": 115.0,
-      "last_seen": "2026-12-01"
+      "last_price": 23.0,
+      "last_shiny": 68.0,
+      "last_seen": "2026-12-02"
     },
     "43": {
       "min": 8.0,
       "max": 17.0,
-      "last_price": 17.0,
-      "last_shiny": 52.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "44": {
-      "min": 97.0,
+      "min": 75.0,
       "max": 136.0,
-      "last_price": 97.0,
-      "last_shiny": 292.0,
-      "last_seen": "2026-12-01"
+      "last_price": 75.0,
+      "last_shiny": 226.0,
+      "last_seen": "2026-12-02"
     },
     "45": {
       "min": 85.0,
-      "max": 99.0,
-      "last_price": 85.0,
-      "last_shiny": 254.0,
-      "last_seen": "2026-12-01"
+      "max": 100.0,
+      "last_price": 100.0,
+      "last_shiny": 301.0,
+      "last_seen": "2026-12-02"
     },
     "46": {
       "min": 262.0,
       "max": 406.0,
-      "last_price": 262.0,
-      "last_shiny": 786.0,
-      "last_seen": "2026-12-01"
+      "last_price": 340.0,
+      "last_shiny": 1021.0,
+      "last_seen": "2026-12-02"
     },
     "47": {
-      "min": 202.0,
+      "min": 193.0,
       "max": 308.0,
-      "last_price": 202.0,
-      "last_shiny": 605.0,
-      "last_seen": "2026-12-01"
+      "last_price": 193.0,
+      "last_shiny": 578.0,
+      "last_seen": "2026-12-02"
     },
     "48": {
-      "min": 14.0,
+      "min": 8.0,
       "max": 15.0,
-      "last_price": 14.0,
-      "last_shiny": 43.0,
-      "last_seen": "2026-12-01"
+      "last_price": 8.0,
+      "last_shiny": 24.0,
+      "last_seen": "2026-12-02"
     },
     "49": {
       "min": 74.0,
-      "max": 133.0,
-      "last_price": 74.0,
-      "last_shiny": 222.0,
-      "last_seen": "2026-12-01"
+      "max": 135.0,
+      "last_price": 135.0,
+      "last_shiny": 404.0,
+      "last_seen": "2026-12-02"
     },
     "50": {
       "min": 71.0,
       "max": 114.0,
-      "last_price": 114.0,
-      "last_shiny": 342.0,
-      "last_seen": "2026-12-01"
+      "last_price": 83.0,
+      "last_shiny": 250.0,
+      "last_seen": "2026-12-02"
     },
     "51": {
-      "min": 6.0,
+      "min": 4.0,
       "max": 7.0,
-      "last_price": 6.0,
-      "last_shiny": 19.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4.0,
+      "last_shiny": 11.0,
+      "last_seen": "2026-12-02"
     },
     "52": {
-      "min": 89.0,
+      "min": 73.0,
       "max": 103.0,
-      "last_price": 89.0,
-      "last_shiny": 267.0,
-      "last_seen": "2026-12-01"
+      "last_price": 73.0,
+      "last_shiny": 219.0,
+      "last_seen": "2026-12-02"
     },
     "54": {
-      "min": 17.0,
+      "min": 9.0,
       "max": 17.0,
-      "last_price": 17.0,
-      "last_shiny": 50.0,
-      "last_seen": "2026-12-01"
+      "last_price": 9.0,
+      "last_shiny": 27.0,
+      "last_seen": "2026-12-02"
     },
     "55": {
       "min": 8.0,
-      "max": 8.0,
-      "last_price": 8.0,
-      "last_shiny": 25.0,
-      "last_seen": "2026-12-01"
+      "max": 12.0,
+      "last_price": 12.0,
+      "last_shiny": 37.0,
+      "last_seen": "2026-12-02"
     },
     "56": {
       "min": 41.0,
       "max": 53.0,
       "last_price": 53.0,
       "last_shiny": 158.0,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "57": {
-      "min": 4.0,
+      "min": 3.0,
       "max": 7.0,
-      "last_price": 7.0,
-      "last_shiny": 20.0,
-      "last_seen": "2026-12-01"
+      "last_price": 3.0,
+      "last_shiny": 9.0,
+      "last_seen": "2026-12-02"
     },
     "58": {
       "min": 10.0,
       "max": 15.0,
-      "last_price": 15.0,
-      "last_shiny": 45.0,
-      "last_seen": "2026-12-01"
+      "last_price": 11.0,
+      "last_shiny": 34.0,
+      "last_seen": "2026-12-02"
     },
     "59": {
       "min": 11.0,
-      "max": 17.0,
-      "last_price": 17.0,
-      "last_shiny": 52.0,
-      "last_seen": "2026-12-01"
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_shiny": 55.0,
+      "last_seen": "2026-12-02"
     },
     "60": {
       "min": 4.0,
       "max": 7.0,
-      "last_price": 4.0,
-      "last_shiny": 12.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 14.0,
+      "last_seen": "2026-12-02"
     },
     "61": {
-      "min": 6.0,
+      "min": 4.0,
       "max": 6.0,
-      "last_price": 6.0,
-      "last_shiny": 17.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4.0,
+      "last_shiny": 11.0,
+      "last_seen": "2026-12-02"
     },
     "62": {
       "min": 238.0,
-      "max": 343.0,
-      "last_price": 238.0,
-      "last_shiny": 715.0,
-      "last_seen": "2026-12-01"
+      "max": 361.0,
+      "last_price": 361.0,
+      "last_shiny": 1082.0,
+      "last_seen": "2026-12-02"
     },
     "63": {
       "min": 91.0,
-      "max": 92.0,
-      "last_price": 92.0,
-      "last_shiny": 276.0,
-      "last_seen": "2026-12-01"
+      "max": 156.0,
+      "last_price": 156.0,
+      "last_shiny": 468.0,
+      "last_seen": "2026-12-02"
     },
     "64": {
       "min": 10.0,
       "max": 17.0,
-      "last_price": 17.0,
-      "last_shiny": 50.0,
-      "last_seen": "2026-12-01"
+      "last_price": 13.0,
+      "last_shiny": 40.0,
+      "last_seen": "2026-12-02"
     },
     "65": {
-      "min": 122.0,
+      "min": 102.0,
       "max": 137.0,
-      "last_price": 137.0,
-      "last_shiny": 412.0,
-      "last_seen": "2026-12-01"
+      "last_price": 102.0,
+      "last_shiny": 305.0,
+      "last_seen": "2026-12-02"
     },
     "66": {
-      "min": 34.0,
+      "min": 22.0,
       "max": 40.0,
-      "last_price": 40.0,
-      "last_shiny": 119.0,
-      "last_seen": "2026-12-01"
+      "last_price": 22.0,
+      "last_shiny": 66.0,
+      "last_seen": "2026-12-02"
     },
     "67": {
       "min": 28.0,
-      "max": 41.0,
-      "last_price": 41.0,
-      "last_shiny": 123.0,
-      "last_seen": "2026-12-01"
+      "max": 43.0,
+      "last_price": 43.0,
+      "last_shiny": 130.0,
+      "last_seen": "2026-12-02"
     },
     "68": {
       "min": 37.0,
-      "max": 38.0,
-      "last_price": 38.0,
-      "last_shiny": 115.0,
-      "last_seen": "2026-12-01"
+      "max": 42.0,
+      "last_price": 42.0,
+      "last_shiny": 125.0,
+      "last_seen": "2026-12-02"
     },
     "69": {
       "min": 934.0,
       "max": 1822.0,
-      "last_price": 1822.0,
-      "last_shiny": 5465.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1293.0,
+      "last_shiny": 3879.0,
+      "last_seen": "2026-12-02"
     },
     "70": {
       "min": 11.0,
       "max": 16.0,
-      "last_price": 11.0,
-      "last_shiny": 34.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 47.0,
+      "last_seen": "2026-12-02"
     },
     "71": {
       "min": 4.0,
       "max": 5.0,
       "last_price": 5.0,
-      "last_shiny": 14.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 15.0,
+      "last_seen": "2026-12-02"
     },
     "72": {
       "min": 5.0,
       "max": 6.0,
-      "last_price": 6.0,
-      "last_shiny": 19.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 16.0,
+      "last_seen": "2026-12-02"
     },
     "73": {
       "min": 11.0,
       "max": 17.0,
       "last_price": 11.0,
-      "last_shiny": 32.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 33.0,
+      "last_seen": "2026-12-02"
     },
     "74": {
       "min": 44.0,
       "max": 51.0,
-      "last_price": 51.0,
-      "last_shiny": 153.0,
-      "last_seen": "2026-12-01"
+      "last_price": 49.0,
+      "last_shiny": 146.0,
+      "last_seen": "2026-12-02"
     },
     "75": {
-      "min": 93.0,
+      "min": 67.0,
       "max": 157.0,
-      "last_price": 157.0,
-      "last_shiny": 472.0,
-      "last_seen": "2026-12-01"
+      "last_price": 67.0,
+      "last_shiny": 200.0,
+      "last_seen": "2026-12-02"
     },
     "76": {
       "min": 211.0,
-      "max": 262.0,
-      "last_price": 211.0,
-      "last_shiny": 632.0,
-      "last_seen": "2026-12-01"
+      "max": 316.0,
+      "last_price": 316.0,
+      "last_shiny": 947.0,
+      "last_seen": "2026-12-02"
     },
     "77": {
       "min": 68.0,
       "max": 106.0,
-      "last_price": 106.0,
-      "last_shiny": 318.0,
-      "last_seen": "2026-12-01"
+      "last_price": 84.0,
+      "last_shiny": 253.0,
+      "last_seen": "2026-12-02"
     },
     "80": {
       "min": 71.0,
       "max": 114.0,
-      "last_price": 71.0,
-      "last_shiny": 213.0,
-      "last_seen": "2026-12-01"
+      "last_price": 102.0,
+      "last_shiny": 305.0,
+      "last_seen": "2026-12-02"
     },
     "81": {
       "min": 28.0,
-      "max": 41.0,
-      "last_price": 41.0,
-      "last_shiny": 122.0,
-      "last_seen": "2026-12-01"
+      "max": 43.0,
+      "last_price": 43.0,
+      "last_shiny": 129.0,
+      "last_seen": "2026-12-02"
     },
     "82": {
       "min": 14.0,
-      "max": 16.0,
-      "last_price": 16.0,
-      "last_shiny": 47.0,
-      "last_seen": "2026-12-01"
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_shiny": 53.0,
+      "last_seen": "2026-12-02"
     },
     "83": {
       "min": 3.0,
       "max": 5.0,
-      "last_price": 3.0,
-      "last_shiny": 9.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4.0,
+      "last_shiny": 11.0,
+      "last_seen": "2026-12-02"
     },
     "84": {
       "min": 471.0,
-      "max": 862.0,
-      "last_price": 471.0,
-      "last_shiny": 1413.0,
-      "last_seen": "2026-12-01"
+      "max": 930.0,
+      "last_price": 930.0,
+      "last_shiny": 2791.0,
+      "last_seen": "2026-12-02"
     },
     "85": {
-      "min": 31.0,
+      "min": 26.0,
       "max": 46.0,
-      "last_price": 31.0,
-      "last_shiny": 93.0,
-      "last_seen": "2026-12-01"
+      "last_price": 26.0,
+      "last_shiny": 78.0,
+      "last_seen": "2026-12-02"
     },
     "86": {
       "min": 3.0,
       "max": 5.0,
-      "last_price": 3.0,
-      "last_shiny": 10.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 16.0,
+      "last_seen": "2026-12-02"
     },
     "87": {
-      "min": 47.0,
+      "min": 28.0,
       "max": 51.0,
-      "last_price": 51.0,
-      "last_shiny": 152.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 83.0,
+      "last_seen": "2026-12-02"
     },
     "88": {
       "min": 81.0,
       "max": 116.0,
-      "last_price": 116.0,
-      "last_shiny": 349.0,
-      "last_seen": "2026-12-01"
+      "last_price": 98.0,
+      "last_shiny": 294.0,
+      "last_seen": "2026-12-02"
     },
     "89": {
       "min": 22.0,
       "max": 44.0,
-      "last_price": 44.0,
-      "last_shiny": 132.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 85.0,
+      "last_seen": "2026-12-02"
     },
     "90": {
       "min": 22.0,
       "max": 49.0,
-      "last_price": 49.0,
-      "last_shiny": 148.0,
-      "last_seen": "2026-12-01"
+      "last_price": 36.0,
+      "last_shiny": 108.0,
+      "last_seen": "2026-12-02"
     },
     "91": {
       "min": 8.0,
-      "max": 9.0,
-      "last_price": 8.0,
-      "last_shiny": 25.0,
-      "last_seen": "2026-12-01"
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_shiny": 56.0,
+      "last_seen": "2026-12-02"
     },
     "92": {
       "min": 4.0,
-      "max": 5.0,
-      "last_price": 5.0,
-      "last_shiny": 15.0,
-      "last_seen": "2026-12-01"
+      "max": 6.0,
+      "last_price": 6.0,
+      "last_shiny": 19.0,
+      "last_seen": "2026-12-02"
     },
     "93": {
-      "min": 118.0,
+      "min": 100.0,
       "max": 169.0,
-      "last_price": 118.0,
-      "last_shiny": 354.0,
-      "last_seen": "2026-12-01"
+      "last_price": 100.0,
+      "last_shiny": 301.0,
+      "last_seen": "2026-12-02"
     },
     "94": {
       "min": 19.0,
-      "max": 21.0,
-      "last_price": 19.0,
-      "last_shiny": 58.0,
-      "last_seen": "2026-12-01"
+      "max": 25.0,
+      "last_price": 25.0,
+      "last_shiny": 76.0,
+      "last_seen": "2026-12-02"
     },
     "95": {
       "min": 153.0,
-      "max": 185.0,
-      "last_price": 185.0,
-      "last_shiny": 556.0,
-      "last_seen": "2026-12-01"
+      "max": 287.0,
+      "last_price": 287.0,
+      "last_shiny": 860.0,
+      "last_seen": "2026-12-02"
     },
     "96": {
-      "min": 107.0,
+      "min": 71.0,
       "max": 154.0,
-      "last_price": 154.0,
-      "last_shiny": 463.0,
-      "last_seen": "2026-12-01"
+      "last_price": 71.0,
+      "last_shiny": 214.0,
+      "last_seen": "2026-12-02"
     },
     "97": {
-      "min": 59.0,
+      "min": 38.0,
       "max": 63.0,
-      "last_price": 63.0,
-      "last_shiny": 190.0,
-      "last_seen": "2026-12-01"
+      "last_price": 38.0,
+      "last_shiny": 113.0,
+      "last_seen": "2026-12-02"
     },
     "98": {
       "min": 36.0,
       "max": 66.0,
-      "last_price": 36.0,
-      "last_shiny": 107.0,
-      "last_seen": "2026-12-01"
+      "last_price": 63.0,
+      "last_shiny": 189.0,
+      "last_seen": "2026-12-02"
     },
     "99": {
       "min": 341.0,
       "max": 679.0,
-      "last_price": 679.0,
-      "last_shiny": 2036.0,
-      "last_seen": "2026-12-01"
+      "last_price": 457.0,
+      "last_shiny": 1371.0,
+      "last_seen": "2026-12-02"
     },
     "100": {
       "min": 6.0,
       "max": 10.0,
-      "last_price": 10.0,
-      "last_shiny": 30.0,
-      "last_seen": "2026-12-01"
+      "last_price": 9.0,
+      "last_shiny": 28.0,
+      "last_seen": "2026-12-02"
     },
     "101": {
       "min": 17.0,
       "max": 24.0,
-      "last_price": 24.0,
-      "last_shiny": 73.0,
-      "last_seen": "2026-12-01"
+      "last_price": 18.0,
+      "last_shiny": 53.0,
+      "last_seen": "2026-12-02"
     },
     "102": {
       "min": 11.0,
       "max": 17.0,
-      "last_price": 11.0,
-      "last_shiny": 32.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 49.0,
+      "last_seen": "2026-12-02"
     },
     "105": {
       "min": 5.0,
       "max": 8.0,
-      "last_price": 8.0,
-      "last_shiny": 23.0,
-      "last_seen": "2026-12-01"
+      "last_price": 7.0,
+      "last_shiny": 22.0,
+      "last_seen": "2026-12-02"
     },
     "107": {
-      "min": 228.0,
+      "min": 217.0,
       "max": 230.0,
-      "last_price": 230.0,
-      "last_shiny": 690.0,
-      "last_seen": "2026-12-01"
+      "last_price": 217.0,
+      "last_shiny": 650.0,
+      "last_seen": "2026-12-02"
     },
     "108": {
       "min": 32.0,
       "max": 59.0,
-      "last_price": 32.0,
-      "last_shiny": 96.0,
-      "last_seen": "2026-12-01"
+      "last_price": 49.0,
+      "last_shiny": 146.0,
+      "last_seen": "2026-12-02"
     },
     "109": {
-      "min": 38.0,
+      "min": 28.0,
       "max": 53.0,
-      "last_price": 53.0,
-      "last_shiny": 158.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 83.0,
+      "last_seen": "2026-12-02"
     },
     "110": {
       "min": 84.0,
       "max": 130.0,
-      "last_price": 130.0,
-      "last_shiny": 389.0,
-      "last_seen": "2026-12-01"
+      "last_price": 125.0,
+      "last_shiny": 374.0,
+      "last_seen": "2026-12-02"
     },
     "111": {
       "min": 41.0,
       "max": 65.0,
-      "last_price": 41.0,
-      "last_shiny": 122.0,
-      "last_seen": "2026-12-01"
+      "last_price": 60.0,
+      "last_shiny": 179.0,
+      "last_seen": "2026-12-02"
     },
     "112": {
       "min": 53.0,
-      "max": 62.0,
-      "last_price": 53.0,
-      "last_shiny": 159.0,
-      "last_seen": "2026-12-01"
+      "max": 96.0,
+      "last_price": 96.0,
+      "last_shiny": 289.0,
+      "last_seen": "2026-12-02"
     },
     "113": {
       "min": 6.0,
       "max": 13.0,
-      "last_price": 6.0,
-      "last_shiny": 18.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 31.0,
+      "last_seen": "2026-12-02"
     },
     "114": {
       "min": 34.0,
       "max": 40.0,
-      "last_price": 40.0,
-      "last_shiny": 120.0,
-      "last_seen": "2026-12-01"
+      "last_price": 37.0,
+      "last_shiny": 110.0,
+      "last_seen": "2026-12-02"
     },
     "115": {
       "min": 181.0,
       "max": 304.0,
-      "last_price": 181.0,
-      "last_shiny": 542.0,
-      "last_seen": "2026-12-01"
+      "last_price": 292.0,
+      "last_shiny": 876.0,
+      "last_seen": "2026-12-02"
     },
     "116": {
-      "min": 32.0,
+      "min": 17.0,
       "max": 35.0,
-      "last_price": 32.0,
-      "last_shiny": 97.0,
-      "last_seen": "2026-12-01"
+      "last_price": 17.0,
+      "last_shiny": 52.0,
+      "last_seen": "2026-12-02"
     },
     "117": {
-      "min": 367.0,
+      "min": 303.0,
       "max": 441.0,
-      "last_price": 367.0,
-      "last_shiny": 1102.0,
-      "last_seen": "2026-12-01"
+      "last_price": 303.0,
+      "last_shiny": 908.0,
+      "last_seen": "2026-12-02"
     },
     "118": {
       "min": 90.0,
-      "max": 119.0,
-      "last_price": 90.0,
-      "last_shiny": 270.0,
-      "last_seen": "2026-12-01"
+      "max": 133.0,
+      "last_price": 133.0,
+      "last_shiny": 399.0,
+      "last_seen": "2026-12-02"
     },
     "119": {
       "min": 67.0,
-      "max": 77.0,
-      "last_price": 67.0,
-      "last_shiny": 200.0,
-      "last_seen": "2026-12-01"
+      "max": 102.0,
+      "last_price": 102.0,
+      "last_shiny": 307.0,
+      "last_seen": "2026-12-02"
     },
     "120": {
       "min": 9.0,
-      "max": 10.0,
-      "last_price": 9.0,
-      "last_shiny": 27.0,
-      "last_seen": "2026-12-01"
+      "max": 16.0,
+      "last_price": 16.0,
+      "last_shiny": 49.0,
+      "last_seen": "2026-12-02"
     },
     "121": {
-      "min": 5.0,
+      "min": 3.0,
       "max": 5.0,
-      "last_price": 5.0,
-      "last_shiny": 14.0,
-      "last_seen": "2026-12-01"
+      "last_price": 3.0,
+      "last_shiny": 10.0,
+      "last_seen": "2026-12-02"
     },
     "122": {
       "min": 33.0,
       "max": 41.0,
-      "last_price": 41.0,
-      "last_shiny": 124.0,
-      "last_seen": "2026-12-01"
+      "last_price": 36.0,
+      "last_shiny": 108.0,
+      "last_seen": "2026-12-02"
     },
     "123": {
-      "min": 418.0,
+      "min": 372.0,
       "max": 523.0,
-      "last_price": 418.0,
-      "last_shiny": 1255.0,
-      "last_seen": "2026-12-01"
+      "last_price": 372.0,
+      "last_shiny": 1115.0,
+      "last_seen": "2026-12-02"
     },
     "124": {
       "min": 5.0,
       "max": 6.0,
-      "last_price": 6.0,
-      "last_shiny": 17.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 15.0,
+      "last_seen": "2026-12-02"
     },
     "125": {
-      "min": 15.0,
+      "min": 12.0,
       "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 36.0,
+      "last_seen": "2026-12-02"
     },
     "126": {
       "min": 42.0,
-      "max": 43.0,
-      "last_price": 43.0,
-      "last_shiny": 128.0,
-      "last_seen": "2026-12-01"
+      "max": 56.0,
+      "last_price": 56.0,
+      "last_shiny": 169.0,
+      "last_seen": "2026-12-02"
     },
     "127": {
       "min": 317.0,
       "max": 417.0,
-      "last_price": 417.0,
-      "last_shiny": 1252.0,
-      "last_seen": "2026-12-01"
+      "last_price": 373.0,
+      "last_shiny": 1120.0,
+      "last_seen": "2026-12-02"
     },
     "128": {
       "min": 5.0,
       "max": 6.0,
-      "last_price": 5.0,
-      "last_shiny": 14.0,
-      "last_seen": "2026-12-01"
+      "last_price": 6.0,
+      "last_shiny": 19.0,
+      "last_seen": "2026-12-02"
     },
     "129": {
-      "min": 1350.0,
+      "min": 1333.0,
       "max": 1678.0,
-      "last_price": 1678.0,
-      "last_shiny": 5034.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1333.0,
+      "last_shiny": 3999.0,
+      "last_seen": "2026-12-02"
     },
     "130": {
       "min": 815.0,
       "max": 997.0,
-      "last_price": 997.0,
-      "last_shiny": 2991.0,
-      "last_seen": "2026-12-01"
+      "last_price": 909.0,
+      "last_shiny": 2726.0,
+      "last_seen": "2026-12-02"
     },
     "131": {
       "min": 44.0,
-      "max": 46.0,
-      "last_price": 44.0,
-      "last_shiny": 131.0,
-      "last_seen": "2026-12-01"
+      "max": 54.0,
+      "last_price": 54.0,
+      "last_shiny": 161.0,
+      "last_seen": "2026-12-02"
     },
     "132": {
-      "min": 14.0,
+      "min": 8.0,
       "max": 17.0,
-      "last_price": 14.0,
-      "last_shiny": 43.0,
-      "last_seen": "2026-12-01"
+      "last_price": 8.0,
+      "last_shiny": 25.0,
+      "last_seen": "2026-12-02"
     },
     "133": {
       "min": 32.0,
-      "max": 37.0,
-      "last_price": 32.0,
-      "last_shiny": 95.0,
-      "last_seen": "2026-12-01"
+      "max": 42.0,
+      "last_price": 42.0,
+      "last_shiny": 127.0,
+      "last_seen": "2026-12-02"
     },
     "134": {
       "min": 130.0,
-      "max": 195.0,
-      "last_price": 195.0,
-      "last_shiny": 584.0,
-      "last_seen": "2026-12-01"
+      "max": 209.0,
+      "last_price": 209.0,
+      "last_shiny": 628.0,
+      "last_seen": "2026-12-02"
     },
     "135": {
       "min": 272.0,
       "max": 393.0,
-      "last_price": 272.0,
-      "last_shiny": 817.0,
-      "last_seen": "2026-12-01"
+      "last_price": 277.0,
+      "last_shiny": 832.0,
+      "last_seen": "2026-12-02"
     },
     "136": {
       "min": 312.0,
       "max": 512.0,
-      "last_price": 512.0,
-      "last_shiny": 1536.0,
-      "last_seen": "2026-12-01"
+      "last_price": 327.0,
+      "last_shiny": 980.0,
+      "last_seen": "2026-12-02"
     },
     "137": {
       "min": 253.0,
-      "max": 366.0,
-      "last_price": 366.0,
-      "last_shiny": 1097.0,
-      "last_seen": "2026-12-01"
+      "max": 456.0,
+      "last_price": 456.0,
+      "last_shiny": 1368.0,
+      "last_seen": "2026-12-02"
     },
     "138": {
       "min": 380.0,
-      "max": 389.0,
-      "last_price": 389.0,
-      "last_shiny": 1168.0,
-      "last_seen": "2026-12-01"
+      "max": 448.0,
+      "last_price": 448.0,
+      "last_shiny": 1343.0,
+      "last_seen": "2026-12-02"
     },
     "139": {
       "min": 89.0,
       "max": 194.0,
-      "last_price": 89.0,
-      "last_shiny": 268.0,
-      "last_seen": "2026-12-01"
+      "last_price": 190.0,
+      "last_shiny": 571.0,
+      "last_seen": "2026-12-02"
     },
     "140": {
       "min": 128.0,
-      "max": 131.0,
-      "last_price": 131.0,
-      "last_shiny": 393.0,
-      "last_seen": "2026-12-01"
+      "max": 146.0,
+      "last_price": 146.0,
+      "last_shiny": 439.0,
+      "last_seen": "2026-12-02"
     },
     "141": {
-      "min": 13.0,
+      "min": 12.0,
       "max": 19.0,
-      "last_price": 13.0,
-      "last_shiny": 39.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 35.0,
+      "last_seen": "2026-12-02"
     },
     "142": {
-      "min": 392.0,
+      "min": 265.0,
       "max": 477.0,
-      "last_price": 392.0,
-      "last_shiny": 1177.0,
-      "last_seen": "2026-12-01"
+      "last_price": 265.0,
+      "last_shiny": 794.0,
+      "last_seen": "2026-12-02"
     },
     "143": {
       "min": 116.0,
       "max": 161.0,
-      "last_price": 116.0,
-      "last_shiny": 348.0,
-      "last_seen": "2026-12-01"
+      "last_price": 127.0,
+      "last_shiny": 381.0,
+      "last_seen": "2026-12-02"
     },
     "144": {
       "min": 659.0,
-      "max": 703.0,
-      "last_price": 659.0,
-      "last_shiny": 1977.0,
-      "last_seen": "2026-12-01"
+      "max": 1012.0,
+      "last_price": 1012.0,
+      "last_shiny": 3037.0,
+      "last_seen": "2026-12-02"
     },
     "145": {
       "min": 51.0,
-      "max": 60.0,
-      "last_price": 60.0,
-      "last_shiny": 179.0,
-      "last_seen": "2026-12-01"
+      "max": 68.0,
+      "last_price": 68.0,
+      "last_shiny": 204.0,
+      "last_seen": "2026-12-02"
     },
     "146": {
-      "min": 99.0,
+      "min": 85.0,
       "max": 133.0,
-      "last_price": 133.0,
-      "last_shiny": 399.0,
-      "last_seen": "2026-12-01"
+      "last_price": 85.0,
+      "last_shiny": 255.0,
+      "last_seen": "2026-12-02"
     },
     "147": {
       "min": 33.0,
       "max": 55.0,
-      "last_price": 55.0,
-      "last_shiny": 166.0,
-      "last_seen": "2026-12-01"
+      "last_price": 42.0,
+      "last_shiny": 126.0,
+      "last_seen": "2026-12-02"
     },
     "148": {
-      "min": 68.0,
+      "min": 47.0,
       "max": 78.0,
-      "last_price": 68.0,
-      "last_shiny": 204.0,
-      "last_seen": "2026-12-01"
+      "last_price": 47.0,
+      "last_shiny": 141.0,
+      "last_seen": "2026-12-02"
     },
     "149": {
       "min": 24.0,
       "max": 53.0,
-      "last_price": 53.0,
-      "last_shiny": 158.0,
-      "last_seen": "2026-12-01"
+      "last_price": 36.0,
+      "last_shiny": 108.0,
+      "last_seen": "2026-12-02"
     },
     "150": {
-      "min": 367.0,
+      "min": 223.0,
       "max": 442.0,
-      "last_price": 442.0,
-      "last_shiny": 1327.0,
-      "last_seen": "2026-12-01"
+      "last_price": 223.0,
+      "last_shiny": 670.0,
+      "last_seen": "2026-12-02"
     },
     "151": {
       "min": 3.0,
       "max": 4.0,
-      "last_price": 4.0,
-      "last_shiny": 13.0,
-      "last_seen": "2026-12-01"
+      "last_price": 3.0,
+      "last_shiny": 10.0,
+      "last_seen": "2026-12-02"
     },
     "152": {
       "min": 221.0,
-      "max": 291.0,
-      "last_price": 221.0,
-      "last_shiny": 664.0,
-      "last_seen": "2026-12-01"
+      "max": 336.0,
+      "last_price": 336.0,
+      "last_shiny": 1009.0,
+      "last_seen": "2026-12-02"
     },
     "154": {
       "min": 207.0,
       "max": 262.0,
-      "last_price": 207.0,
-      "last_shiny": 621.0,
-      "last_seen": "2026-12-01"
+      "last_price": 233.0,
+      "last_shiny": 700.0,
+      "last_seen": "2026-12-02"
     },
     "155": {
       "min": 67.0,
       "max": 126.0,
-      "last_price": 67.0,
-      "last_shiny": 202.0,
-      "last_seen": "2026-12-01"
+      "last_price": 79.0,
+      "last_shiny": 237.0,
+      "last_seen": "2026-12-02"
     },
     "156": {
       "min": 41.0,
-      "max": 50.0,
-      "last_price": 41.0,
-      "last_shiny": 122.0,
-      "last_seen": "2026-12-01"
+      "max": 52.0,
+      "last_price": 52.0,
+      "last_shiny": 157.0,
+      "last_seen": "2026-12-02"
     },
     "157": {
-      "min": 59.0,
+      "min": 44.0,
       "max": 105.0,
-      "last_price": 59.0,
-      "last_shiny": 178.0,
-      "last_seen": "2026-12-01"
+      "last_price": 44.0,
+      "last_shiny": 132.0,
+      "last_seen": "2026-12-02"
     },
     "158": {
       "min": 39.0,
       "max": 68.0,
-      "last_price": 68.0,
-      "last_shiny": 204.0,
-      "last_seen": "2026-12-01"
+      "last_price": 49.0,
+      "last_shiny": 146.0,
+      "last_seen": "2026-12-02"
     },
     "159": {
       "min": 22.0,
       "max": 28.0,
-      "last_price": 28.0,
-      "last_shiny": 83.0,
-      "last_seen": "2026-12-01"
+      "last_price": 25.0,
+      "last_shiny": 74.0,
+      "last_seen": "2026-12-02"
     },
     "160": {
       "min": 11.0,
       "max": 16.0,
-      "last_price": 16.0,
-      "last_shiny": 47.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 37.0,
+      "last_seen": "2026-12-02"
     },
     "161": {
-      "min": 6.0,
+      "min": 3.0,
       "max": 7.0,
-      "last_price": 7.0,
-      "last_shiny": 20.0,
-      "last_seen": "2026-12-01"
+      "last_price": 3.0,
+      "last_shiny": 9.0,
+      "last_seen": "2026-12-02"
     },
     "162": {
       "min": 4.0,
       "max": 4.0,
       "last_price": 4.0,
-      "last_shiny": 12.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 11.0,
+      "last_seen": "2026-12-02"
     },
     "164": {
       "min": 39.0,
       "max": 42.0,
-      "last_price": 42.0,
-      "last_shiny": 125.0,
-      "last_seen": "2026-12-01"
+      "last_price": 40.0,
+      "last_shiny": 120.0,
+      "last_seen": "2026-12-02"
     },
     "165": {
       "min": 32.0,
-      "max": 48.0,
-      "last_price": 32.0,
-      "last_shiny": 95.0,
-      "last_seen": "2026-12-01"
+      "max": 49.0,
+      "last_price": 49.0,
+      "last_shiny": 148.0,
+      "last_seen": "2026-12-02"
     },
     "166": {
       "min": 106.0,
       "max": 137.0,
-      "last_price": 137.0,
-      "last_shiny": 410.0,
-      "last_seen": "2026-12-01"
+      "last_price": 114.0,
+      "last_shiny": 343.0,
+      "last_seen": "2026-12-02"
     },
     "167": {
       "min": 11.0,
       "max": 14.0,
-      "last_price": 11.0,
-      "last_shiny": 34.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 35.0,
+      "last_seen": "2026-12-02"
     },
     "168": {
-      "min": 277.0,
+      "min": 247.0,
       "max": 364.0,
-      "last_price": 364.0,
-      "last_shiny": 1091.0,
-      "last_seen": "2026-12-01"
+      "last_price": 247.0,
+      "last_shiny": 741.0,
+      "last_seen": "2026-12-02"
     },
     "169": {
       "min": 325.0,
-      "max": 354.0,
-      "last_price": 354.0,
-      "last_shiny": 1061.0,
-      "last_seen": "2026-12-01"
+      "max": 487.0,
+      "last_price": 487.0,
+      "last_shiny": 1460.0,
+      "last_seen": "2026-12-02"
     },
     "170": {
       "min": 38.0,
-      "max": 44.0,
-      "last_price": 38.0,
-      "last_shiny": 114.0,
-      "last_seen": "2026-12-01"
+      "max": 46.0,
+      "last_price": 46.0,
+      "last_shiny": 139.0,
+      "last_seen": "2026-12-02"
     },
     "171": {
-      "min": 99.0,
+      "min": 98.0,
       "max": 117.0,
-      "last_price": 99.0,
-      "last_shiny": 296.0,
-      "last_seen": "2026-12-01"
+      "last_price": 98.0,
+      "last_shiny": 294.0,
+      "last_seen": "2026-12-02"
     },
     "172": {
       "min": 284.0,
       "max": 434.0,
-      "last_price": 434.0,
-      "last_shiny": 1301.0,
-      "last_seen": "2026-12-01"
+      "last_price": 327.0,
+      "last_shiny": 980.0,
+      "last_seen": "2026-12-02"
     },
     "173": {
       "min": 407.0,
-      "max": 451.0,
-      "last_price": 451.0,
-      "last_shiny": 1352.0,
-      "last_seen": "2026-12-01"
+      "max": 507.0,
+      "last_price": 507.0,
+      "last_shiny": 1520.0,
+      "last_seen": "2026-12-02"
     },
     "174": {
       "min": 10.0,
       "max": 16.0,
-      "last_price": 10.0,
-      "last_shiny": 31.0,
-      "last_seen": "2026-12-01"
+      "last_price": 15.0,
+      "last_shiny": 44.0,
+      "last_seen": "2026-12-02"
     },
     "175": {
-      "min": 84.0,
+      "min": 77.0,
       "max": 131.0,
-      "last_price": 84.0,
-      "last_shiny": 251.0,
-      "last_seen": "2026-12-01"
+      "last_price": 77.0,
+      "last_shiny": 231.0,
+      "last_seen": "2026-12-02"
     },
     "176": {
       "min": 280.0,
       "max": 462.0,
-      "last_price": 280.0,
-      "last_shiny": 839.0,
-      "last_seen": "2026-12-01"
+      "last_price": 284.0,
+      "last_shiny": 852.0,
+      "last_seen": "2026-12-02"
     },
     "177": {
       "min": 81.0,
       "max": 140.0,
-      "last_price": 140.0,
-      "last_shiny": 420.0,
-      "last_seen": "2026-12-01"
+      "last_price": 126.0,
+      "last_shiny": 378.0,
+      "last_seen": "2026-12-02"
     },
     "179": {
       "min": 10.0,
       "max": 20.0,
-      "last_price": 10.0,
-      "last_shiny": 29.0,
-      "last_seen": "2026-12-01"
+      "last_price": 17.0,
+      "last_shiny": 51.0,
+      "last_seen": "2026-12-02"
     },
     "180": {
       "min": 244.0,
       "max": 476.0,
-      "last_price": 476.0,
-      "last_shiny": 1427.0,
-      "last_seen": "2026-12-01"
+      "last_price": 310.0,
+      "last_shiny": 929.0,
+      "last_seen": "2026-12-02"
     },
     "181": {
       "min": 16.0,
       "max": 20.0,
-      "last_price": 20.0,
-      "last_shiny": 59.0,
-      "last_seen": "2026-12-01"
+      "last_price": 18.0,
+      "last_shiny": 55.0,
+      "last_seen": "2026-12-02"
     },
     "182": {
       "min": 11.0,
       "max": 14.0,
       "last_price": 11.0,
-      "last_shiny": 34.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 33.0,
+      "last_seen": "2026-12-02"
     },
     "183": {
       "min": 69.0,
       "max": 107.0,
-      "last_price": 107.0,
-      "last_shiny": 320.0,
-      "last_seen": "2026-12-01"
+      "last_price": 92.0,
+      "last_shiny": 276.0,
+      "last_seen": "2026-12-02"
     },
     "184": {
       "min": 21.0,
       "max": 27.0,
-      "last_price": 27.0,
-      "last_shiny": 81.0,
-      "last_seen": "2026-12-01"
+      "last_price": 24.0,
+      "last_shiny": 73.0,
+      "last_seen": "2026-12-02"
     },
     "185": {
       "min": 106.0,
       "max": 143.0,
-      "last_price": 143.0,
-      "last_shiny": 430.0,
-      "last_seen": "2026-12-01"
+      "last_price": 126.0,
+      "last_shiny": 378.0,
+      "last_seen": "2026-12-02"
     },
     "187": {
       "min": 69.0,
       "max": 151.0,
-      "last_price": 151.0,
-      "last_shiny": 454.0,
-      "last_seen": "2026-12-01"
+      "last_price": 79.0,
+      "last_shiny": 238.0,
+      "last_seen": "2026-12-02"
     },
     "188": {
       "min": 5.0,
       "max": 6.0,
-      "last_price": 6.0,
-      "last_shiny": 18.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 15.0,
+      "last_seen": "2026-12-02"
     },
     "189": {
-      "min": 6.0,
+      "min": 3.0,
       "max": 6.0,
-      "last_price": 6.0,
-      "last_shiny": 17.0,
-      "last_seen": "2026-12-01"
+      "last_price": 3.0,
+      "last_shiny": 9.0,
+      "last_seen": "2026-12-02"
     },
     "190": {
       "min": 4.0,
-      "max": 5.0,
-      "last_price": 4.0,
-      "last_shiny": 12.0,
-      "last_seen": "2026-12-01"
+      "max": 6.0,
+      "last_price": 6.0,
+      "last_shiny": 19.0,
+      "last_seen": "2026-12-02"
     },
     "191": {
-      "min": 5.0,
+      "min": 4.0,
       "max": 5.0,
-      "last_price": 5.0,
-      "last_shiny": 14.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4.0,
+      "last_shiny": 11.0,
+      "last_seen": "2026-12-02"
     },
     "192": {
       "min": 86.0,
       "max": 105.0,
-      "last_price": 105.0,
-      "last_shiny": 315.0,
-      "last_seen": "2026-12-01"
+      "last_price": 99.0,
+      "last_shiny": 297.0,
+      "last_seen": "2026-12-02"
     },
     "193": {
       "min": 14.0,
-      "max": 71.0,
-      "last_price": 71.0,
-      "last_shiny": 214.0,
-      "last_seen": "2026-12-01"
+      "max": 93.0,
+      "last_price": 93.0,
+      "last_shiny": 280.0,
+      "last_seen": "2026-12-02"
     },
     "194": {
-      "min": 16.0,
+      "min": 13.0,
       "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "last_price": 13.0,
+      "last_shiny": 38.0,
+      "last_seen": "2026-12-02"
     },
     "195": {
       "min": 11.0,
-      "max": 12.0,
-      "last_price": 11.0,
-      "last_shiny": 33.0,
-      "last_seen": "2026-12-01"
+      "max": 14.0,
+      "last_price": 14.0,
+      "last_shiny": 41.0,
+      "last_seen": "2026-12-02"
     },
     "196": {
       "min": 72.0,
       "max": 126.0,
-      "last_price": 72.0,
-      "last_shiny": 215.0,
-      "last_seen": "2026-12-01"
+      "last_price": 74.0,
+      "last_shiny": 221.0,
+      "last_seen": "2026-12-02"
     },
     "197": {
       "min": 363.0,
       "max": 490.0,
-      "last_price": 363.0,
-      "last_shiny": 1089.0,
-      "last_seen": "2026-12-01"
+      "last_price": 401.0,
+      "last_shiny": 1202.0,
+      "last_seen": "2026-12-02"
     },
     "198": {
-      "min": 17.0,
+      "min": 13.0,
       "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 55.0,
-      "last_seen": "2026-12-01"
+      "last_price": 13.0,
+      "last_shiny": 40.0,
+      "last_seen": "2026-12-02"
     },
     "199": {
       "min": 46.0,
-      "max": 46.0,
-      "last_price": 46.0,
-      "last_shiny": 137.0,
-      "last_seen": "2026-12-01"
+      "max": 51.0,
+      "last_price": 51.0,
+      "last_shiny": 152.0,
+      "last_seen": "2026-12-02"
     },
     "200": {
-      "min": 34.0,
+      "min": 23.0,
       "max": 42.0,
-      "last_price": 42.0,
-      "last_shiny": 125.0,
-      "last_seen": "2026-12-01"
+      "last_price": 23.0,
+      "last_shiny": 70.0,
+      "last_seen": "2026-12-02"
     },
     "201": {
-      "min": 51.0,
+      "min": 41.0,
       "max": 54.0,
-      "last_price": 54.0,
-      "last_shiny": 161.0,
-      "last_seen": "2026-12-01"
+      "last_price": 41.0,
+      "last_shiny": 124.0,
+      "last_seen": "2026-12-02"
     },
     "202": {
       "min": 35.0,
       "max": 50.0,
-      "last_price": 50.0,
-      "last_shiny": 149.0,
-      "last_seen": "2026-12-01"
+      "last_price": 49.0,
+      "last_shiny": 147.0,
+      "last_seen": "2026-12-02"
     },
     "203": {
       "min": 115.0,
       "max": 158.0,
-      "last_price": 115.0,
-      "last_shiny": 344.0,
-      "last_seen": "2026-12-01"
+      "last_price": 127.0,
+      "last_shiny": 382.0,
+      "last_seen": "2026-12-02"
     },
     "204": {
       "min": 91.0,
-      "max": 138.0,
-      "last_price": 91.0,
-      "last_shiny": 273.0,
-      "last_seen": "2026-12-01"
+      "max": 162.0,
+      "last_price": 162.0,
+      "last_shiny": 485.0,
+      "last_seen": "2026-12-02"
     },
     "205": {
       "min": 222.0,
-      "max": 295.0,
-      "last_price": 295.0,
-      "last_shiny": 886.0,
-      "last_seen": "2026-12-01"
+      "max": 305.0,
+      "last_price": 305.0,
+      "last_shiny": 914.0,
+      "last_seen": "2026-12-02"
     },
     "206": {
-      "min": 361.0,
+      "min": 347.0,
       "max": 413.0,
-      "last_price": 361.0,
-      "last_shiny": 1082.0,
-      "last_seen": "2026-12-01"
+      "last_price": 347.0,
+      "last_shiny": 1040.0,
+      "last_seen": "2026-12-02"
     },
     "207": {
-      "min": 16.0,
+      "min": 13.0,
       "max": 20.0,
-      "last_price": 16.0,
-      "last_shiny": 47.0,
-      "last_seen": "2026-12-01"
+      "last_price": 13.0,
+      "last_shiny": 39.0,
+      "last_seen": "2026-12-02"
     },
     "208": {
       "min": 24.0,
       "max": 53.0,
-      "last_price": 24.0,
-      "last_shiny": 71.0,
-      "last_seen": "2026-12-01"
+      "last_price": 25.0,
+      "last_shiny": 76.0,
+      "last_seen": "2026-12-02"
     },
     "209": {
       "min": 24.0,
       "max": 41.0,
-      "last_price": 24.0,
-      "last_shiny": 73.0,
-      "last_seen": "2026-12-01"
+      "last_price": 38.0,
+      "last_shiny": 114.0,
+      "last_seen": "2026-12-02"
     },
     "210": {
       "min": 313.0,
-      "max": 397.0,
-      "last_price": 313.0,
-      "last_shiny": 940.0,
-      "last_seen": "2026-12-01"
+      "max": 453.0,
+      "last_price": 453.0,
+      "last_shiny": 1360.0,
+      "last_seen": "2026-12-02"
     },
     "211": {
       "min": 81.0,
-      "max": 95.0,
-      "last_price": 81.0,
-      "last_shiny": 243.0,
-      "last_seen": "2026-12-01"
+      "max": 106.0,
+      "last_price": 106.0,
+      "last_shiny": 319.0,
+      "last_seen": "2026-12-02"
     },
     "212": {
       "min": 3.0,
       "max": 6.0,
       "last_price": 6.0,
-      "last_shiny": 18.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 17.0,
+      "last_seen": "2026-12-02"
     },
     "213": {
-      "min": 12.0,
+      "min": 9.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 57.0,
-      "last_seen": "2026-12-01"
+      "last_price": 9.0,
+      "last_shiny": 26.0,
+      "last_seen": "2026-12-02"
     },
     "214": {
       "min": 13.0,
       "max": 19.0,
-      "last_price": 13.0,
-      "last_shiny": 40.0,
-      "last_seen": "2026-12-01"
+      "last_price": 18.0,
+      "last_shiny": 55.0,
+      "last_seen": "2026-12-02"
     },
     "215": {
-      "min": 41.0,
+      "min": 29.0,
       "max": 41.0,
-      "last_price": 41.0,
-      "last_shiny": 123.0,
-      "last_seen": "2026-12-01"
+      "last_price": 29.0,
+      "last_shiny": 86.0,
+      "last_seen": "2026-12-02"
     },
     "216": {
-      "min": 124.0,
+      "min": 100.0,
       "max": 137.0,
-      "last_price": 137.0,
-      "last_shiny": 411.0,
-      "last_seen": "2026-12-01"
+      "last_price": 100.0,
+      "last_shiny": 301.0,
+      "last_seen": "2026-12-02"
     },
     "217": {
       "min": 15.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 56.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 47.0,
+      "last_seen": "2026-12-02"
     },
     "218": {
       "min": 9.0,
-      "max": 11.0,
-      "last_price": 9.0,
-      "last_shiny": 28.0,
-      "last_seen": "2026-12-01"
+      "max": 14.0,
+      "last_price": 14.0,
+      "last_shiny": 43.0,
+      "last_seen": "2026-12-02"
     },
     "219": {
       "min": 27.0,
       "max": 42.0,
-      "last_price": 27.0,
-      "last_shiny": 81.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 84.0,
+      "last_seen": "2026-12-02"
     },
     "220": {
-      "min": 119.0,
+      "min": 115.0,
       "max": 156.0,
-      "last_price": 156.0,
-      "last_shiny": 468.0,
-      "last_seen": "2026-12-01"
+      "last_price": 115.0,
+      "last_shiny": 344.0,
+      "last_seen": "2026-12-02"
     },
     "221": {
-      "min": 39.0,
+      "min": 27.0,
       "max": 49.0,
-      "last_price": 39.0,
-      "last_shiny": 117.0,
-      "last_seen": "2026-12-01"
+      "last_price": 27.0,
+      "last_shiny": 80.0,
+      "last_seen": "2026-12-02"
     },
     "222": {
-      "min": 354.0,
+      "min": 336.0,
       "max": 426.0,
-      "last_price": 426.0,
-      "last_shiny": 1278.0,
-      "last_seen": "2026-12-01"
+      "last_price": 336.0,
+      "last_shiny": 1009.0,
+      "last_seen": "2026-12-02"
     },
     "223": {
-      "min": 137.0,
+      "min": 125.0,
       "max": 145.0,
-      "last_price": 137.0,
-      "last_shiny": 412.0,
-      "last_seen": "2026-12-01"
+      "last_price": 125.0,
+      "last_shiny": 376.0,
+      "last_seen": "2026-12-02"
     },
     "224": {
       "min": 22.0,
       "max": 44.0,
       "last_price": 44.0,
-      "last_shiny": 131.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 132.0,
+      "last_seen": "2026-12-02"
     },
     "225": {
-      "min": 393.0,
+      "min": 358.0,
       "max": 421.0,
-      "last_price": 393.0,
-      "last_shiny": 1178.0,
-      "last_seen": "2026-12-01"
+      "last_price": 358.0,
+      "last_shiny": 1074.0,
+      "last_seen": "2026-12-02"
     },
     "226": {
       "min": 137.0,
       "max": 149.0,
-      "last_price": 149.0,
-      "last_shiny": 448.0,
-      "last_seen": "2026-12-01"
+      "last_price": 137.0,
+      "last_shiny": 412.0,
+      "last_seen": "2026-12-02"
     },
     "227": {
       "min": 223.0,
       "max": 477.0,
-      "last_price": 477.0,
-      "last_shiny": 1432.0,
-      "last_seen": "2026-12-01"
+      "last_price": 241.0,
+      "last_shiny": 724.0,
+      "last_seen": "2026-12-02"
     },
     "228": {
-      "min": 81.0,
+      "min": 72.0,
       "max": 114.0,
-      "last_price": 114.0,
-      "last_shiny": 343.0,
-      "last_seen": "2026-12-01"
+      "last_price": 72.0,
+      "last_shiny": 217.0,
+      "last_seen": "2026-12-02"
     },
     "229": {
-      "min": 134.0,
+      "min": 111.0,
       "max": 147.0,
-      "last_price": 134.0,
-      "last_shiny": 402.0,
-      "last_seen": "2026-12-01"
+      "last_price": 111.0,
+      "last_shiny": 333.0,
+      "last_seen": "2026-12-02"
     },
     "230": {
       "min": 240.0,
       "max": 498.0,
-      "last_price": 498.0,
-      "last_shiny": 1493.0,
-      "last_seen": "2026-12-01"
+      "last_price": 399.0,
+      "last_shiny": 1198.0,
+      "last_seen": "2026-12-02"
     },
     "231": {
-      "min": 257.0,
+      "min": 248.0,
       "max": 500.0,
-      "last_price": 500.0,
-      "last_shiny": 1499.0,
-      "last_seen": "2026-12-01"
+      "last_price": 248.0,
+      "last_shiny": 745.0,
+      "last_seen": "2026-12-02"
     },
     "232": {
       "min": 229.0,
       "max": 403.0,
-      "last_price": 403.0,
-      "last_shiny": 1209.0,
-      "last_seen": "2026-12-01"
+      "last_price": 265.0,
+      "last_shiny": 794.0,
+      "last_seen": "2026-12-02"
     },
     "233": {
       "min": 26.0,
       "max": 48.0,
-      "last_price": 26.0,
-      "last_shiny": 79.0,
-      "last_seen": "2026-12-01"
+      "last_price": 30.0,
+      "last_shiny": 89.0,
+      "last_seen": "2026-12-02"
     },
     "234": {
-      "min": 17.0,
+      "min": 8.0,
       "max": 19.0,
-      "last_price": 17.0,
-      "last_shiny": 51.0,
-      "last_seen": "2026-12-01"
+      "last_price": 8.0,
+      "last_shiny": 24.0,
+      "last_seen": "2026-12-02"
     },
     "235": {
       "min": 12.0,
       "max": 20.0,
-      "last_price": 12.0,
-      "last_shiny": 36.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 48.0,
+      "last_seen": "2026-12-02"
     },
     "236": {
-      "min": 82.0,
+      "min": 67.0,
       "max": 160.0,
-      "last_price": 160.0,
-      "last_shiny": 481.0,
-      "last_seen": "2026-12-01"
+      "last_price": 67.0,
+      "last_shiny": 200.0,
+      "last_seen": "2026-12-02"
     },
     "237": {
       "min": 217.0,
       "max": 382.0,
-      "last_price": 382.0,
-      "last_shiny": 1145.0,
-      "last_seen": "2026-12-01"
+      "last_price": 252.0,
+      "last_shiny": 757.0,
+      "last_seen": "2026-12-02"
     },
     "238": {
       "min": 40.0,
       "max": 54.0,
-      "last_price": 54.0,
-      "last_shiny": 161.0,
-      "last_seen": "2026-12-01"
+      "last_price": 40.0,
+      "last_shiny": 119.0,
+      "last_seen": "2026-12-02"
     },
     "239": {
       "min": 879.0,
-      "max": 1022.0,
-      "last_price": 879.0,
-      "last_shiny": 2636.0,
-      "last_seen": "2026-12-01"
+      "max": 1278.0,
+      "last_price": 1278.0,
+      "last_shiny": 3834.0,
+      "last_seen": "2026-12-02"
     },
     "240": {
-      "min": 338.0,
+      "min": 268.0,
       "max": 453.0,
-      "last_price": 453.0,
-      "last_shiny": 1360.0,
-      "last_seen": "2026-12-01"
+      "last_price": 268.0,
+      "last_shiny": 804.0,
+      "last_seen": "2026-12-02"
     },
     "241": {
       "min": 272.0,
       "max": 305.0,
-      "last_price": 272.0,
-      "last_shiny": 816.0,
-      "last_seen": "2026-12-01"
+      "last_price": 284.0,
+      "last_shiny": 851.0,
+      "last_seen": "2026-12-02"
     },
     "242": {
-      "min": 112.0,
+      "min": 71.0,
       "max": 130.0,
-      "last_price": 130.0,
-      "last_shiny": 389.0,
-      "last_seen": "2026-12-01"
+      "last_price": 71.0,
+      "last_shiny": 212.0,
+      "last_seen": "2026-12-02"
     },
     "243": {
       "min": 291.0,
-      "max": 496.0,
-      "last_price": 496.0,
-      "last_shiny": 1489.0,
-      "last_seen": "2026-12-01"
+      "max": 519.0,
+      "last_price": 519.0,
+      "last_shiny": 1557.0,
+      "last_seen": "2026-12-02"
     },
     "244": {
       "min": 78.0,
       "max": 154.0,
-      "last_price": 78.0,
-      "last_shiny": 234.0,
-      "last_seen": "2026-12-01"
+      "last_price": 89.0,
+      "last_shiny": 267.0,
+      "last_seen": "2026-12-02"
     },
     "245": {
       "min": 30.0,
       "max": 48.0,
-      "last_price": 30.0,
-      "last_shiny": 91.0,
-      "last_seen": "2026-12-01"
+      "last_price": 37.0,
+      "last_shiny": 110.0,
+      "last_seen": "2026-12-02"
     },
     "246": {
       "min": 78.0,
-      "max": 83.0,
-      "last_price": 83.0,
-      "last_shiny": 250.0,
-      "last_seen": "2026-12-01"
+      "max": 128.0,
+      "last_price": 128.0,
+      "last_shiny": 385.0,
+      "last_seen": "2026-12-02"
     },
     "247": {
       "min": 65.0,
-      "max": 70.0,
-      "last_price": 65.0,
-      "last_shiny": 196.0,
-      "last_seen": "2026-12-01"
+      "max": 154.0,
+      "last_price": 154.0,
+      "last_shiny": 463.0,
+      "last_seen": "2026-12-02"
     },
     "248": {
-      "min": 373.0,
+      "min": 334.0,
       "max": 402.0,
-      "last_price": 373.0,
-      "last_shiny": 1118.0,
-      "last_seen": "2026-12-01"
+      "last_price": 334.0,
+      "last_shiny": 1003.0,
+      "last_seen": "2026-12-02"
     },
     "249": {
-      "min": 65.0,
+      "min": 57.0,
       "max": 98.0,
-      "last_price": 98.0,
-      "last_shiny": 295.0,
-      "last_seen": "2026-12-01"
+      "last_price": 57.0,
+      "last_shiny": 171.0,
+      "last_seen": "2026-12-02"
     },
     "250": {
       "min": 92.0,
-      "max": 99.0,
-      "last_price": 92.0,
-      "last_shiny": 276.0,
-      "last_seen": "2026-12-01"
+      "max": 120.0,
+      "last_price": 120.0,
+      "last_shiny": 361.0,
+      "last_seen": "2026-12-02"
     },
     "251": {
       "min": 24.0,
       "max": 27.0,
-      "last_price": 27.0,
-      "last_shiny": 81.0,
-      "last_seen": "2026-12-01"
+      "last_price": 26.0,
+      "last_shiny": 78.0,
+      "last_seen": "2026-12-02"
     },
     "252": {
       "min": 205.0,
       "max": 234.0,
-      "last_price": 234.0,
-      "last_shiny": 703.0,
-      "last_seen": "2026-12-01"
+      "last_price": 232.0,
+      "last_shiny": 697.0,
+      "last_seen": "2026-12-02"
     },
     "253": {
-      "min": 936.0,
+      "min": 896.0,
       "max": 1096.0,
-      "last_price": 936.0,
-      "last_shiny": 2808.0,
-      "last_seen": "2026-12-01"
+      "last_price": 896.0,
+      "last_shiny": 2687.0,
+      "last_seen": "2026-12-02"
     },
     "254": {
       "min": 291.0,
-      "max": 409.0,
-      "last_price": 409.0,
-      "last_shiny": 1227.0,
-      "last_seen": "2026-12-01"
+      "max": 538.0,
+      "last_price": 538.0,
+      "last_shiny": 1614.0,
+      "last_seen": "2026-12-02"
     },
     "255": {
-      "min": 385.0,
+      "min": 353.0,
       "max": 427.0,
-      "last_price": 385.0,
-      "last_shiny": 1156.0,
-      "last_seen": "2026-12-01"
+      "last_price": 353.0,
+      "last_shiny": 1060.0,
+      "last_seen": "2026-12-02"
     },
     "256": {
       "min": 260.0,
-      "max": 377.0,
-      "last_price": 377.0,
-      "last_shiny": 1132.0,
-      "last_seen": "2026-12-01"
+      "max": 428.0,
+      "last_price": 428.0,
+      "last_shiny": 1283.0,
+      "last_seen": "2026-12-02"
     },
     "257": {
       "min": 278.0,
       "max": 484.0,
-      "last_price": 484.0,
-      "last_shiny": 1452.0,
-      "last_seen": "2026-12-01"
+      "last_price": 457.0,
+      "last_shiny": 1371.0,
+      "last_seen": "2026-12-02"
     },
     "258": {
       "min": 85.0,
       "max": 120.0,
-      "last_price": 120.0,
-      "last_shiny": 361.0,
-      "last_seen": "2026-12-01"
+      "last_price": 117.0,
+      "last_shiny": 350.0,
+      "last_seen": "2026-12-02"
     },
     "259": {
       "min": 762.0,
-      "max": 1018.0,
-      "last_price": 762.0,
-      "last_shiny": 2286.0,
-      "last_seen": "2026-12-01"
+      "max": 1196.0,
+      "last_price": 1196.0,
+      "last_shiny": 3588.0,
+      "last_seen": "2026-12-02"
     },
     "260": {
       "min": 68.0,
       "max": 104.0,
-      "last_price": 104.0,
-      "last_shiny": 311.0,
-      "last_seen": "2026-12-01"
+      "last_price": 68.0,
+      "last_shiny": 204.0,
+      "last_seen": "2026-12-02"
     },
     "261": {
-      "min": 945.0,
+      "min": 844.0,
       "max": 1059.0,
-      "last_price": 945.0,
-      "last_shiny": 2834.0,
-      "last_seen": "2026-12-01"
+      "last_price": 844.0,
+      "last_shiny": 2532.0,
+      "last_seen": "2026-12-02"
     },
     "262": {
       "min": 850.0,
-      "max": 1100.0,
-      "last_price": 1100.0,
-      "last_shiny": 3300.0,
-      "last_seen": "2026-12-01"
+      "max": 1539.0,
+      "last_price": 1539.0,
+      "last_shiny": 4618.0,
+      "last_seen": "2026-12-02"
     },
     "263": {
-      "min": 337.0,
+      "min": 247.0,
       "max": 353.0,
-      "last_price": 353.0,
-      "last_shiny": 1058.0,
-      "last_seen": "2026-12-01"
+      "last_price": 247.0,
+      "last_shiny": 740.0,
+      "last_seen": "2026-12-02"
     },
     "264": {
       "min": 65.0,
       "max": 136.0,
-      "last_price": 136.0,
-      "last_shiny": 408.0,
-      "last_seen": "2026-12-01"
+      "last_price": 71.0,
+      "last_shiny": 213.0,
+      "last_seen": "2026-12-02"
     },
     "265": {
       "min": 88.0,
-      "max": 114.0,
-      "last_price": 114.0,
-      "last_shiny": 343.0,
-      "last_seen": "2026-12-01"
+      "max": 119.0,
+      "last_price": 119.0,
+      "last_shiny": 356.0,
+      "last_seen": "2026-12-02"
     },
     "266": {
-      "min": 73.0,
+      "min": 72.0,
       "max": 101.0,
-      "last_price": 101.0,
-      "last_shiny": 303.0,
-      "last_seen": "2026-12-01"
+      "last_price": 72.0,
+      "last_shiny": 217.0,
+      "last_seen": "2026-12-02"
     },
     "267": {
       "min": 121.0,
       "max": 134.0,
-      "last_price": 121.0,
-      "last_shiny": 364.0,
-      "last_seen": "2026-12-01"
+      "last_price": 124.0,
+      "last_shiny": 373.0,
+      "last_seen": "2026-12-02"
     },
     "268": {
       "min": 649.0,
       "max": 1249.0,
-      "last_price": 1249.0,
-      "last_shiny": 3746.0,
-      "last_seen": "2026-12-01"
+      "last_price": 788.0,
+      "last_shiny": 2364.0,
+      "last_seen": "2026-12-02"
     },
     "269": {
       "min": 89.0,
-      "max": 98.0,
-      "last_price": 89.0,
-      "last_shiny": 267.0,
-      "last_seen": "2026-12-01"
+      "max": 153.0,
+      "last_price": 153.0,
+      "last_shiny": 459.0,
+      "last_seen": "2026-12-02"
     },
     "270": {
       "min": 241.0,
       "max": 403.0,
-      "last_price": 241.0,
-      "last_shiny": 723.0,
-      "last_seen": "2026-12-01"
+      "last_price": 258.0,
+      "last_shiny": 775.0,
+      "last_seen": "2026-12-02"
     },
     "271": {
       "min": 217.0,
-      "max": 230.0,
-      "last_price": 217.0,
-      "last_shiny": 651.0,
-      "last_seen": "2026-12-01"
+      "max": 478.0,
+      "last_price": 478.0,
+      "last_shiny": 1435.0,
+      "last_seen": "2026-12-02"
     },
     "272": {
       "min": 98.0,
       "max": 148.0,
-      "last_price": 148.0,
-      "last_shiny": 445.0,
-      "last_seen": "2026-12-01"
+      "last_price": 146.0,
+      "last_shiny": 438.0,
+      "last_seen": "2026-12-02"
     },
     "273": {
-      "min": 510.0,
+      "min": 286.0,
       "max": 571.0,
-      "last_price": 510.0,
-      "last_shiny": 1530.0,
-      "last_seen": "2026-12-01"
+      "last_price": 286.0,
+      "last_shiny": 857.0,
+      "last_seen": "2026-12-02"
     },
     "274": {
-      "min": 29.0,
+      "min": 27.0,
       "max": 38.0,
-      "last_price": 29.0,
-      "last_shiny": 88.0,
-      "last_seen": "2026-12-01"
+      "last_price": 27.0,
+      "last_shiny": 82.0,
+      "last_seen": "2026-12-02"
     },
     "275": {
       "min": 237.0,
       "max": 388.0,
-      "last_price": 237.0,
-      "last_shiny": 711.0,
-      "last_seen": "2026-12-01"
+      "last_price": 287.0,
+      "last_shiny": 861.0,
+      "last_seen": "2026-12-02"
     },
     "276": {
       "min": 674.0,
-      "max": 896.0,
-      "last_price": 896.0,
-      "last_shiny": 2689.0,
-      "last_seen": "2026-12-01"
+      "max": 961.0,
+      "last_price": 961.0,
+      "last_shiny": 2884.0,
+      "last_seen": "2026-12-02"
     },
     "277": {
-      "min": 371.0,
+      "min": 276.0,
       "max": 420.0,
-      "last_price": 371.0,
-      "last_shiny": 1113.0,
-      "last_seen": "2026-12-01"
+      "last_price": 276.0,
+      "last_shiny": 827.0,
+      "last_seen": "2026-12-02"
     },
     "278": {
-      "min": 355.0,
+      "min": 280.0,
       "max": 459.0,
-      "last_price": 355.0,
-      "last_shiny": 1065.0,
-      "last_seen": "2026-12-01"
+      "last_price": 280.0,
+      "last_shiny": 841.0,
+      "last_seen": "2026-12-02"
     },
     "279": {
-      "min": 37.0,
+      "min": 34.0,
       "max": 42.0,
-      "last_price": 37.0,
-      "last_shiny": 110.0,
-      "last_seen": "2026-12-01"
+      "last_price": 34.0,
+      "last_shiny": 103.0,
+      "last_seen": "2026-12-02"
     },
     "280": {
       "min": 87.0,
       "max": 129.0,
-      "last_price": 87.0,
-      "last_shiny": 261.0,
-      "last_seen": "2026-12-01"
+      "last_price": 116.0,
+      "last_shiny": 348.0,
+      "last_seen": "2026-12-02"
     },
     "281": {
       "min": 239.0,
       "max": 511.0,
-      "last_price": 239.0,
-      "last_shiny": 718.0,
-      "last_seen": "2026-12-01"
+      "last_price": 259.0,
+      "last_shiny": 778.0,
+      "last_seen": "2026-12-02"
     },
     "282": {
-      "min": 443.0,
+      "min": 259.0,
       "max": 522.0,
-      "last_price": 522.0,
-      "last_shiny": 1566.0,
-      "last_seen": "2026-12-01"
+      "last_price": 259.0,
+      "last_shiny": 778.0,
+      "last_seen": "2026-12-02"
     },
     "283": {
       "min": 858.0,
-      "max": 873.0,
-      "last_price": 873.0,
-      "last_shiny": 2620.0,
-      "last_seen": "2026-12-01"
+      "max": 939.0,
+      "last_price": 939.0,
+      "last_shiny": 2818.0,
+      "last_seen": "2026-12-02"
     },
     "284": {
-      "min": 328.0,
+      "min": 216.0,
       "max": 530.0,
-      "last_price": 530.0,
-      "last_shiny": 1590.0,
-      "last_seen": "2026-12-01"
+      "last_price": 216.0,
+      "last_shiny": 649.0,
+      "last_seen": "2026-12-02"
     },
     "285": {
       "min": 103.0,
       "max": 136.0,
-      "last_price": 136.0,
-      "last_shiny": 407.0,
-      "last_seen": "2026-12-01"
+      "last_price": 121.0,
+      "last_shiny": 364.0,
+      "last_seen": "2026-12-02"
     },
     "286": {
       "min": 412.0,
       "max": 2267.0,
-      "last_price": 2267.0,
-      "last_shiny": 6802.0,
-      "last_seen": "2026-12-01"
+      "last_price": 2041.0,
+      "last_shiny": 6122.0,
+      "last_seen": "2026-12-02"
     },
     "287": {
-      "min": 126.0,
+      "min": 98.0,
       "max": 155.0,
-      "last_price": 126.0,
-      "last_shiny": 377.0,
-      "last_seen": "2026-12-01"
+      "last_price": 98.0,
+      "last_shiny": 294.0,
+      "last_seen": "2026-12-02"
     },
     "300": {
       "min": 304.0,
-      "max": 408.0,
-      "last_price": 408.0,
-      "last_shiny": 1223.0,
-      "last_seen": "2026-12-01"
+      "max": 410.0,
+      "last_price": 410.0,
+      "last_shiny": 1230.0,
+      "last_seen": "2026-12-02"
     },
     "301": {
-      "min": 13.0,
+      "min": 12.0,
       "max": 15.0,
-      "last_price": 13.0,
-      "last_shiny": 38.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 35.0,
+      "last_seen": "2026-12-02"
     },
     "302": {
       "min": 27.0,
-      "max": 50.0,
-      "last_price": 27.0,
-      "last_shiny": 81.0,
-      "last_seen": "2026-12-01"
+      "max": 53.0,
+      "last_price": 53.0,
+      "last_shiny": 159.0,
+      "last_seen": "2026-12-02"
     },
     "303": {
-      "min": 39.0,
+      "min": 28.0,
       "max": 45.0,
-      "last_price": 39.0,
-      "last_shiny": 116.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 85.0,
+      "last_seen": "2026-12-02"
     },
     "304": {
-      "min": 146.0,
+      "min": 97.0,
       "max": 147.0,
-      "last_price": 147.0,
-      "last_shiny": 442.0,
-      "last_seen": "2026-12-01"
+      "last_price": 97.0,
+      "last_shiny": 292.0,
+      "last_seen": "2026-12-02"
     },
     "305": {
       "min": 250.0,
-      "max": 358.0,
-      "last_price": 250.0,
-      "last_shiny": 751.0,
-      "last_seen": "2026-12-01"
+      "max": 505.0,
+      "last_price": 505.0,
+      "last_shiny": 1516.0,
+      "last_seen": "2026-12-02"
     },
     "306": {
       "min": 228.0,
-      "max": 336.0,
-      "last_price": 336.0,
-      "last_shiny": 1007.0,
-      "last_seen": "2026-12-01"
+      "max": 377.0,
+      "last_price": 377.0,
+      "last_shiny": 1131.0,
+      "last_seen": "2026-12-02"
     },
     "307": {
-      "min": 310.0,
+      "min": 304.0,
       "max": 511.0,
-      "last_price": 511.0,
-      "last_shiny": 1533.0,
-      "last_seen": "2026-12-01"
+      "last_price": 304.0,
+      "last_shiny": 913.0,
+      "last_seen": "2026-12-02"
     },
     "308": {
-      "min": 359.0,
+      "min": 216.0,
       "max": 531.0,
-      "last_price": 359.0,
-      "last_shiny": 1076.0,
-      "last_seen": "2026-12-01"
+      "last_price": 216.0,
+      "last_shiny": 649.0,
+      "last_seen": "2026-12-02"
     },
     "309": {
-      "min": 40.0,
+      "min": 25.0,
       "max": 41.0,
-      "last_price": 40.0,
-      "last_shiny": 120.0,
-      "last_seen": "2026-12-01"
+      "last_price": 25.0,
+      "last_shiny": 74.0,
+      "last_seen": "2026-12-02"
     },
     "310": {
       "min": 12.0,
-      "max": 16.0,
-      "last_price": 12.0,
-      "last_shiny": 37.0,
-      "last_seen": "2026-12-01"
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_shiny": 58.0,
+      "last_seen": "2026-12-02"
     },
     "311": {
       "min": 9.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 57.0,
-      "last_seen": "2026-12-01"
+      "last_price": 17.0,
+      "last_shiny": 51.0,
+      "last_seen": "2026-12-02"
     },
     "312": {
-      "min": 265.0,
+      "min": 249.0,
       "max": 270.0,
-      "last_price": 270.0,
-      "last_shiny": 810.0,
-      "last_seen": "2026-12-01"
+      "last_price": 249.0,
+      "last_shiny": 747.0,
+      "last_seen": "2026-12-02"
     },
     "313": {
-      "min": 78.0,
+      "min": 71.0,
       "max": 157.0,
-      "last_price": 78.0,
-      "last_shiny": 235.0,
-      "last_seen": "2026-12-01"
+      "last_price": 71.0,
+      "last_shiny": 214.0,
+      "last_seen": "2026-12-02"
     },
     "314": {
-      "min": 297.0,
+      "min": 248.0,
       "max": 534.0,
-      "last_price": 297.0,
-      "last_shiny": 890.0,
-      "last_seen": "2026-12-01"
+      "last_price": 248.0,
+      "last_shiny": 745.0,
+      "last_seen": "2026-12-02"
     },
     "315": {
       "min": 9.0,
       "max": 20.0,
-      "last_price": 9.0,
-      "last_shiny": 27.0,
-      "last_seen": "2026-12-01"
+      "last_price": 14.0,
+      "last_shiny": 42.0,
+      "last_seen": "2026-12-02"
     },
     "316": {
       "min": 86.0,
       "max": 122.0,
-      "last_price": 86.0,
-      "last_shiny": 258.0,
-      "last_seen": "2026-12-01"
+      "last_price": 89.0,
+      "last_shiny": 267.0,
+      "last_seen": "2026-12-02"
     },
     "317": {
-      "min": 279.0,
+      "min": 227.0,
       "max": 383.0,
-      "last_price": 279.0,
-      "last_shiny": 836.0,
-      "last_seen": "2026-12-01"
+      "last_price": 227.0,
+      "last_shiny": 682.0,
+      "last_seen": "2026-12-02"
     },
     "318": {
       "min": 10.0,
       "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 53.0,
-      "last_seen": "2026-12-01"
+      "last_price": 15.0,
+      "last_shiny": 44.0,
+      "last_seen": "2026-12-02"
     },
     "319": {
       "min": 116.0,
       "max": 144.0,
-      "last_price": 116.0,
-      "last_shiny": 349.0,
-      "last_seen": "2026-12-01"
+      "last_price": 144.0,
+      "last_shiny": 433.0,
+      "last_seen": "2026-12-02"
     },
     "320": {
-      "min": 52.0,
+      "min": 49.0,
       "max": 54.0,
-      "last_price": 54.0,
-      "last_shiny": 161.0,
-      "last_seen": "2026-12-01"
+      "last_price": 49.0,
+      "last_shiny": 146.0,
+      "last_seen": "2026-12-02"
     },
     "321": {
       "min": 67.0,
       "max": 111.0,
-      "last_price": 67.0,
-      "last_shiny": 201.0,
-      "last_seen": "2026-12-01"
+      "last_price": 107.0,
+      "last_shiny": 320.0,
+      "last_seen": "2026-12-02"
     },
     "322": {
       "min": 257.0,
       "max": 511.0,
-      "last_price": 257.0,
-      "last_shiny": 772.0,
-      "last_seen": "2026-12-01"
+      "last_price": 434.0,
+      "last_shiny": 1301.0,
+      "last_seen": "2026-12-02"
     },
     "323": {
-      "min": 46.0,
+      "min": 29.0,
       "max": 52.0,
-      "last_price": 52.0,
-      "last_shiny": 156.0,
-      "last_seen": "2026-12-01"
+      "last_price": 29.0,
+      "last_shiny": 86.0,
+      "last_seen": "2026-12-02"
     },
     "324": {
-      "min": 410.0,
+      "min": 219.0,
       "max": 438.0,
-      "last_price": 438.0,
-      "last_shiny": 1314.0,
-      "last_seen": "2026-12-01"
+      "last_price": 219.0,
+      "last_shiny": 658.0,
+      "last_seen": "2026-12-02"
     },
     "325": {
-      "min": 261.0,
+      "min": 245.0,
       "max": 527.0,
-      "last_price": 261.0,
-      "last_shiny": 784.0,
-      "last_seen": "2026-12-01"
+      "last_price": 245.0,
+      "last_shiny": 734.0,
+      "last_seen": "2026-12-02"
     },
     "326": {
       "min": 30.0,
-      "max": 45.0,
-      "last_price": 45.0,
-      "last_shiny": 136.0,
-      "last_seen": "2026-12-01"
+      "max": 51.0,
+      "last_price": 51.0,
+      "last_shiny": 153.0,
+      "last_seen": "2026-12-02"
     },
     "327": {
       "min": 73.0,
       "max": 144.0,
-      "last_price": 73.0,
-      "last_shiny": 218.0,
-      "last_seen": "2026-12-01"
+      "last_price": 105.0,
+      "last_shiny": 315.0,
+      "last_seen": "2026-12-02"
     },
     "328": {
       "min": 81.0,
-      "max": 128.0,
-      "last_price": 128.0,
-      "last_shiny": 383.0,
-      "last_seen": "2026-12-01"
+      "max": 161.0,
+      "last_price": 161.0,
+      "last_shiny": 484.0,
+      "last_seen": "2026-12-02"
     },
     "329": {
       "min": 43.0,
       "max": 54.0,
-      "last_price": 43.0,
-      "last_shiny": 130.0,
-      "last_seen": "2026-12-01"
+      "last_price": 46.0,
+      "last_shiny": 139.0,
+      "last_seen": "2026-12-02"
     },
     "330": {
       "min": 259.0,
-      "max": 376.0,
-      "last_price": 376.0,
-      "last_shiny": 1127.0,
-      "last_seen": "2026-12-01"
+      "max": 426.0,
+      "last_price": 426.0,
+      "last_shiny": 1278.0,
+      "last_seen": "2026-12-02"
     },
     "331": {
       "min": 22.0,
       "max": 53.0,
-      "last_price": 53.0,
-      "last_shiny": 158.0,
-      "last_seen": "2026-12-01"
+      "last_price": 44.0,
+      "last_shiny": 133.0,
+      "last_seen": "2026-12-02"
     },
     "332": {
       "min": 30.0,
       "max": 40.0,
-      "last_price": 40.0,
-      "last_shiny": 120.0,
-      "last_seen": "2026-12-01"
+      "last_price": 32.0,
+      "last_shiny": 97.0,
+      "last_seen": "2026-12-02"
     },
     "333": {
-      "min": 111.0,
+      "min": 97.0,
       "max": 121.0,
-      "last_price": 121.0,
-      "last_shiny": 362.0,
-      "last_seen": "2026-12-01"
+      "last_price": 97.0,
+      "last_shiny": 291.0,
+      "last_seen": "2026-12-02"
     },
     "334": {
       "min": 86.0,
-      "max": 110.0,
-      "last_price": 110.0,
-      "last_shiny": 329.0,
-      "last_seen": "2026-12-01"
+      "max": 122.0,
+      "last_price": 122.0,
+      "last_shiny": 365.0,
+      "last_seen": "2026-12-02"
     },
     "335": {
       "min": 224.0,
-      "max": 265.0,
-      "last_price": 265.0,
-      "last_shiny": 794.0,
-      "last_seen": "2026-12-01"
+      "max": 490.0,
+      "last_price": 490.0,
+      "last_shiny": 1471.0,
+      "last_seen": "2026-12-02"
     },
     "336": {
       "min": 14.0,
-      "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_shiny": 58.0,
+      "last_seen": "2026-12-02"
     },
     "337": {
       "min": 293.0,
-      "max": 369.0,
-      "last_price": 369.0,
-      "last_shiny": 1106.0,
-      "last_seen": "2026-12-01"
+      "max": 520.0,
+      "last_price": 520.0,
+      "last_shiny": 1561.0,
+      "last_seen": "2026-12-02"
     },
     "338": {
-      "min": 14.0,
+      "min": 10.0,
       "max": 15.0,
-      "last_price": 15.0,
-      "last_shiny": 45.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "339": {
-      "min": 30.0,
+      "min": 24.0,
       "max": 34.0,
-      "last_price": 30.0,
-      "last_shiny": 91.0,
-      "last_seen": "2026-12-01"
+      "last_price": 24.0,
+      "last_shiny": 72.0,
+      "last_seen": "2026-12-02"
     },
     "340": {
       "min": 310.0,
       "max": 400.0,
-      "last_price": 310.0,
-      "last_shiny": 930.0,
-      "last_seen": "2026-12-01"
+      "last_price": 399.0,
+      "last_shiny": 1196.0,
+      "last_seen": "2026-12-02"
     },
     "341": {
-      "min": 112.0,
+      "min": 103.0,
       "max": 154.0,
-      "last_price": 154.0,
-      "last_shiny": 463.0,
-      "last_seen": "2026-12-01"
+      "last_price": 103.0,
+      "last_shiny": 310.0,
+      "last_seen": "2026-12-02"
     },
     "342": {
       "min": 406.0,
-      "max": 441.0,
-      "last_price": 441.0,
-      "last_shiny": 1324.0,
-      "last_seen": "2026-12-01"
+      "max": 526.0,
+      "last_price": 526.0,
+      "last_shiny": 1577.0,
+      "last_seen": "2026-12-02"
     },
     "343": {
       "min": 95.0,
       "max": 158.0,
-      "last_price": 95.0,
-      "last_shiny": 285.0,
-      "last_seen": "2026-12-01"
+      "last_price": 113.0,
+      "last_shiny": 338.0,
+      "last_seen": "2026-12-02"
     },
     "400": {
       "min": 5.0,
       "max": 7.0,
       "last_price": 5.0,
       "last_shiny": 16.0,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "401": {
-      "min": 15.0,
+      "min": 10.0,
       "max": 17.0,
-      "last_price": 17.0,
-      "last_shiny": 51.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 31.0,
+      "last_seen": "2026-12-02"
     },
     "402": {
-      "min": 126.0,
+      "min": 108.0,
       "max": 133.0,
-      "last_price": 133.0,
-      "last_shiny": 400.0,
-      "last_seen": "2026-12-01"
+      "last_price": 108.0,
+      "last_shiny": 323.0,
+      "last_seen": "2026-12-02"
     },
     "403": {
       "min": 3.0,
       "max": 4.0,
-      "last_price": 4.0,
-      "last_shiny": 12.0,
-      "last_seen": "2026-12-01"
+      "last_price": 3.0,
+      "last_shiny": 8.0,
+      "last_seen": "2026-12-02"
     },
     "404": {
       "min": 10.0,
       "max": 16.0,
-      "last_price": 16.0,
-      "last_shiny": 48.0,
-      "last_seen": "2026-12-01"
+      "last_price": 14.0,
+      "last_shiny": 43.0,
+      "last_seen": "2026-12-02"
     },
     "405": {
-      "min": 41.0,
+      "min": 23.0,
       "max": 53.0,
-      "last_price": 41.0,
-      "last_shiny": 124.0,
-      "last_seen": "2026-12-01"
+      "last_price": 23.0,
+      "last_shiny": 70.0,
+      "last_seen": "2026-12-02"
     },
     "406": {
-      "min": 24.0,
+      "min": 22.0,
       "max": 53.0,
-      "last_price": 24.0,
-      "last_shiny": 71.0,
-      "last_seen": "2026-12-01"
+      "last_price": 22.0,
+      "last_shiny": 65.0,
+      "last_seen": "2026-12-02"
     },
     "407": {
       "min": 3.0,
-      "max": 4.0,
-      "last_price": 3.0,
-      "last_shiny": 10.0,
-      "last_seen": "2026-12-01"
+      "max": 5.0,
+      "last_price": 5.0,
+      "last_shiny": 16.0,
+      "last_seen": "2026-12-02"
     },
     "408": {
       "min": 10.0,
       "max": 13.0,
       "last_price": 10.0,
-      "last_shiny": 31.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "409": {
       "min": 5.0,
-      "max": 6.0,
-      "last_price": 5.0,
-      "last_shiny": 15.0,
-      "last_seen": "2026-12-01"
+      "max": 7.0,
+      "last_price": 7.0,
+      "last_shiny": 20.0,
+      "last_seen": "2026-12-02"
     },
     "410": {
       "min": 22.0,
       "max": 51.0,
-      "last_price": 51.0,
-      "last_shiny": 154.0,
-      "last_seen": "2026-12-01"
+      "last_price": 41.0,
+      "last_shiny": 122.0,
+      "last_seen": "2026-12-02"
     },
     "411": {
       "min": 39.0,
       "max": 47.0,
-      "last_price": 39.0,
-      "last_shiny": 117.0,
-      "last_seen": "2026-12-01"
+      "last_price": 45.0,
+      "last_shiny": 134.0,
+      "last_seen": "2026-12-02"
     },
     "412": {
       "min": 12.0,
-      "max": 14.0,
-      "last_price": 12.0,
-      "last_shiny": 36.0,
-      "last_seen": "2026-12-01"
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_shiny": 55.0,
+      "last_seen": "2026-12-02"
     },
     "413": {
-      "min": 36.0,
+      "min": 32.0,
       "max": 51.0,
-      "last_price": 51.0,
-      "last_shiny": 154.0,
-      "last_seen": "2026-12-01"
+      "last_price": 32.0,
+      "last_shiny": 95.0,
+      "last_seen": "2026-12-02"
     },
     "414": {
       "min": 76.0,
       "max": 111.0,
-      "last_price": 111.0,
-      "last_shiny": 333.0,
-      "last_seen": "2026-12-01"
+      "last_price": 76.0,
+      "last_shiny": 228.0,
+      "last_seen": "2026-12-02"
     },
     "415": {
       "min": 8.0,
       "max": 12.0,
       "last_price": 12.0,
-      "last_shiny": 35.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 36.0,
+      "last_seen": "2026-12-02"
     },
     "416": {
-      "min": 128.0,
+      "min": 114.0,
       "max": 161.0,
-      "last_price": 161.0,
-      "last_shiny": 482.0,
-      "last_seen": "2026-12-01"
+      "last_price": 114.0,
+      "last_shiny": 341.0,
+      "last_seen": "2026-12-02"
     },
     "417": {
       "min": 31.0,
       "max": 52.0,
-      "last_price": 31.0,
-      "last_shiny": 94.0,
-      "last_seen": "2026-12-01"
+      "last_price": 49.0,
+      "last_shiny": 146.0,
+      "last_seen": "2026-12-02"
     },
     "418": {
       "min": 12.0,
       "max": 17.0,
-      "last_price": 12.0,
-      "last_shiny": 35.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 47.0,
+      "last_seen": "2026-12-02"
     },
     "419": {
-      "min": 34.0,
+      "min": 32.0,
       "max": 47.0,
-      "last_price": 47.0,
-      "last_shiny": 141.0,
-      "last_seen": "2026-12-01"
+      "last_price": 32.0,
+      "last_shiny": 95.0,
+      "last_seen": "2026-12-02"
     },
     "420": {
-      "min": 12.0,
+      "min": 10.0,
       "max": 15.0,
-      "last_price": 12.0,
-      "last_shiny": 36.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 31.0,
+      "last_seen": "2026-12-02"
     },
     "421": {
       "min": 11.0,
-      "max": 12.0,
-      "last_price": 11.0,
-      "last_shiny": 34.0,
-      "last_seen": "2026-12-01"
+      "max": 15.0,
+      "last_price": 15.0,
+      "last_shiny": 46.0,
+      "last_seen": "2026-12-02"
     },
     "422": {
       "min": 106.0,
       "max": 158.0,
-      "last_price": 158.0,
-      "last_shiny": 475.0,
-      "last_seen": "2026-12-01"
+      "last_price": 132.0,
+      "last_shiny": 395.0,
+      "last_seen": "2026-12-02"
     },
     "423": {
       "min": 25.0,
       "max": 45.0,
-      "last_price": 45.0,
-      "last_shiny": 134.0,
-      "last_seen": "2026-12-01"
+      "last_price": 44.0,
+      "last_shiny": 133.0,
+      "last_seen": "2026-12-02"
     },
     "424": {
       "min": 280.0,
       "max": 487.0,
-      "last_price": 280.0,
-      "last_shiny": 839.0,
-      "last_seen": "2026-12-01"
+      "last_price": 402.0,
+      "last_shiny": 1206.0,
+      "last_seen": "2026-12-02"
     },
     "425": {
       "min": 25.0,
       "max": 40.0,
-      "last_price": 40.0,
-      "last_shiny": 119.0,
-      "last_seen": "2026-12-01"
+      "last_price": 26.0,
+      "last_shiny": 78.0,
+      "last_seen": "2026-12-02"
     },
     "426": {
-      "min": 114.0,
+      "min": 89.0,
       "max": 142.0,
-      "last_price": 114.0,
-      "last_shiny": 342.0,
-      "last_seen": "2026-12-01"
+      "last_price": 89.0,
+      "last_shiny": 267.0,
+      "last_seen": "2026-12-02"
     },
     "427": {
       "min": 29.0,
-      "max": 48.0,
-      "last_price": 29.0,
-      "last_shiny": 87.0,
-      "last_seen": "2026-12-01"
+      "max": 49.0,
+      "last_price": 49.0,
+      "last_shiny": 148.0,
+      "last_seen": "2026-12-02"
     },
     "428": {
       "min": 22.0,
       "max": 43.0,
-      "last_price": 22.0,
-      "last_shiny": 66.0,
-      "last_seen": "2026-12-01"
+      "last_price": 29.0,
+      "last_shiny": 86.0,
+      "last_seen": "2026-12-02"
     },
     "429": {
       "min": 9.0,
-      "max": 13.0,
-      "last_price": 13.0,
-      "last_shiny": 40.0,
-      "last_seen": "2026-12-01"
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_shiny": 53.0,
+      "last_seen": "2026-12-02"
     },
     "430": {
       "min": 4.0,
       "max": 5.0,
-      "last_price": 4.0,
-      "last_shiny": 11.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 15.0,
+      "last_seen": "2026-12-02"
     },
     "431": {
       "min": 85.0,
-      "max": 126.0,
-      "last_price": 126.0,
-      "last_shiny": 377.0,
-      "last_seen": "2026-12-01"
+      "max": 137.0,
+      "last_price": 137.0,
+      "last_shiny": 412.0,
+      "last_seen": "2026-12-02"
     },
     "432": {
       "min": 16.0,
       "max": 19.0,
       "last_price": 19.0,
-      "last_shiny": 58.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 57.0,
+      "last_seen": "2026-12-02"
     },
     "433": {
       "min": 67.0,
-      "max": 101.0,
-      "last_price": 101.0,
-      "last_shiny": 304.0,
-      "last_seen": "2026-12-01"
+      "max": 137.0,
+      "last_price": 137.0,
+      "last_shiny": 412.0,
+      "last_seen": "2026-12-02"
     },
     "434": {
       "min": 26.0,
       "max": 43.0,
-      "last_price": 26.0,
-      "last_shiny": 78.0,
-      "last_seen": "2026-12-01"
+      "last_price": 33.0,
+      "last_shiny": 100.0,
+      "last_seen": "2026-12-02"
     },
     "435": {
-      "min": 25.0,
+      "min": 23.0,
       "max": 28.0,
-      "last_price": 28.0,
-      "last_shiny": 83.0,
-      "last_seen": "2026-12-01"
+      "last_price": 23.0,
+      "last_shiny": 70.0,
+      "last_seen": "2026-12-02"
     },
     "436": {
       "min": 11.0,
       "max": 13.0,
-      "last_price": 13.0,
-      "last_shiny": 38.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 35.0,
+      "last_seen": "2026-12-02"
     },
     "437": {
       "min": 245.0,
       "max": 378.0,
-      "last_price": 378.0,
-      "last_shiny": 1135.0,
-      "last_seen": "2026-12-01"
+      "last_price": 331.0,
+      "last_shiny": 993.0,
+      "last_seen": "2026-12-02"
     },
     "438": {
       "min": 302.0,
-      "max": 434.0,
-      "last_price": 302.0,
-      "last_shiny": 907.0,
-      "last_seen": "2026-12-01"
+      "max": 527.0,
+      "last_price": 527.0,
+      "last_shiny": 1581.0,
+      "last_seen": "2026-12-02"
     },
     "439": {
       "min": 13.0,
       "max": 17.0,
-      "last_price": 13.0,
-      "last_shiny": 38.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 48.0,
+      "last_seen": "2026-12-02"
     },
     "440": {
       "min": 219.0,
-      "max": 283.0,
-      "last_price": 219.0,
-      "last_shiny": 658.0,
-      "last_seen": "2026-12-01"
+      "max": 407.0,
+      "last_price": 407.0,
+      "last_shiny": 1221.0,
+      "last_seen": "2026-12-02"
     },
     "441": {
       "min": 220.0,
       "max": 508.0,
-      "last_price": 220.0,
-      "last_shiny": 660.0,
-      "last_seen": "2026-12-01"
+      "last_price": 377.0,
+      "last_shiny": 1130.0,
+      "last_seen": "2026-12-02"
     },
     "442": {
-      "min": 44.0,
+      "min": 43.0,
       "max": 47.0,
-      "last_price": 44.0,
-      "last_shiny": 132.0,
-      "last_seen": "2026-12-01"
+      "last_price": 43.0,
+      "last_shiny": 129.0,
+      "last_seen": "2026-12-02"
     },
     "443": {
       "min": 29.0,
-      "max": 32.0,
-      "last_price": 32.0,
-      "last_shiny": 96.0,
-      "last_seen": "2026-12-01"
+      "max": 49.0,
+      "last_price": 49.0,
+      "last_shiny": 147.0,
+      "last_seen": "2026-12-02"
     },
     "444": {
       "min": 13.0,
       "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 48.0,
+      "last_seen": "2026-12-02"
     },
     "445": {
-      "min": 25.0,
+      "min": 22.0,
       "max": 44.0,
-      "last_price": 44.0,
-      "last_shiny": 132.0,
-      "last_seen": "2026-12-01"
+      "last_price": 22.0,
+      "last_shiny": 65.0,
+      "last_seen": "2026-12-02"
     },
     "446": {
       "min": 27.0,
-      "max": 36.0,
-      "last_price": 27.0,
-      "last_shiny": 82.0,
-      "last_seen": "2026-12-01"
+      "max": 43.0,
+      "last_price": 43.0,
+      "last_shiny": 129.0,
+      "last_seen": "2026-12-02"
     },
     "447": {
       "min": 297.0,
-      "max": 412.0,
-      "last_price": 297.0,
-      "last_shiny": 890.0,
-      "last_seen": "2026-12-01"
+      "max": 437.0,
+      "last_price": 437.0,
+      "last_shiny": 1311.0,
+      "last_seen": "2026-12-02"
     },
     "448": {
       "min": 43.0,
       "max": 51.0,
-      "last_price": 43.0,
-      "last_shiny": 130.0,
-      "last_seen": "2026-12-01"
+      "last_price": 50.0,
+      "last_shiny": 149.0,
+      "last_seen": "2026-12-02"
     },
     "449": {
       "min": 36.0,
-      "max": 43.0,
-      "last_price": 43.0,
-      "last_shiny": 128.0,
-      "last_seen": "2026-12-01"
+      "max": 45.0,
+      "last_price": 45.0,
+      "last_shiny": 134.0,
+      "last_seen": "2026-12-02"
     },
     "450": {
       "min": 25.0,
-      "max": 43.0,
-      "last_price": 25.0,
-      "last_shiny": 75.0,
-      "last_seen": "2026-12-01"
+      "max": 49.0,
+      "last_price": 49.0,
+      "last_shiny": 148.0,
+      "last_seen": "2026-12-02"
     },
     "451": {
       "min": 79.0,
-      "max": 82.0,
-      "last_price": 82.0,
-      "last_shiny": 246.0,
-      "last_seen": "2026-12-01"
+      "max": 120.0,
+      "last_price": 120.0,
+      "last_shiny": 360.0,
+      "last_seen": "2026-12-02"
     },
     "452": {
       "min": 39.0,
       "max": 49.0,
-      "last_price": 39.0,
-      "last_shiny": 117.0,
-      "last_seen": "2026-12-01"
+      "last_price": 48.0,
+      "last_shiny": 145.0,
+      "last_seen": "2026-12-02"
     },
     "453": {
-      "min": 44.0,
+      "min": 27.0,
       "max": 49.0,
-      "last_price": 44.0,
-      "last_shiny": 132.0,
-      "last_seen": "2026-12-01"
+      "last_price": 27.0,
+      "last_shiny": 82.0,
+      "last_seen": "2026-12-02"
     },
     "454": {
       "min": 244.0,
-      "max": 1746.0,
-      "last_price": 1746.0,
-      "last_shiny": 5237.0,
-      "last_seen": "2026-12-01"
+      "max": 2080.0,
+      "last_price": 2080.0,
+      "last_shiny": 6239.0,
+      "last_seen": "2026-12-02"
     },
     "455": {
       "min": 28.0,
-      "max": 34.0,
-      "last_price": 34.0,
-      "last_shiny": 103.0,
-      "last_seen": "2026-12-01"
+      "max": 46.0,
+      "last_price": 46.0,
+      "last_shiny": 139.0,
+      "last_seen": "2026-12-02"
     },
     "456": {
       "min": 48.0,
       "max": 51.0,
       "last_price": 51.0,
       "last_shiny": 154.0,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "500": {
       "min": 38.0,
       "max": 45.0,
-      "last_price": 45.0,
-      "last_shiny": 136.0,
-      "last_seen": "2026-12-01"
+      "last_price": 39.0,
+      "last_shiny": 118.0,
+      "last_seen": "2026-12-02"
     },
     "501": {
       "min": 32.0,
       "max": 50.0,
       "last_price": 32.0,
-      "last_shiny": 97.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 95.0,
+      "last_seen": "2026-12-02"
     },
     "502": {
       "min": 425.0,
       "max": 520.0,
-      "last_price": 520.0,
-      "last_shiny": 1561.0,
-      "last_seen": "2026-12-01"
+      "last_price": 452.0,
+      "last_shiny": 1357.0,
+      "last_seen": "2026-12-02"
     },
     "503": {
       "min": 79.0,
-      "max": 98.0,
-      "last_price": 98.0,
-      "last_shiny": 293.0,
-      "last_seen": "2026-12-01"
+      "max": 108.0,
+      "last_price": 108.0,
+      "last_shiny": 323.0,
+      "last_seen": "2026-12-02"
     },
     "504": {
       "min": 12.0,
       "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "last_price": 14.0,
+      "last_shiny": 41.0,
+      "last_seen": "2026-12-02"
     },
     "505": {
-      "min": 132.0,
+      "min": 87.0,
       "max": 152.0,
-      "last_price": 152.0,
-      "last_shiny": 456.0,
-      "last_seen": "2026-12-01"
+      "last_price": 87.0,
+      "last_shiny": 262.0,
+      "last_seen": "2026-12-02"
     },
     "506": {
       "min": 260.0,
-      "max": 349.0,
-      "last_price": 349.0,
-      "last_shiny": 1047.0,
-      "last_seen": "2026-12-01"
+      "max": 451.0,
+      "last_price": 451.0,
+      "last_shiny": 1354.0,
+      "last_seen": "2026-12-02"
     },
     "507": {
       "min": 5.0,
-      "max": 6.0,
-      "last_price": 5.0,
-      "last_shiny": 14.0,
-      "last_seen": "2026-12-01"
+      "max": 7.0,
+      "last_price": 7.0,
+      "last_shiny": 20.0,
+      "last_seen": "2026-12-02"
     },
     "508": {
       "min": 81.0,
       "max": 119.0,
-      "last_price": 119.0,
-      "last_shiny": 357.0,
-      "last_seen": "2026-12-01"
+      "last_price": 94.0,
+      "last_shiny": 282.0,
+      "last_seen": "2026-12-02"
     },
     "509": {
       "min": 88.0,
-      "max": 113.0,
-      "last_price": 113.0,
-      "last_shiny": 339.0,
-      "last_seen": "2026-12-01"
+      "max": 124.0,
+      "last_price": 124.0,
+      "last_shiny": 372.0,
+      "last_seen": "2026-12-02"
     },
     "510": {
-      "min": 17.0,
+      "min": 10.0,
       "max": 20.0,
-      "last_price": 20.0,
-      "last_shiny": 60.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "511": {
       "min": 347.0,
       "max": 471.0,
       "last_price": 471.0,
       "last_shiny": 1413.0,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "512": {
-      "min": 37.0,
+      "min": 31.0,
       "max": 42.0,
-      "last_price": 42.0,
-      "last_shiny": 126.0,
-      "last_seen": "2026-12-01"
+      "last_price": 31.0,
+      "last_shiny": 93.0,
+      "last_seen": "2026-12-02"
     },
     "513": {
-      "min": 36.0,
+      "min": 27.0,
       "max": 53.0,
-      "last_price": 53.0,
-      "last_shiny": 160.0,
-      "last_seen": "2026-12-01"
+      "last_price": 27.0,
+      "last_shiny": 81.0,
+      "last_seen": "2026-12-02"
     },
     "514": {
-      "min": 248.0,
+      "min": 236.0,
       "max": 527.0,
-      "last_price": 248.0,
-      "last_shiny": 744.0,
-      "last_seen": "2026-12-01"
+      "last_price": 236.0,
+      "last_shiny": 709.0,
+      "last_seen": "2026-12-02"
     },
     "515": {
       "min": 24.0,
-      "max": 27.0,
-      "last_price": 27.0,
-      "last_shiny": 81.0,
-      "last_seen": "2026-12-01"
+      "max": 49.0,
+      "last_price": 49.0,
+      "last_shiny": 147.0,
+      "last_seen": "2026-12-02"
     },
     "516": {
       "min": 10.0,
       "max": 16.0,
-      "last_price": 16.0,
-      "last_shiny": 49.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "517": {
       "min": 244.0,
-      "max": 24386.0,
-      "last_price": 24386.0,
-      "last_shiny": 73159.0,
-      "last_seen": "2026-12-01"
+      "max": 35240.0,
+      "last_price": 35240.0,
+      "last_shiny": 105721.0,
+      "last_seen": "2026-12-02"
     },
     "518": {
       "min": 38.0,
       "max": 49.0,
-      "last_price": 38.0,
-      "last_shiny": 114.0,
-      "last_seen": "2026-12-01"
+      "last_price": 45.0,
+      "last_shiny": 136.0,
+      "last_seen": "2026-12-02"
     },
     "519": {
       "min": 25.0,
-      "max": 45.0,
-      "last_price": 25.0,
-      "last_shiny": 74.0,
-      "last_seen": "2026-12-01"
+      "max": 52.0,
+      "last_price": 52.0,
+      "last_shiny": 157.0,
+      "last_seen": "2026-12-02"
     },
     "520": {
-      "min": 33.0,
+      "min": 30.0,
       "max": 39.0,
-      "last_price": 39.0,
-      "last_shiny": 117.0,
-      "last_seen": "2026-12-01"
+      "last_price": 30.0,
+      "last_shiny": 89.0,
+      "last_seen": "2026-12-02"
     },
     "521": {
       "min": 89.0,
-      "max": 117.0,
-      "last_price": 89.0,
-      "last_shiny": 267.0,
-      "last_seen": "2026-12-01"
+      "max": 127.0,
+      "last_price": 127.0,
+      "last_shiny": 382.0,
+      "last_seen": "2026-12-02"
     },
     "522": {
       "min": 36.0,
       "max": 47.0,
-      "last_price": 36.0,
-      "last_shiny": 107.0,
-      "last_seen": "2026-12-01"
+      "last_price": 43.0,
+      "last_shiny": 130.0,
+      "last_seen": "2026-12-02"
     },
     "523": {
       "min": 232.0,
       "max": 349.0,
-      "last_price": 232.0,
-      "last_shiny": 697.0,
-      "last_seen": "2026-12-01"
+      "last_price": 325.0,
+      "last_shiny": 975.0,
+      "last_seen": "2026-12-02"
     },
     "524": {
       "min": 27.0,
       "max": 53.0,
-      "last_price": 53.0,
-      "last_shiny": 159.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 84.0,
+      "last_seen": "2026-12-02"
     },
     "525": {
       "min": 47.0,
       "max": 254.0,
-      "last_price": 254.0,
-      "last_shiny": 761.0,
-      "last_seen": "2026-12-01"
+      "last_price": 250.0,
+      "last_shiny": 751.0,
+      "last_seen": "2026-12-02"
     },
     "526": {
-      "min": 61.0,
+      "min": 53.0,
       "max": 66.0,
-      "last_price": 61.0,
-      "last_shiny": 184.0,
-      "last_seen": "2026-12-01"
+      "last_price": 53.0,
+      "last_shiny": 160.0,
+      "last_seen": "2026-12-02"
     },
     "527": {
       "min": 92.0,
-      "max": 461.0,
-      "last_price": 461.0,
-      "last_shiny": 1382.0,
-      "last_seen": "2026-12-01"
+      "max": 753.0,
+      "last_price": 753.0,
+      "last_shiny": 2258.0,
+      "last_seen": "2026-12-02"
     },
     "528": {
       "min": 986.0,
-      "max": 19716.0,
-      "last_price": 19716.0,
-      "last_shiny": 59149.0,
-      "last_seen": "2026-12-01"
+      "max": 28555.0,
+      "last_price": 28555.0,
+      "last_shiny": 85666.0,
+      "last_seen": "2026-12-02"
     },
     "529": {
       "min": 149.0,
-      "max": 197.0,
-      "last_price": 149.0,
-      "last_shiny": 446.0,
-      "last_seen": "2026-12-01"
+      "max": 245.0,
+      "last_price": 245.0,
+      "last_shiny": 734.0,
+      "last_seen": "2026-12-02"
     },
     "530": {
       "min": 130.0,
       "max": 194.0,
-      "last_price": 130.0,
-      "last_shiny": 391.0,
-      "last_seen": "2026-12-01"
+      "last_price": 160.0,
+      "last_shiny": 480.0,
+      "last_seen": "2026-12-02"
     },
     "531": {
       "min": 3.0,
       "max": 5.0,
       "last_price": 5.0,
       "last_shiny": 15.0,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "532": {
-      "min": 15.0,
+      "min": 11.0,
       "max": 23.0,
-      "last_price": 23.0,
-      "last_shiny": 69.0,
-      "last_seen": "2026-12-01"
+      "last_price": 11.0,
+      "last_shiny": 34.0,
+      "last_seen": "2026-12-02"
     },
     "533": {
       "min": 261.0,
-      "max": 1305.0,
-      "last_price": 1305.0,
-      "last_shiny": 3916.0,
-      "last_seen": "2026-12-01"
+      "max": 2429.0,
+      "last_price": 2429.0,
+      "last_shiny": 7288.0,
+      "last_seen": "2026-12-02"
     },
     "600": {
       "min": 41.0,
       "max": 48.0,
-      "last_price": 48.0,
-      "last_shiny": 143.0,
-      "last_seen": "2026-12-01"
+      "last_price": 46.0,
+      "last_shiny": 137.0,
+      "last_seen": "2026-12-02"
     },
     "601": {
       "min": 104.0,
       "max": 1229.0,
-      "last_price": 1229.0,
-      "last_shiny": 3688.0,
-      "last_seen": "2026-12-01"
+      "last_price": 713.0,
+      "last_shiny": 2139.0,
+      "last_seen": "2026-12-02"
     },
     "602": {
-      "min": 43.0,
+      "min": 24.0,
       "max": 52.0,
-      "last_price": 43.0,
-      "last_shiny": 128.0,
-      "last_seen": "2026-12-01"
+      "last_price": 24.0,
+      "last_shiny": 71.0,
+      "last_seen": "2026-12-02"
     },
     "603": {
-      "min": 110.0,
+      "min": 88.0,
       "max": 145.0,
-      "last_price": 110.0,
-      "last_shiny": 329.0,
-      "last_seen": "2026-12-01"
+      "last_price": 88.0,
+      "last_shiny": 264.0,
+      "last_seen": "2026-12-02"
     },
     "604": {
       "min": 10.0,
       "max": 19.0,
-      "last_price": 10.0,
-      "last_shiny": 30.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 37.0,
+      "last_seen": "2026-12-02"
     },
     "605": {
-      "min": 296.0,
+      "min": 273.0,
       "max": 536.0,
-      "last_price": 536.0,
-      "last_shiny": 1608.0,
-      "last_seen": "2026-12-01"
+      "last_price": 273.0,
+      "last_shiny": 819.0,
+      "last_seen": "2026-12-02"
     },
     "606": {
       "min": 71.0,
       "max": 14771.0,
-      "last_price": 14771.0,
-      "last_shiny": 44313.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12545.0,
+      "last_shiny": 37636.0,
+      "last_seen": "2026-12-02"
     },
     "607": {
       "min": 276.0,
-      "max": 350.0,
-      "last_price": 276.0,
-      "last_shiny": 828.0,
-      "last_seen": "2026-12-01"
+      "max": 361.0,
+      "last_price": 361.0,
+      "last_shiny": 1084.0,
+      "last_seen": "2026-12-02"
     },
     "608": {
-      "min": 5.0,
+      "min": 4.0,
       "max": 5.0,
-      "last_price": 5.0,
-      "last_shiny": 14.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4.0,
+      "last_shiny": 11.0,
+      "last_seen": "2026-12-02"
     },
     "609": {
       "min": 96.0,
-      "max": 102.0,
-      "last_price": 96.0,
-      "last_shiny": 289.0,
-      "last_seen": "2026-12-01"
+      "max": 136.0,
+      "last_price": 136.0,
+      "last_shiny": 408.0,
+      "last_seen": "2026-12-02"
     },
     "610": {
       "min": 33.0,
-      "max": 42.0,
-      "last_price": 42.0,
-      "last_shiny": 126.0,
-      "last_seen": "2026-12-01"
+      "max": 46.0,
+      "last_price": 46.0,
+      "last_shiny": 139.0,
+      "last_seen": "2026-12-02"
     },
     "611": {
       "min": 10.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 57.0,
-      "last_seen": "2026-12-01"
+      "last_price": 15.0,
+      "last_shiny": 44.0,
+      "last_seen": "2026-12-02"
     },
     "612": {
       "min": 12.0,
       "max": 13.0,
-      "last_price": 12.0,
-      "last_shiny": 35.0,
-      "last_seen": "2026-12-01"
+      "last_price": 13.0,
+      "last_shiny": 38.0,
+      "last_seen": "2026-12-02"
     },
     "613": {
       "min": 141.0,
       "max": 1578.0,
-      "last_price": 1578.0,
-      "last_shiny": 4735.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1040.0,
+      "last_shiny": 3119.0,
+      "last_seen": "2026-12-02"
     },
     "614": {
       "min": 31.0,
       "max": 48.0,
-      "last_price": 48.0,
-      "last_shiny": 144.0,
-      "last_seen": "2026-12-01"
+      "last_price": 38.0,
+      "last_shiny": 115.0,
+      "last_seen": "2026-12-02"
     },
     "615": {
       "min": 14.0,
-      "max": 16.0,
-      "last_price": 16.0,
-      "last_shiny": 48.0,
-      "last_seen": "2026-12-01"
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_shiny": 53.0,
+      "last_seen": "2026-12-02"
     },
     "616": {
       "min": 294.0,
-      "max": 918.0,
-      "last_price": 918.0,
-      "last_shiny": 2754.0,
-      "last_seen": "2026-12-01"
+      "max": 1002.0,
+      "last_price": 1002.0,
+      "last_shiny": 3005.0,
+      "last_seen": "2026-12-02"
     },
     "617": {
       "min": 13.0,
       "max": 18.0,
       "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 55.0,
+      "last_seen": "2026-12-02"
     },
     "618": {
       "min": 13.0,
-      "max": 13.0,
-      "last_price": 13.0,
-      "last_shiny": 39.0,
-      "last_seen": "2026-12-01"
+      "max": 15.0,
+      "last_price": 15.0,
+      "last_shiny": 45.0,
+      "last_seen": "2026-12-02"
     },
     "619": {
       "min": 29.0,
       "max": 35.0,
-      "last_price": 35.0,
-      "last_shiny": 105.0,
-      "last_seen": "2026-12-01"
+      "last_price": 33.0,
+      "last_shiny": 100.0,
+      "last_seen": "2026-12-02"
     },
     "620": {
       "min": 127.0,
-      "max": 141.0,
-      "last_price": 127.0,
-      "last_shiny": 382.0,
-      "last_seen": "2026-12-01"
+      "max": 151.0,
+      "last_price": 151.0,
+      "last_shiny": 452.0,
+      "last_seen": "2026-12-02"
     },
     "621": {
       "min": 108.0,
-      "max": 140.0,
-      "last_price": 108.0,
-      "last_shiny": 323.0,
-      "last_seen": "2026-12-01"
+      "max": 160.0,
+      "last_price": 160.0,
+      "last_shiny": 480.0,
+      "last_seen": "2026-12-02"
     },
     "700": {
       "min": 352.0,
-      "max": 3521.0,
-      "last_price": 3521.0,
-      "last_shiny": 10562.0,
-      "last_seen": "2026-12-01"
+      "max": 4486.0,
+      "last_price": 4486.0,
+      "last_shiny": 13459.0,
+      "last_seen": "2026-12-02"
     },
     "701": {
       "min": 478.0,
       "max": 956.0,
-      "last_price": 956.0,
-      "last_shiny": 2869.0,
-      "last_seen": "2026-12-01"
+      "last_price": 844.0,
+      "last_shiny": 2532.0,
+      "last_seen": "2026-12-02"
     },
     "702": {
       "min": 286.0,
       "max": 1428.0,
-      "last_price": 1428.0,
-      "last_shiny": 4285.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1192.0,
+      "last_shiny": 3575.0,
+      "last_seen": "2026-12-02"
     },
     "703": {
       "min": 503.0,
       "max": 10418.0,
-      "last_price": 10418.0,
-      "last_shiny": 31253.0,
-      "last_seen": "2026-12-01"
+      "last_price": 7554.0,
+      "last_shiny": 22661.0,
+      "last_seen": "2026-12-02"
     },
     "704": {
-      "min": 491.0,
+      "min": 278.0,
       "max": 513.0,
-      "last_price": 491.0,
-      "last_shiny": 1472.0,
-      "last_seen": "2026-12-01"
+      "last_price": 278.0,
+      "last_shiny": 833.0,
+      "last_seen": "2026-12-02"
     },
     "705": {
       "min": 308.0,
-      "max": 442.0,
-      "last_price": 442.0,
-      "last_shiny": 1325.0,
-      "last_seen": "2026-12-01"
+      "max": 465.0,
+      "last_price": 465.0,
+      "last_shiny": 1396.0,
+      "last_seen": "2026-12-02"
     },
     "706": {
-      "min": 127.0,
+      "min": 86.0,
       "max": 137.0,
-      "last_price": 137.0,
-      "last_shiny": 411.0,
-      "last_seen": "2026-12-01"
+      "last_price": 86.0,
+      "last_shiny": 258.0,
+      "last_seen": "2026-12-02"
     },
     "707": {
-      "min": 27.0,
+      "min": 22.0,
       "max": 53.0,
-      "last_price": 27.0,
-      "last_shiny": 81.0,
-      "last_seen": "2026-12-01"
+      "last_price": 22.0,
+      "last_shiny": 67.0,
+      "last_seen": "2026-12-02"
     },
     "708": {
       "min": 42.0,
-      "max": 43.0,
-      "last_price": 42.0,
-      "last_shiny": 125.0,
-      "last_seen": "2026-12-01"
+      "max": 44.0,
+      "last_price": 44.0,
+      "last_shiny": 133.0,
+      "last_seen": "2026-12-02"
     },
     "709": {
       "min": 32.0,
       "max": 46.0,
-      "last_price": 32.0,
-      "last_shiny": 95.0,
-      "last_seen": "2026-12-01"
+      "last_price": 34.0,
+      "last_shiny": 102.0,
+      "last_seen": "2026-12-02"
     },
     "710": {
       "min": 9.0,
-      "max": 16.0,
-      "last_price": 9.0,
-      "last_shiny": 28.0,
-      "last_seen": "2026-12-01"
+      "max": 17.0,
+      "last_price": 17.0,
+      "last_shiny": 50.0,
+      "last_seen": "2026-12-02"
     },
     "711": {
       "min": 79.0,
-      "max": 140.0,
-      "last_price": 79.0,
-      "last_shiny": 236.0,
-      "last_seen": "2026-12-01"
+      "max": 155.0,
+      "last_price": 155.0,
+      "last_shiny": 466.0,
+      "last_seen": "2026-12-02"
     },
     "712": {
       "min": 281.0,
-      "max": 362.0,
-      "last_price": 281.0,
-      "last_shiny": 843.0,
-      "last_seen": "2026-12-01"
+      "max": 519.0,
+      "last_price": 519.0,
+      "last_shiny": 1556.0,
+      "last_seen": "2026-12-02"
     },
     "713": {
       "min": 65.0,
-      "max": 84.0,
-      "last_price": 84.0,
-      "last_shiny": 253.0,
-      "last_seen": "2026-12-01"
+      "max": 112.0,
+      "last_price": 112.0,
+      "last_shiny": 335.0,
+      "last_seen": "2026-12-02"
     },
     "714": {
-      "min": 16.0,
+      "min": 9.0,
       "max": 18.0,
-      "last_price": 16.0,
-      "last_shiny": 49.0,
-      "last_seen": "2026-12-01"
+      "last_price": 9.0,
+      "last_shiny": 26.0,
+      "last_seen": "2026-12-02"
     },
     "715": {
       "min": 417.0,
-      "max": 4632.0,
-      "last_price": 4632.0,
-      "last_shiny": 13896.0,
-      "last_seen": "2026-12-01"
+      "max": 5335.0,
+      "last_price": 5335.0,
+      "last_shiny": 16006.0,
+      "last_seen": "2026-12-02"
     },
     "716": {
-      "min": 117.0,
+      "min": 80.0,
       "max": 132.0,
-      "last_price": 132.0,
-      "last_shiny": 396.0,
-      "last_seen": "2026-12-01"
+      "last_price": 80.0,
+      "last_shiny": 240.0,
+      "last_seen": "2026-12-02"
     },
     "717": {
-      "min": 147.0,
+      "min": 68.0,
       "max": 155.0,
-      "last_price": 155.0,
-      "last_shiny": 465.0,
-      "last_seen": "2026-12-01"
+      "last_price": 68.0,
+      "last_shiny": 205.0,
+      "last_seen": "2026-12-02"
     },
     "718": {
       "min": 140.0,
       "max": 157.0,
-      "last_price": 140.0,
-      "last_shiny": 420.0,
-      "last_seen": "2026-12-01"
+      "last_price": 146.0,
+      "last_shiny": 438.0,
+      "last_seen": "2026-12-02"
     },
     "719": {
       "min": 354.0,
-      "max": 3540.0,
-      "last_price": 3540.0,
-      "last_shiny": 10621.0,
-      "last_seen": "2026-12-01"
+      "max": 4324.0,
+      "last_price": 4324.0,
+      "last_shiny": 12973.0,
+      "last_seen": "2026-12-02"
     },
     "720": {
       "min": 4.0,
       "max": 6.0,
-      "last_price": 4.0,
-      "last_shiny": 13.0,
-      "last_seen": "2026-12-01"
+      "last_price": 6.0,
+      "last_shiny": 17.0,
+      "last_seen": "2026-12-02"
     },
     "721": {
-      "min": 152.0,
+      "min": 104.0,
       "max": 161.0,
-      "last_price": 152.0,
-      "last_shiny": 455.0,
-      "last_seen": "2026-12-01"
+      "last_price": 104.0,
+      "last_shiny": 312.0,
+      "last_seen": "2026-12-02"
     },
     "722": {
       "min": 71.0,
       "max": 158.0,
-      "last_price": 71.0,
-      "last_shiny": 212.0,
-      "last_seen": "2026-12-01"
+      "last_price": 132.0,
+      "last_shiny": 396.0,
+      "last_seen": "2026-12-02"
     },
     "723": {
-      "min": 35.0,
+      "min": 25.0,
       "max": 44.0,
-      "last_price": 44.0,
-      "last_shiny": 131.0,
-      "last_seen": "2026-12-01"
+      "last_price": 25.0,
+      "last_shiny": 74.0,
+      "last_seen": "2026-12-02"
     },
     "724": {
       "min": 23.0,
       "max": 50.0,
-      "last_price": 23.0,
-      "last_shiny": 70.0,
-      "last_seen": "2026-12-01"
+      "last_price": 38.0,
+      "last_shiny": 115.0,
+      "last_seen": "2026-12-02"
     },
     "725": {
-      "min": 32.0,
+      "min": 28.0,
       "max": 39.0,
-      "last_price": 32.0,
-      "last_shiny": 97.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 83.0,
+      "last_seen": "2026-12-02"
     },
     "726": {
       "min": 340.0,
-      "max": 364.0,
-      "last_price": 364.0,
-      "last_shiny": 1092.0,
-      "last_seen": "2026-12-01"
+      "max": 402.0,
+      "last_price": 402.0,
+      "last_shiny": 1206.0,
+      "last_seen": "2026-12-02"
     },
     "727": {
-      "min": 16.0,
+      "min": 15.0,
       "max": 19.0,
-      "last_price": 16.0,
-      "last_shiny": 49.0,
-      "last_seen": "2026-12-01"
+      "last_price": 15.0,
+      "last_shiny": 44.0,
+      "last_seen": "2026-12-02"
     },
     "728": {
       "min": 31.0,
-      "max": 49.0,
-      "last_price": 31.0,
-      "last_shiny": 92.0,
-      "last_seen": "2026-12-01"
+      "max": 51.0,
+      "last_price": 51.0,
+      "last_shiny": 153.0,
+      "last_seen": "2026-12-02"
     },
     "729": {
-      "min": 79.0,
+      "min": 68.0,
       "max": 122.0,
-      "last_price": 79.0,
-      "last_shiny": 236.0,
-      "last_seen": "2026-12-01"
+      "last_price": 68.0,
+      "last_shiny": 205.0,
+      "last_seen": "2026-12-02"
     },
     "730": {
-      "min": 10.0,
+      "min": 8.0,
       "max": 16.0,
-      "last_price": 16.0,
-      "last_shiny": 48.0,
-      "last_seen": "2026-12-01"
+      "last_price": 8.0,
+      "last_shiny": 25.0,
+      "last_seen": "2026-12-02"
     },
     "731": {
       "min": 79.0,
-      "max": 112.0,
-      "last_price": 79.0,
-      "last_shiny": 238.0,
-      "last_seen": "2026-12-01"
+      "max": 147.0,
+      "last_price": 147.0,
+      "last_shiny": 442.0,
+      "last_seen": "2026-12-02"
     },
     "732": {
       "min": 312.0,
-      "max": 20228.0,
-      "last_price": 20228.0,
-      "last_shiny": 60685.0,
-      "last_seen": "2026-12-01"
+      "max": 23225.0,
+      "last_price": 23225.0,
+      "last_shiny": 69676.0,
+      "last_seen": "2026-12-02"
     },
     "733": {
       "min": 295.0,
       "max": 9232.0,
-      "last_price": 9232.0,
-      "last_shiny": 27696.0,
-      "last_seen": "2026-12-01"
+      "last_price": 8649.0,
+      "last_shiny": 25946.0,
+      "last_seen": "2026-12-02"
     },
     "734": {
       "min": 8.0,
-      "max": 15.0,
-      "last_price": 15.0,
-      "last_shiny": 45.0,
-      "last_seen": "2026-12-01"
+      "max": 16.0,
+      "last_price": 16.0,
+      "last_shiny": 47.0,
+      "last_seen": "2026-12-02"
     },
     "735": {
-      "min": 12.0,
+      "min": 11.0,
       "max": 12.0,
-      "last_price": 12.0,
-      "last_shiny": 36.0,
-      "last_seen": "2026-12-01"
+      "last_price": 11.0,
+      "last_shiny": 34.0,
+      "last_seen": "2026-12-02"
     },
     "736": {
       "min": 34.0,
-      "max": 35.0,
-      "last_price": 35.0,
-      "last_shiny": 106.0,
-      "last_seen": "2026-12-01"
+      "max": 52.0,
+      "last_price": 52.0,
+      "last_shiny": 157.0,
+      "last_seen": "2026-12-02"
     },
     "737": {
       "min": 3.0,
       "max": 5.0,
-      "last_price": 3.0,
-      "last_shiny": 8.0,
-      "last_seen": "2026-12-01"
+      "last_price": 5.0,
+      "last_shiny": 15.0,
+      "last_seen": "2026-12-02"
     },
     "738": {
-      "min": 15.0,
+      "min": 10.0,
       "max": 16.0,
-      "last_price": 16.0,
-      "last_shiny": 48.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "739": {
       "min": 13.0,
-      "max": 17.0,
-      "last_price": 13.0,
-      "last_shiny": 40.0,
-      "last_seen": "2026-12-01"
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_shiny": 57.0,
+      "last_seen": "2026-12-02"
     },
     "740": {
       "min": 6.0,
       "max": 6.0,
       "last_price": 6.0,
-      "last_shiny": 18.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 17.0,
+      "last_seen": "2026-12-02"
     },
     "741": {
       "min": 9.0,
       "max": 18.0,
-      "last_price": 9.0,
-      "last_shiny": 27.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 47.0,
+      "last_seen": "2026-12-02"
     },
     "742": {
       "min": 3.0,
-      "max": 5.0,
-      "last_price": 3.0,
-      "last_shiny": 10.0,
-      "last_seen": "2026-12-01"
+      "max": 6.0,
+      "last_price": 6.0,
+      "last_shiny": 17.0,
+      "last_seen": "2026-12-02"
     },
     "743": {
       "min": 240.0,
       "max": 382.0,
-      "last_price": 240.0,
-      "last_shiny": 721.0,
-      "last_seen": "2026-12-01"
+      "last_price": 257.0,
+      "last_shiny": 770.0,
+      "last_seen": "2026-12-02"
     },
     "744": {
       "min": 266.0,
-      "max": 532.0,
-      "last_price": 532.0,
-      "last_shiny": 1597.0,
-      "last_seen": "2026-12-01"
+      "max": 739.0,
+      "last_price": 739.0,
+      "last_shiny": 2217.0,
+      "last_seen": "2026-12-02"
     },
     "745": {
       "min": 371.0,
       "max": 2360.0,
-      "last_price": 2360.0,
-      "last_shiny": 7079.0,
-      "last_seen": "2026-12-01"
+      "last_price": 2033.0,
+      "last_shiny": 6098.0,
+      "last_seen": "2026-12-02"
     },
     "746": {
       "min": 133.0,
       "max": 162.0,
-      "last_price": 162.0,
-      "last_shiny": 485.0,
-      "last_seen": "2026-12-01"
+      "last_price": 140.0,
+      "last_shiny": 419.0,
+      "last_seen": "2026-12-02"
     },
     "747": {
-      "min": 50.0,
+      "min": 27.0,
       "max": 52.0,
-      "last_price": 50.0,
-      "last_shiny": 150.0,
-      "last_seen": "2026-12-01"
+      "last_price": 27.0,
+      "last_shiny": 82.0,
+      "last_seen": "2026-12-02"
     },
     "748": {
       "min": 98.0,
       "max": 141.0,
-      "last_price": 141.0,
-      "last_shiny": 424.0,
-      "last_seen": "2026-12-01"
+      "last_price": 100.0,
+      "last_shiny": 300.0,
+      "last_seen": "2026-12-02"
     },
     "749": {
       "min": 79.0,
       "max": 149.0,
-      "last_price": 149.0,
-      "last_shiny": 448.0,
-      "last_seen": "2026-12-01"
+      "last_price": 130.0,
+      "last_shiny": 390.0,
+      "last_seen": "2026-12-02"
     },
     "750": {
       "min": 269.0,
       "max": 379.0,
-      "last_price": 269.0,
-      "last_shiny": 806.0,
-      "last_seen": "2026-12-01"
+      "last_price": 324.0,
+      "last_shiny": 972.0,
+      "last_seen": "2026-12-02"
     },
     "751": {
       "min": 103.0,
-      "max": 130.0,
-      "last_price": 103.0,
-      "last_shiny": 310.0,
-      "last_seen": "2026-12-01"
+      "max": 156.0,
+      "last_price": 156.0,
+      "last_shiny": 467.0,
+      "last_seen": "2026-12-02"
     },
     "752": {
       "min": 29.0,
       "max": 37.0,
-      "last_price": 37.0,
-      "last_shiny": 112.0,
-      "last_seen": "2026-12-01"
+      "last_price": 36.0,
+      "last_shiny": 109.0,
+      "last_seen": "2026-12-02"
     },
     "753": {
-      "min": 126.0,
+      "min": 87.0,
       "max": 144.0,
-      "last_price": 126.0,
-      "last_shiny": 379.0,
-      "last_seen": "2026-12-01"
+      "last_price": 87.0,
+      "last_shiny": 260.0,
+      "last_seen": "2026-12-02"
     },
     "754": {
       "min": 13.0,
       "max": 20.0,
-      "last_price": 20.0,
-      "last_shiny": 60.0,
-      "last_seen": "2026-12-01"
+      "last_price": 15.0,
+      "last_shiny": 45.0,
+      "last_seen": "2026-12-02"
     },
     "755": {
-      "min": 33.0,
+      "min": 26.0,
       "max": 35.0,
-      "last_price": 35.0,
-      "last_shiny": 104.0,
-      "last_seen": "2026-12-01"
+      "last_price": 26.0,
+      "last_shiny": 78.0,
+      "last_seen": "2026-12-02"
     },
     "756": {
       "min": 106.0,
       "max": 157.0,
-      "last_price": 157.0,
-      "last_shiny": 470.0,
-      "last_seen": "2026-12-01"
+      "last_price": 110.0,
+      "last_shiny": 331.0,
+      "last_seen": "2026-12-02"
     },
     "757": {
       "min": 17.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 57.0,
-      "last_seen": "2026-12-01"
+      "last_price": 18.0,
+      "last_shiny": 55.0,
+      "last_seen": "2026-12-02"
     },
     "758": {
       "min": 335.0,
-      "max": 4107.0,
-      "last_price": 4107.0,
-      "last_shiny": 12322.0,
-      "last_seen": "2026-12-01"
+      "max": 5170.0,
+      "last_price": 5170.0,
+      "last_shiny": 15510.0,
+      "last_seen": "2026-12-02"
     },
     "759": {
       "min": 71.0,
       "max": 155.0,
-      "last_price": 155.0,
-      "last_shiny": 464.0,
-      "last_seen": "2026-12-01"
+      "last_price": 136.0,
+      "last_shiny": 409.0,
+      "last_seen": "2026-12-02"
     },
     "760": {
-      "min": 132.0,
+      "min": 101.0,
       "max": 144.0,
-      "last_price": 144.0,
-      "last_shiny": 432.0,
-      "last_seen": "2026-12-01"
+      "last_price": 101.0,
+      "last_shiny": 303.0,
+      "last_seen": "2026-12-02"
     },
     "761": {
       "min": 9.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 58.0,
-      "last_seen": "2026-12-01"
+      "last_price": 15.0,
+      "last_shiny": 45.0,
+      "last_seen": "2026-12-02"
     },
     "762": {
       "min": 4.0,
-      "max": 4.0,
-      "last_price": 4.0,
-      "last_shiny": 13.0,
-      "last_seen": "2026-12-01"
+      "max": 6.0,
+      "last_price": 6.0,
+      "last_shiny": 17.0,
+      "last_seen": "2026-12-02"
     },
     "763": {
       "min": 247.0,
-      "max": 1321.0,
-      "last_price": 1321.0,
-      "last_shiny": 3964.0,
-      "last_seen": "2026-12-01"
+      "max": 2697.0,
+      "last_price": 2697.0,
+      "last_shiny": 8090.0,
+      "last_seen": "2026-12-02"
     },
     "764": {
-      "min": 249.0,
+      "min": 218.0,
       "max": 312.0,
-      "last_price": 249.0,
-      "last_shiny": 747.0,
-      "last_seen": "2026-12-01"
+      "last_price": 218.0,
+      "last_shiny": 654.0,
+      "last_seen": "2026-12-02"
     },
     "765": {
       "min": 258.0,
-      "max": 485.0,
-      "last_price": 258.0,
-      "last_shiny": 775.0,
-      "last_seen": "2026-12-01"
+      "max": 521.0,
+      "last_price": 521.0,
+      "last_shiny": 1562.0,
+      "last_seen": "2026-12-02"
     },
     "800": {
-      "min": 30.0,
+      "min": 28.0,
       "max": 50.0,
-      "last_price": 50.0,
-      "last_shiny": 149.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 83.0,
+      "last_seen": "2026-12-02"
     },
     "801": {
       "min": 110.0,
       "max": 774.0,
-      "last_price": 774.0,
-      "last_shiny": 2322.0,
-      "last_seen": "2026-12-01"
+      "last_price": 594.0,
+      "last_shiny": 1783.0,
+      "last_seen": "2026-12-02"
     },
     "802": {
-      "min": 451.0,
+      "min": 447.0,
       "max": 519.0,
-      "last_price": 451.0,
-      "last_shiny": 1353.0,
-      "last_seen": "2026-12-01"
+      "last_price": 447.0,
+      "last_shiny": 1341.0,
+      "last_seen": "2026-12-02"
     },
     "803": {
       "min": 269.0,
       "max": 360.0,
-      "last_price": 269.0,
-      "last_shiny": 806.0,
-      "last_seen": "2026-12-01"
+      "last_price": 344.0,
+      "last_shiny": 1031.0,
+      "last_seen": "2026-12-02"
     },
     "804": {
       "min": 110.0,
-      "max": 1186.0,
-      "last_price": 1186.0,
-      "last_shiny": 3559.0,
-      "last_seen": "2026-12-01"
+      "max": 1252.0,
+      "last_price": 1252.0,
+      "last_shiny": 3755.0,
+      "last_seen": "2026-12-02"
     },
     "805": {
       "min": 110.0,
       "max": 139.0,
-      "last_price": 139.0,
-      "last_shiny": 417.0,
-      "last_seen": "2026-12-01"
+      "last_price": 132.0,
+      "last_shiny": 396.0,
+      "last_seen": "2026-12-02"
     },
     "806": {
       "min": 12.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 57.0,
-      "last_seen": "2026-12-01"
+      "last_price": 16.0,
+      "last_shiny": 48.0,
+      "last_seen": "2026-12-02"
     },
     "807": {
       "min": 28.0,
       "max": 51.0,
-      "last_price": 28.0,
-      "last_shiny": 85.0,
-      "last_seen": "2026-12-01"
+      "last_price": 37.0,
+      "last_shiny": 111.0,
+      "last_seen": "2026-12-02"
     },
     "808": {
       "min": 40.0,
       "max": 50.0,
       "last_price": 50.0,
       "last_shiny": 151.0,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "809": {
-      "min": 46.0,
+      "min": 42.0,
       "max": 50.0,
-      "last_price": 50.0,
-      "last_shiny": 149.0,
-      "last_seen": "2026-12-01"
+      "last_price": 42.0,
+      "last_shiny": 125.0,
+      "last_seen": "2026-12-02"
     },
     "810": {
       "min": 473.0,
-      "max": 485.0,
-      "last_price": 473.0,
-      "last_shiny": 1419.0,
-      "last_seen": "2026-12-01"
+      "max": 491.0,
+      "last_price": 491.0,
+      "last_shiny": 1472.0,
+      "last_seen": "2026-12-02"
     },
     "811": {
-      "min": 6.0,
+      "min": 4.0,
       "max": 6.0,
-      "last_price": 6.0,
-      "last_shiny": 17.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4.0,
+      "last_shiny": 11.0,
+      "last_seen": "2026-12-02"
     },
     "812": {
       "min": 306.0,
       "max": 1947.0,
-      "last_price": 1947.0,
-      "last_shiny": 5840.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1613.0,
+      "last_shiny": 4839.0,
+      "last_seen": "2026-12-02"
     },
     "813": {
       "min": 35.0,
-      "max": 37.0,
-      "last_price": 35.0,
-      "last_shiny": 104.0,
-      "last_seen": "2026-12-01"
+      "max": 39.0,
+      "last_price": 39.0,
+      "last_shiny": 118.0,
+      "last_seen": "2026-12-02"
     },
     "814": {
       "min": 9.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 56.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 35.0,
+      "last_seen": "2026-12-02"
     },
     "815": {
       "min": 67.0,
       "max": 87.0,
-      "last_price": 87.0,
-      "last_shiny": 262.0,
-      "last_seen": "2026-12-01"
+      "last_price": 70.0,
+      "last_shiny": 210.0,
+      "last_seen": "2026-12-02"
     },
     "816": {
-      "min": 475.0,
+      "min": 462.0,
       "max": 481.0,
-      "last_price": 475.0,
-      "last_shiny": 1424.0,
-      "last_seen": "2026-12-01"
+      "last_price": 462.0,
+      "last_shiny": 1387.0,
+      "last_seen": "2026-12-02"
     },
     "817": {
       "min": 32.0,
       "max": 51.0,
-      "last_price": 51.0,
-      "last_shiny": 153.0,
-      "last_seen": "2026-12-01"
+      "last_price": 33.0,
+      "last_shiny": 100.0,
+      "last_seen": "2026-12-02"
     },
     "818": {
       "min": 102.0,
-      "max": 203.0,
-      "last_price": 203.0,
-      "last_shiny": 609.0,
-      "last_seen": "2026-12-01"
+      "max": 288.0,
+      "last_price": 288.0,
+      "last_shiny": 865.0,
+      "last_seen": "2026-12-02"
     },
     "819": {
       "min": 70.0,
-      "max": 160.0,
-      "last_price": 139.0,
-      "last_shiny": 418.0,
-      "last_seen": "2026-12-01"
+      "max": 168.0,
+      "last_price": 168.0,
+      "last_shiny": 503.0,
+      "last_seen": "2026-12-02"
     },
     "1000": {
       "min": 255.0,
-      "max": 509.0,
-      "last_price": 509.0,
-      "last_shiny": 1527.0,
-      "last_seen": "2026-12-01"
+      "max": 796.0,
+      "last_price": 796.0,
+      "last_shiny": 2389.0,
+      "last_seen": "2026-12-02"
     },
     "1001": {
       "min": 297.0,
-      "max": 593.0,
-      "last_price": 593.0,
-      "last_shiny": 1780.0,
-      "last_seen": "2026-12-01"
+      "max": 955.0,
+      "last_price": 955.0,
+      "last_shiny": 2865.0,
+      "last_seen": "2026-12-02"
     },
     "1002": {
       "min": 319.0,
       "max": 878.0,
-      "last_price": 878.0,
-      "last_shiny": 2635.0,
-      "last_seen": "2026-12-01"
+      "last_price": 783.0,
+      "last_shiny": 2348.0,
+      "last_seen": "2026-12-02"
     },
     "1003": {
       "min": 9.0,
       "max": 15.0,
-      "last_price": 9.0,
-      "last_shiny": 27.0,
-      "last_seen": "2026-12-01"
+      "last_price": 14.0,
+      "last_shiny": 41.0,
+      "last_seen": "2026-12-02"
     },
     "1004": {
-      "min": 314.0,
+      "min": 264.0,
       "max": 530.0,
-      "last_price": 530.0,
-      "last_shiny": 1591.0,
-      "last_seen": "2026-12-01"
+      "last_price": 264.0,
+      "last_shiny": 791.0,
+      "last_seen": "2026-12-02"
     },
     "1005": {
       "min": 69.0,
       "max": 85.0,
-      "last_price": 85.0,
-      "last_shiny": 254.0,
-      "last_seen": "2026-12-01"
+      "last_price": 83.0,
+      "last_shiny": 248.0,
+      "last_seen": "2026-12-02"
     },
     "1006": {
       "min": 101.0,
-      "max": 114.0,
-      "last_price": 114.0,
-      "last_shiny": 342.0,
-      "last_seen": "2026-12-01"
+      "max": 149.0,
+      "last_price": 149.0,
+      "last_shiny": 448.0,
+      "last_seen": "2026-12-02"
     },
     "1007": {
       "min": 307.0,
-      "max": 640.0,
-      "last_price": 640.0,
-      "last_shiny": 1920.0,
-      "last_seen": "2026-12-01"
+      "max": 833.0,
+      "last_price": 833.0,
+      "last_shiny": 2499.0,
+      "last_seen": "2026-12-02"
     },
     "1008": {
       "min": 323.0,
-      "max": 1655.0,
-      "last_price": 1655.0,
-      "last_shiny": 4965.0,
-      "last_seen": "2026-12-01"
+      "max": 2455.0,
+      "last_price": 2455.0,
+      "last_shiny": 7366.0,
+      "last_seen": "2026-12-02"
     },
     "1009": {
-      "min": 140.0,
+      "min": 116.0,
       "max": 154.0,
-      "last_price": 140.0,
-      "last_shiny": 419.0,
-      "last_seen": "2026-12-01"
+      "last_price": 116.0,
+      "last_shiny": 347.0,
+      "last_seen": "2026-12-02"
     },
     "1010": {
-      "min": 479.0,
+      "min": 259.0,
       "max": 498.0,
-      "last_price": 479.0,
-      "last_shiny": 1436.0,
-      "last_seen": "2026-12-01"
+      "last_price": 259.0,
+      "last_shiny": 777.0,
+      "last_seen": "2026-12-02"
     },
     "1011": {
       "min": 30.0,
-      "max": 50.0,
-      "last_price": 30.0,
-      "last_shiny": 90.0,
-      "last_seen": "2026-12-01"
+      "max": 54.0,
+      "last_price": 54.0,
+      "last_shiny": 161.0,
+      "last_seen": "2026-12-02"
     },
     "1012": {
-      "min": 439.0,
+      "min": 381.0,
       "max": 519.0,
-      "last_price": 439.0,
-      "last_shiny": 1317.0,
-      "last_seen": "2026-12-01"
+      "last_price": 381.0,
+      "last_shiny": 1142.0,
+      "last_seen": "2026-12-02"
     },
     "1013": {
       "min": 77.0,
-      "max": 846.0,
-      "last_price": 846.0,
-      "last_shiny": 2539.0,
-      "last_seen": "2026-12-01"
+      "max": 1004.0,
+      "last_price": 1004.0,
+      "last_shiny": 3011.0,
+      "last_seen": "2026-12-02"
     },
     "1014": {
       "min": 18.0,
-      "max": 18.0,
-      "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_shiny": 58.0,
+      "last_seen": "2026-12-02"
     },
     "1100": {
       "min": 266.0,
-      "max": 396.0,
-      "last_price": 266.0,
-      "last_shiny": 799.0,
-      "last_seen": "2026-12-01"
+      "max": 443.0,
+      "last_price": 443.0,
+      "last_shiny": 1328.0,
+      "last_seen": "2026-12-02"
     },
     "1101": {
       "min": 254.0,
-      "max": 279.0,
-      "last_price": 279.0,
-      "last_shiny": 838.0,
-      "last_seen": "2026-12-01"
+      "max": 513.0,
+      "last_price": 513.0,
+      "last_shiny": 1539.0,
+      "last_seen": "2026-12-02"
     },
     "1102": {
       "min": 354.0,
-      "max": 403.0,
-      "last_price": 354.0,
-      "last_shiny": 1062.0,
-      "last_seen": "2026-12-01"
+      "max": 503.0,
+      "last_price": 503.0,
+      "last_shiny": 1509.0,
+      "last_seen": "2026-12-02"
     },
     "1103": {
       "min": 238.0,
-      "max": 408.0,
-      "last_price": 238.0,
-      "last_shiny": 713.0,
-      "last_seen": "2026-12-01"
+      "max": 472.0,
+      "last_price": 472.0,
+      "last_shiny": 1415.0,
+      "last_seen": "2026-12-02"
     },
     "1104": {
       "min": 396.0,
-      "max": 469.0,
-      "last_price": 469.0,
-      "last_shiny": 1408.0,
-      "last_seen": "2026-12-01"
+      "max": 533.0,
+      "last_price": 533.0,
+      "last_shiny": 1598.0,
+      "last_seen": "2026-12-02"
     },
     "1105": {
       "min": 118.0,
-      "max": 144.0,
-      "last_price": 118.0,
-      "last_shiny": 354.0,
-      "last_seen": "2026-12-01"
+      "max": 146.0,
+      "last_price": 146.0,
+      "last_shiny": 439.0,
+      "last_seen": "2026-12-02"
     },
     "1106": {
       "min": 229.0,
-      "max": 404.0,
-      "last_price": 229.0,
-      "last_shiny": 686.0,
-      "last_seen": "2026-12-01"
+      "max": 426.0,
+      "last_price": 426.0,
+      "last_shiny": 1279.0,
+      "last_seen": "2026-12-02"
     },
     "1107": {
       "min": 26.0,
-      "max": 28.0,
-      "last_price": 28.0,
-      "last_shiny": 85.0,
-      "last_seen": "2026-12-01"
+      "max": 47.0,
+      "last_price": 47.0,
+      "last_shiny": 141.0,
+      "last_seen": "2026-12-02"
     },
     "1108": {
-      "min": 26.0,
+      "min": 23.0,
       "max": 37.0,
-      "last_price": 26.0,
-      "last_shiny": 78.0,
-      "last_seen": "2026-12-01"
+      "last_price": 23.0,
+      "last_shiny": 70.0,
+      "last_seen": "2026-12-02"
     },
     "1109": {
       "min": 24.0,
       "max": 38.0,
-      "last_price": 24.0,
-      "last_shiny": 71.0,
-      "last_seen": "2026-12-01"
+      "last_price": 36.0,
+      "last_shiny": 108.0,
+      "last_seen": "2026-12-02"
     },
     "1110": {
       "min": 307.0,
-      "max": 403.0,
-      "last_price": 403.0,
-      "last_shiny": 1210.0,
-      "last_seen": "2026-12-01"
+      "max": 476.0,
+      "last_price": 476.0,
+      "last_shiny": 1428.0,
+      "last_seen": "2026-12-02"
     },
     "1111": {
-      "min": 292.0,
+      "min": 219.0,
       "max": 309.0,
-      "last_price": 309.0,
-      "last_shiny": 928.0,
-      "last_seen": "2026-12-01"
+      "last_price": 219.0,
+      "last_shiny": 656.0,
+      "last_seen": "2026-12-02"
     },
     "1112": {
-      "min": 695.0,
+      "min": 495.0,
       "max": 763.0,
-      "last_price": 695.0,
-      "last_shiny": 2084.0,
-      "last_seen": "2026-12-01"
+      "last_price": 495.0,
+      "last_shiny": 1485.0,
+      "last_seen": "2026-12-02"
     },
     "1113": {
       "min": 483.0,
-      "max": 663.0,
-      "last_price": 663.0,
-      "last_shiny": 1990.0,
-      "last_seen": "2026-12-01"
+      "max": 798.0,
+      "last_price": 798.0,
+      "last_shiny": 2394.0,
+      "last_seen": "2026-12-02"
     },
     "1114": {
       "min": 177.0,
-      "max": 178.0,
-      "last_price": 178.0,
-      "last_shiny": 533.0,
-      "last_seen": "2026-12-01"
+      "max": 199.0,
+      "last_price": 199.0,
+      "last_shiny": 597.0,
+      "last_seen": "2026-12-02"
     },
     "1115": {
-      "min": 223.0,
+      "min": 172.0,
       "max": 296.0,
-      "last_price": 296.0,
-      "last_shiny": 888.0,
-      "last_seen": "2026-12-01"
+      "last_price": 172.0,
+      "last_shiny": 517.0,
+      "last_seen": "2026-12-02"
     },
     "1116": {
-      "min": 16.0,
+      "min": 10.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 56.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 31.0,
+      "last_seen": "2026-12-02"
     },
     "1117": {
       "min": 217.0,
       "max": 398.0,
-      "last_price": 217.0,
-      "last_shiny": 651.0,
-      "last_seen": "2026-12-01"
+      "last_price": 254.0,
+      "last_shiny": 762.0,
+      "last_seen": "2026-12-02"
     },
     "1118": {
       "min": 32.0,
-      "max": 33.0,
-      "last_price": 33.0,
-      "last_shiny": 100.0,
-      "last_seen": "2026-12-01"
+      "max": 47.0,
+      "last_price": 47.0,
+      "last_shiny": 141.0,
+      "last_seen": "2026-12-02"
     },
     "1119": {
       "min": 265.0,
-      "max": 302.0,
-      "last_price": 265.0,
-      "last_shiny": 796.0,
-      "last_seen": "2026-12-01"
+      "max": 375.0,
+      "last_price": 375.0,
+      "last_shiny": 1124.0,
+      "last_seen": "2026-12-02"
     },
     "1120": {
       "min": 321.0,
-      "max": 1605.0,
-      "last_price": 1605.0,
-      "last_shiny": 4814.0,
-      "last_seen": "2026-12-01"
+      "max": 1967.0,
+      "last_price": 1967.0,
+      "last_shiny": 5900.0,
+      "last_seen": "2026-12-02"
     },
     "1121": {
       "min": 3.0,
-      "max": 4.0,
-      "last_price": 4.0,
-      "last_shiny": 11.0,
-      "last_seen": "2026-12-01"
+      "max": 6.0,
+      "last_price": 6.0,
+      "last_shiny": 18.0,
+      "last_seen": "2026-12-02"
     },
     "1122": {
       "min": 5.0,
-      "max": 5.0,
-      "last_price": 5.0,
-      "last_shiny": 16.0,
-      "last_seen": "2026-12-01"
+      "max": 8.0,
+      "last_price": 8.0,
+      "last_shiny": 24.0,
+      "last_seen": "2026-12-02"
     },
     "1123": {
-      "min": 17.0,
+      "min": 13.0,
       "max": 24.0,
-      "last_price": 17.0,
-      "last_shiny": 52.0,
-      "last_seen": "2026-12-01"
+      "last_price": 13.0,
+      "last_shiny": 39.0,
+      "last_seen": "2026-12-02"
     },
     "1124": {
       "min": 78.0,
       "max": 115.0,
-      "last_price": 115.0,
-      "last_shiny": 345.0,
-      "last_seen": "2026-12-01"
+      "last_price": 89.0,
+      "last_shiny": 267.0,
+      "last_seen": "2026-12-02"
     },
     "1125": {
-      "min": 14.0,
+      "min": 7.0,
       "max": 15.0,
-      "last_price": 15.0,
-      "last_shiny": 46.0,
-      "last_seen": "2026-12-01"
+      "last_price": 7.0,
+      "last_shiny": 22.0,
+      "last_seen": "2026-12-02"
     },
     "1126": {
       "min": 8.0,
       "max": 19.0,
-      "last_price": 19.0,
-      "last_shiny": 58.0,
-      "last_seen": "2026-12-01"
+      "last_price": 15.0,
+      "last_shiny": 46.0,
+      "last_seen": "2026-12-02"
     },
     "1127": {
       "min": 8.0,
       "max": 11.0,
-      "last_price": 8.0,
-      "last_shiny": 25.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "1128": {
       "min": 27.0,
-      "max": 31.0,
-      "last_price": 27.0,
-      "last_shiny": 81.0,
-      "last_seen": "2026-12-01"
+      "max": 43.0,
+      "last_price": 43.0,
+      "last_shiny": 128.0,
+      "last_seen": "2026-12-02"
     },
     "1129": {
-      "min": 39.0,
+      "min": 31.0,
       "max": 46.0,
-      "last_price": 46.0,
-      "last_shiny": 137.0,
-      "last_seen": "2026-12-01"
+      "last_price": 31.0,
+      "last_shiny": 94.0,
+      "last_seen": "2026-12-02"
     },
     "1130": {
       "min": 52.0,
       "max": 63.0,
-      "last_price": 52.0,
-      "last_shiny": 155.0,
-      "last_seen": "2026-12-01"
+      "last_price": 54.0,
+      "last_shiny": 162.0,
+      "last_seen": "2026-12-02"
     },
     "1131": {
       "min": 251.0,
       "max": 1257.0,
-      "last_price": 1257.0,
-      "last_shiny": 3770.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1156.0,
+      "last_shiny": 3468.0,
+      "last_seen": "2026-12-02"
     },
     "1132": {
-      "min": 341.0,
+      "min": 289.0,
       "max": 417.0,
-      "last_price": 417.0,
-      "last_shiny": 1252.0,
-      "last_seen": "2026-12-01"
+      "last_price": 289.0,
+      "last_shiny": 867.0,
+      "last_seen": "2026-12-02"
     },
     "1133": {
       "min": 758.0,
       "max": 1085.0,
-      "last_price": 1085.0,
-      "last_shiny": 3255.0,
-      "last_seen": "2026-12-01"
+      "last_price": 850.0,
+      "last_shiny": 2551.0,
+      "last_seen": "2026-12-02"
     },
     "1134": {
       "min": 94.0,
       "max": 142.0,
-      "last_price": 142.0,
-      "last_shiny": 426.0,
-      "last_seen": "2026-12-01"
+      "last_price": 101.0,
+      "last_shiny": 304.0,
+      "last_seen": "2026-12-02"
     },
     "1135": {
-      "min": 44.0,
+      "min": 33.0,
       "max": 46.0,
-      "last_price": 46.0,
-      "last_shiny": 137.0,
-      "last_seen": "2026-12-01"
+      "last_price": 33.0,
+      "last_shiny": 99.0,
+      "last_seen": "2026-12-02"
     },
     "1136": {
       "min": 28.0,
       "max": 45.0,
-      "last_price": 45.0,
-      "last_shiny": 136.0,
-      "last_seen": "2026-12-01"
+      "last_price": 35.0,
+      "last_shiny": 106.0,
+      "last_seen": "2026-12-02"
     },
     "1137": {
       "min": 22.0,
-      "max": 26.0,
-      "last_price": 26.0,
-      "last_shiny": 77.0,
-      "last_seen": "2026-12-01"
+      "max": 44.0,
+      "last_price": 44.0,
+      "last_shiny": 133.0,
+      "last_seen": "2026-12-02"
     },
     "1138": {
       "min": 390.0,
       "max": 474.0,
-      "last_price": 474.0,
-      "last_shiny": 1422.0,
-      "last_seen": "2026-12-01"
+      "last_price": 399.0,
+      "last_shiny": 1197.0,
+      "last_seen": "2026-12-02"
     },
     "1139": {
       "min": 33.0,
       "max": 52.0,
-      "last_price": 33.0,
-      "last_shiny": 98.0,
-      "last_seen": "2026-12-01"
+      "last_price": 36.0,
+      "last_shiny": 109.0,
+      "last_seen": "2026-12-02"
     },
     "1140": {
       "min": 123.0,
       "max": 154.0,
-      "last_price": 154.0,
-      "last_shiny": 461.0,
-      "last_seen": "2026-12-01"
+      "last_price": 125.0,
+      "last_shiny": 376.0,
+      "last_seen": "2026-12-02"
     },
     "1141": {
       "min": 74.0,
       "max": 119.0,
-      "last_price": 74.0,
-      "last_shiny": 223.0,
-      "last_seen": "2026-12-01"
+      "last_price": 90.0,
+      "last_shiny": 271.0,
+      "last_seen": "2026-12-02"
     },
     "1142": {
       "min": 78.0,
       "max": 105.0,
-      "last_price": 105.0,
-      "last_shiny": 315.0,
-      "last_seen": "2026-12-01"
+      "last_price": 97.0,
+      "last_shiny": 292.0,
+      "last_seen": "2026-12-02"
     },
     "1143": {
-      "min": 38.0,
+      "min": 31.0,
       "max": 41.0,
-      "last_price": 38.0,
-      "last_shiny": 113.0,
-      "last_seen": "2026-12-01"
+      "last_price": 31.0,
+      "last_shiny": 94.0,
+      "last_seen": "2026-12-02"
     },
     "1144": {
-      "min": 18.0,
+      "min": 11.0,
       "max": 20.0,
-      "last_price": 18.0,
-      "last_shiny": 54.0,
-      "last_seen": "2026-12-01"
+      "last_price": 11.0,
+      "last_shiny": 33.0,
+      "last_seen": "2026-12-02"
     },
     "1145": {
       "min": 28.0,
       "max": 41.0,
       "last_price": 41.0,
-      "last_shiny": 123.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 122.0,
+      "last_seen": "2026-12-02"
     },
     "1146": {
       "min": 23.0,
       "max": 43.0,
       "last_price": 43.0,
-      "last_shiny": 128.0,
-      "last_seen": "2026-12-01"
+      "last_shiny": 130.0,
+      "last_seen": "2026-12-02"
     },
     "1147": {
       "min": 13.0,
-      "max": 15.0,
-      "last_price": 15.0,
-      "last_shiny": 45.0,
-      "last_seen": "2026-12-01"
+      "max": 18.0,
+      "last_price": 18.0,
+      "last_shiny": 54.0,
+      "last_seen": "2026-12-02"
     },
     "1148": {
       "min": 78.0,
-      "max": 130.0,
-      "last_price": 130.0,
-      "last_shiny": 390.0,
-      "last_seen": "2026-12-01"
+      "max": 149.0,
+      "last_price": 149.0,
+      "last_shiny": 447.0,
+      "last_seen": "2026-12-02"
     },
     "1149": {
       "min": 12.0,
-      "max": 13.0,
-      "last_price": 12.0,
-      "last_shiny": 35.0,
-      "last_seen": "2026-12-01"
+      "max": 19.0,
+      "last_price": 19.0,
+      "last_shiny": 56.0,
+      "last_seen": "2026-12-02"
     },
     "1150": {
-      "min": 43.0,
+      "min": 28.0,
       "max": 63.0,
-      "last_price": 63.0,
-      "last_shiny": 188.0,
-      "last_seen": "2026-12-01"
+      "last_price": 28.0,
+      "last_shiny": 85.0,
+      "last_seen": "2026-12-02"
     },
     "1151": {
-      "min": 13.0,
+      "min": 12.0,
       "max": 17.0,
-      "last_price": 17.0,
-      "last_shiny": 51.0,
-      "last_seen": "2026-12-01"
+      "last_price": 12.0,
+      "last_shiny": 35.0,
+      "last_seen": "2026-12-02"
     },
     "1152": {
-      "min": 38.0,
+      "min": 22.0,
       "max": 50.0,
-      "last_price": 50.0,
-      "last_shiny": 150.0,
-      "last_seen": "2026-12-01"
+      "last_price": 22.0,
+      "last_shiny": 65.0,
+      "last_seen": "2026-12-02"
     },
     "1153": {
       "min": 14.0,
-      "max": 15.0,
-      "last_price": 14.0,
-      "last_shiny": 41.0,
-      "last_seen": "2026-12-01"
+      "max": 17.0,
+      "last_price": 17.0,
+      "last_shiny": 51.0,
+      "last_seen": "2026-12-02"
     },
     "1154": {
       "min": 218.0,
       "max": 419.0,
-      "last_price": 218.0,
-      "last_shiny": 654.0,
-      "last_seen": "2026-12-01"
+      "last_price": 393.0,
+      "last_shiny": 1179.0,
+      "last_seen": "2026-12-02"
     },
     "1155": {
       "min": 251.0,
-      "max": 265.0,
-      "last_price": 265.0,
-      "last_shiny": 794.0,
-      "last_seen": "2026-12-01"
+      "max": 409.0,
+      "last_price": 409.0,
+      "last_shiny": 1226.0,
+      "last_seen": "2026-12-02"
     },
     "1156": {
       "min": 103.0,
-      "max": 112.0,
-      "last_price": 103.0,
-      "last_shiny": 310.0,
-      "last_seen": "2026-12-01"
+      "max": 135.0,
+      "last_price": 135.0,
+      "last_shiny": 405.0,
+      "last_seen": "2026-12-02"
     },
     "1157": {
       "min": 79.0,
       "max": 153.0,
-      "last_price": 79.0,
-      "last_shiny": 236.0,
-      "last_seen": "2026-12-01"
+      "last_price": 152.0,
+      "last_shiny": 457.0,
+      "last_seen": "2026-12-02"
     },
     "1158": {
-      "min": 50.0,
+      "min": 34.0,
       "max": 51.0,
-      "last_price": 51.0,
-      "last_shiny": 152.0,
-      "last_seen": "2026-12-01"
+      "last_price": 34.0,
+      "last_shiny": 101.0,
+      "last_seen": "2026-12-02"
     },
     "1159": {
       "min": 32.0,
       "max": 37.0,
-      "last_price": 32.0,
-      "last_shiny": 96.0,
-      "last_seen": "2026-12-01"
+      "last_price": 36.0,
+      "last_shiny": 108.0,
+      "last_seen": "2026-12-02"
     },
     "1160": {
-      "min": 19.0,
+      "min": 17.0,
       "max": 20.0,
-      "last_price": 19.0,
-      "last_shiny": 58.0,
-      "last_seen": "2026-12-01"
+      "last_price": 17.0,
+      "last_shiny": 51.0,
+      "last_seen": "2026-12-02"
     },
     "1161": {
-      "min": 28.0,
+      "min": 24.0,
       "max": 33.0,
-      "last_price": 33.0,
-      "last_shiny": 98.0,
-      "last_seen": "2026-12-01"
+      "last_price": 24.0,
+      "last_shiny": 73.0,
+      "last_seen": "2026-12-02"
     },
     "1162": {
-      "min": 41.0,
+      "min": 38.0,
       "max": 45.0,
-      "last_price": 45.0,
-      "last_shiny": 135.0,
-      "last_seen": "2026-12-01"
+      "last_price": 38.0,
+      "last_shiny": 114.0,
+      "last_seen": "2026-12-02"
     },
     "1163": {
-      "min": 51.0,
+      "min": 25.0,
       "max": 51.0,
-      "last_price": 51.0,
-      "last_shiny": 154.0,
-      "last_seen": "2026-12-01"
+      "last_price": 25.0,
+      "last_shiny": 74.0,
+      "last_seen": "2026-12-02"
     },
     "1164": {
       "min": 92.0,
       "max": 121.0,
-      "last_price": 92.0,
-      "last_shiny": 277.0,
-      "last_seen": "2026-12-01"
+      "last_price": 95.0,
+      "last_shiny": 284.0,
+      "last_seen": "2026-12-02"
     },
     "1165": {
-      "min": 122.0,
+      "min": 71.0,
       "max": 134.0,
-      "last_price": 122.0,
-      "last_shiny": 366.0,
-      "last_seen": "2026-12-01"
+      "last_price": 71.0,
+      "last_shiny": 213.0,
+      "last_seen": "2026-12-02"
     },
     "1166": {
       "min": 348.0,
-      "max": 426.0,
-      "last_price": 426.0,
-      "last_shiny": 1277.0,
-      "last_seen": "2026-12-01"
+      "max": 536.0,
+      "last_price": 536.0,
+      "last_shiny": 1609.0,
+      "last_seen": "2026-12-02"
     },
     "1167": {
       "min": 68.0,
-      "max": 119.0,
-      "last_price": 68.0,
-      "last_shiny": 203.0,
-      "last_seen": "2026-12-01"
+      "max": 125.0,
+      "last_price": 125.0,
+      "last_shiny": 374.0,
+      "last_seen": "2026-12-02"
     },
     "1168": {
-      "min": 38.0,
+      "min": 27.0,
       "max": 43.0,
-      "last_price": 38.0,
-      "last_shiny": 113.0,
-      "last_seen": "2026-12-01"
+      "last_price": 27.0,
+      "last_shiny": 81.0,
+      "last_seen": "2026-12-02"
     },
     "1169": {
       "min": 395.0,
-      "max": 4379.0,
-      "last_price": 4379.0,
-      "last_shiny": 13138.0,
-      "last_seen": "2026-12-01"
+      "max": 4577.0,
+      "last_price": 4577.0,
+      "last_shiny": 13731.0,
+      "last_seen": "2026-12-02"
     },
     "1170": {
       "min": 40.0,
       "max": 45.0,
-      "last_price": 40.0,
-      "last_shiny": 119.0,
-      "last_seen": "2026-12-01"
+      "last_price": 43.0,
+      "last_shiny": 130.0,
+      "last_seen": "2026-12-02"
     },
     "1171": {
       "min": 866.0,
       "max": 4814.0,
-      "last_price": 4814.0,
-      "last_shiny": 14441.0,
-      "last_seen": "2026-12-01"
+      "last_price": 4415.0,
+      "last_shiny": 13245.0,
+      "last_seen": "2026-12-02"
     },
     "1172": {
-      "min": 135.0,
+      "min": 101.0,
       "max": 139.0,
-      "last_price": 139.0,
-      "last_shiny": 416.0,
-      "last_seen": "2026-12-01"
+      "last_price": 101.0,
+      "last_shiny": 304.0,
+      "last_seen": "2026-12-02"
     },
     "1173": {
       "min": 214.0,
-      "max": 1070.0,
-      "last_price": 1070.0,
-      "last_shiny": 3210.0,
-      "last_seen": "2026-12-01"
+      "max": 1080.0,
+      "last_price": 1080.0,
+      "last_shiny": 3239.0,
+      "last_seen": "2026-12-02"
     },
     "1174": {
-      "min": 18.0,
+      "min": 11.0,
       "max": 20.0,
-      "last_price": 20.0,
-      "last_shiny": 60.0,
-      "last_seen": "2026-12-01"
+      "last_price": 11.0,
+      "last_shiny": 32.0,
+      "last_seen": "2026-12-02"
     },
     "1175": {
-      "min": 129.0,
+      "min": 83.0,
       "max": 147.0,
-      "last_price": 129.0,
-      "last_shiny": 386.0,
-      "last_seen": "2026-12-01"
+      "last_price": 83.0,
+      "last_shiny": 250.0,
+      "last_seen": "2026-12-02"
     },
     "1176": {
-      "min": 43.0,
+      "min": 41.0,
       "max": 46.0,
-      "last_price": 43.0,
-      "last_shiny": 130.0,
-      "last_seen": "2026-12-01"
+      "last_price": 41.0,
+      "last_shiny": 124.0,
+      "last_seen": "2026-12-02"
     },
     "1177": {
       "min": 76.0,
       "max": 132.0,
-      "last_price": 132.0,
-      "last_shiny": 396.0,
-      "last_seen": "2026-12-01"
+      "last_price": 102.0,
+      "last_shiny": 305.0,
+      "last_seen": "2026-12-02"
     },
     "1178": {
       "min": 225.0,
-      "max": 1125.0,
-      "last_price": 1125.0,
-      "last_shiny": 3376.0,
-      "last_seen": "2026-12-01"
+      "max": 1785.0,
+      "last_price": 1785.0,
+      "last_shiny": 5354.0,
+      "last_seen": "2026-12-02"
     },
     "1179": {
       "min": 28.0,
       "max": 49.0,
-      "last_price": 49.0,
-      "last_shiny": 147.0,
-      "last_seen": "2026-12-01"
+      "last_price": 38.0,
+      "last_shiny": 113.0,
+      "last_seen": "2026-12-02"
     },
     "1180": {
-      "min": 153.0,
+      "min": 137.0,
       "max": 162.0,
-      "last_price": 153.0,
-      "last_shiny": 458.0,
-      "last_seen": "2026-12-01"
+      "last_price": 137.0,
+      "last_shiny": 410.0,
+      "last_seen": "2026-12-02"
     },
     "1181": {
       "min": 76.0,
-      "max": 80.0,
-      "last_price": 76.0,
-      "last_shiny": 228.0,
-      "last_seen": "2026-12-01"
+      "max": 99.0,
+      "last_price": 99.0,
+      "last_shiny": 297.0,
+      "last_seen": "2026-12-02"
     },
     "1182": {
       "min": 881.0,
       "max": 10892.0,
-      "last_price": 10892.0,
-      "last_shiny": 32675.0,
-      "last_seen": "2026-12-01"
+      "last_price": 8559.0,
+      "last_shiny": 25677.0,
+      "last_seen": "2026-12-02"
     },
     "1183": {
       "min": 338.0,
-      "max": 339.0,
-      "last_price": 339.0,
-      "last_shiny": 1017.0,
-      "last_seen": "2026-12-01"
+      "max": 345.0,
+      "last_price": 345.0,
+      "last_shiny": 1036.0,
+      "last_seen": "2026-12-02"
     },
     "1184": {
-      "min": 1086.0,
+      "min": 870.0,
       "max": 1206.0,
-      "last_price": 1086.0,
-      "last_shiny": 3258.0,
-      "last_seen": "2026-12-01"
+      "last_price": 870.0,
+      "last_shiny": 2611.0,
+      "last_seen": "2026-12-02"
     },
     "1185": {
       "min": 107.0,
       "max": 1472.0,
-      "last_price": 1472.0,
-      "last_shiny": 4417.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1088.0,
+      "last_shiny": 3265.0,
+      "last_seen": "2026-12-02"
     },
     "1186": {
       "min": 291.0,
-      "max": 2141.0,
-      "last_price": 2141.0,
-      "last_shiny": 6423.0,
-      "last_seen": "2026-12-01"
+      "max": 2188.0,
+      "last_price": 2188.0,
+      "last_shiny": 6564.0,
+      "last_seen": "2026-12-02"
     },
     "1187": {
-      "min": 52.0,
+      "min": 23.0,
       "max": 53.0,
-      "last_price": 53.0,
-      "last_shiny": 158.0,
-      "last_seen": "2026-12-01"
+      "last_price": 23.0,
+      "last_shiny": 68.0,
+      "last_seen": "2026-12-02"
     },
     "1188": {
       "min": 708.0,
-      "max": 7077.0,
-      "last_price": 7077.0,
-      "last_shiny": 21230.0,
-      "last_seen": "2026-12-01"
+      "max": 10608.0,
+      "last_price": 10608.0,
+      "last_shiny": 31825.0,
+      "last_seen": "2026-12-02"
     },
     "1189": {
       "min": 167.0,
       "max": 312.0,
-      "last_price": 312.0,
-      "last_shiny": 936.0,
-      "last_seen": "2026-12-01"
+      "last_price": 305.0,
+      "last_shiny": 914.0,
+      "last_seen": "2026-12-02"
     },
     "1190": {
       "min": 467.0,
       "max": 2538.0,
-      "last_price": 2538.0,
-      "last_shiny": 7614.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1464.0,
+      "last_shiny": 4392.0,
+      "last_seen": "2026-12-02"
     },
     "1191": {
       "min": 72.0,
-      "max": 78.0,
-      "last_price": 72.0,
-      "last_shiny": 216.0,
-      "last_seen": "2026-12-01"
+      "max": 132.0,
+      "last_price": 132.0,
+      "last_shiny": 395.0,
+      "last_seen": "2026-12-02"
     },
     "1192": {
-      "min": 261.0,
+      "min": 219.0,
       "max": 425.0,
-      "last_price": 425.0,
-      "last_shiny": 1275.0,
-      "last_seen": "2026-12-01"
+      "last_price": 219.0,
+      "last_shiny": 656.0,
+      "last_seen": "2026-12-02"
     },
     "1193": {
       "min": 225.0,
       "max": 3542.0,
-      "last_price": 3542.0,
-      "last_shiny": 10626.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1868.0,
+      "last_shiny": 5604.0,
+      "last_seen": "2026-12-02"
     },
     "1194": {
       "min": 119.0,
       "max": 152.0,
-      "last_price": 119.0,
-      "last_shiny": 358.0,
-      "last_seen": "2026-12-01"
+      "last_price": 152.0,
+      "last_shiny": 455.0,
+      "last_seen": "2026-12-02"
     },
     "1195": {
       "min": 40.0,
-      "max": 40.0,
-      "last_price": 40.0,
-      "last_shiny": 119.0,
-      "last_seen": "2026-12-01"
+      "max": 49.0,
+      "last_price": 49.0,
+      "last_shiny": 148.0,
+      "last_seen": "2026-12-02"
     },
     "1196": {
       "min": 24.0,
       "max": 47.0,
-      "last_price": 24.0,
-      "last_shiny": 71.0,
-      "last_seen": "2026-12-01"
+      "last_price": 42.0,
+      "last_shiny": 125.0,
+      "last_seen": "2026-12-02"
     },
     "1197": {
-      "min": 297.0,
+      "min": 284.0,
       "max": 349.0,
-      "last_price": 349.0,
-      "last_shiny": 1047.0,
-      "last_seen": "2026-12-01"
+      "last_price": 284.0,
+      "last_shiny": 852.0,
+      "last_seen": "2026-12-02"
     },
     "1198": {
       "min": 369.0,
       "max": 1846.0,
-      "last_price": 1846.0,
-      "last_shiny": 5539.0,
-      "last_seen": "2026-12-01"
+      "last_price": 1491.0,
+      "last_shiny": 4474.0,
+      "last_seen": "2026-12-02"
     },
     "1199": {
       "min": 23.0,
-      "max": 35.0,
-      "last_price": 23.0,
-      "last_shiny": 70.0,
-      "last_seen": "2026-12-01"
+      "max": 50.0,
+      "last_price": 50.0,
+      "last_shiny": 151.0,
+      "last_seen": "2026-12-02"
     },
     "1200": {
       "min": 512.0,
       "max": 2561.0,
-      "last_price": 2561.0,
-      "last_shiny": 7682.0,
-      "last_seen": "2026-12-01"
+      "last_price": 2491.0,
+      "last_shiny": 7473.0,
+      "last_seen": "2026-12-02"
     },
     "1201": {
       "min": 928.0,
-      "max": 10086.0,
-      "last_price": 10086.0,
-      "last_shiny": 30258.0,
-      "last_seen": "2026-12-01"
+      "max": 15452.0,
+      "last_price": 15452.0,
+      "last_shiny": 46355.0,
+      "last_seen": "2026-12-02"
     },
     "1202": {
-      "min": 15.0,
+      "min": 10.0,
       "max": 19.0,
-      "last_price": 15.0,
-      "last_shiny": 46.0,
-      "last_seen": "2026-12-01"
+      "last_price": 10.0,
+      "last_shiny": 30.0,
+      "last_seen": "2026-12-02"
     },
     "1203": {
       "min": 106.0,
       "max": 131.0,
-      "last_price": 131.0,
-      "last_shiny": 394.0,
-      "last_seen": "2026-12-01"
+      "last_price": 116.0,
+      "last_shiny": 347.0,
+      "last_seen": "2026-12-02"
     }
   }
 }
