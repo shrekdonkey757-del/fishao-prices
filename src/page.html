@@ -2,32 +2,64 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fishao Market Prices</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--muted:#666;--line:#ddd;--good:#1a7f37;--bad:#b42318;--goodbg:#e6f4ea;--badbg:#fdecea;--acc:#2563eb}
-@media (prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#e6e6e6;--muted:#9aa0a6;--line:#2c3237;--good:#4ade80;--bad:#f87171;--goodbg:#12301c;--badbg:#3a1a18;--acc:#60a5fa}}
-body{font:15px system-ui,sans-serif;background:var(--bg);color:var(--fg);margin:0 auto;padding:16px;max-width:900px}
-h1{font-size:20px;margin:0 0 4px}
-.sub{color:var(--muted);margin-bottom:10px}
-.tabs{display:flex;gap:8px;margin-bottom:12px}
-.tabs button{padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer}
-.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-input#q{width:100%;box-sizing:border-box;padding:8px 10px;font-size:15px;margin-bottom:12px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}
-input.qty{width:64px;padding:4px 6px;font-size:15px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}
-table{border-collapse:collapse;width:100%}
-th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal}
-#allView th{cursor:pointer;position:sticky;top:0;background:var(--bg);user-select:none}
-.good{color:var(--good);font-weight:600}.bad{color:var(--bad);font-weight:600}
-tr.good td{background:var(--goodbg)}tr.bad td{background:var(--badbg)}
-.id{color:var(--muted)}
+:root{--brown:#4a2a0a;--cream:#faf3d6;--cream2:#f1e8c0;--line:#e2d3a1;--good:#2e7d12;--bad:#c0392b;--goodbg:#d9f2c2;--badbg:#f9d6cf;--hi:#e98d22;--mid:#d46a0a;--lo:#bd5700;--edge:#6e3300}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:14px 12px 48px;max-width:940px;min-height:100vh;font-family:"Quicksand","Trebuchet MS",system-ui,sans-serif;font-weight:500;font-size:15px;color:var(--brown);background:linear-gradient(#c4f0fb 0,#86d4f4 180px,#4aa9e6 460px,#3b8fd9 100%) fixed}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 90px 34px at 12% 14%,#fff 0 70%,transparent 72%),radial-gradient(ellipse 60px 26px at 16% 11%,#fff 0 70%,transparent 72%),radial-gradient(ellipse 110px 38px at 82% 10%,#fff 0 70%,transparent 72%),radial-gradient(ellipse 70px 28px at 78% 8%,#fff 0 70%,transparent 72%)}
+.head{text-align:center;margin:0 0 8px}
+.head img{max-width:min(420px,90%);height:auto;filter:drop-shadow(0 4px 4px rgba(0,0,0,.3))}
+.logoText{display:none;font-weight:800;font-size:46px;letter-spacing:1px;color:#ffd21f;-webkit-text-stroke:3px #1b3fa8;paint-order:stroke fill;text-shadow:0 4px 0 #14307f}
+.plank,.rail{background:linear-gradient(var(--hi) 0,var(--mid) 38%,var(--lo) 100%);border:2px solid var(--edge);border-radius:7px;box-shadow:inset 0 2px 0 rgba(255,225,170,.5),inset 0 -2px 0 rgba(80,35,0,.35),0 4px 6px rgba(50,20,0,.4)}
+.plank{position:relative;padding:12px 30px 14px;margin:0 0 6px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.plank::before,.plank::after,.plaque::before,.plaque::after{content:"";position:absolute;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;border:1px solid #4d4d4d;background:radial-gradient(circle at 35% 30%,#d6d6d6,#8a8a8a 60%,#5f5f5f)}
+.plank::before,.plaque::before{left:11px}
+.plank::after,.plaque::after{right:11px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--cream);border-radius:6px;padding:6px 16px;font-weight:700;color:#5b3a12;box-shadow:inset 0 1px 3px rgba(0,0,0,.2)}
+.dot{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b8f27a,#2f9e0a 60%,#1c6b00);border:2px solid #fff;box-shadow:0 0 0 1px #3b7a14}
+.tabs{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.tabs button{padding:10px 22px;border:1px solid #2a6f00;border-bottom-width:3px;border-radius:7px;background:linear-gradient(#58bd16,#2f8a00);color:#fff;font-family:inherit;font-size:15px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;cursor:pointer;text-shadow:0 1px 1px rgba(0,0,0,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 2px 3px rgba(0,0,0,.3)}
+.tabs button.on{background:linear-gradient(#fff7da,#f1e2a8);border-color:#b58a2a;color:#6a3b00;text-shadow:none}
+.frame{position:relative;margin:52px 0 34px;padding:22px 16px 22px}
+.paper{position:relative;z-index:1;background:var(--cream);border-radius:16px 16px 10px 10px;padding:36px 14px 16px;box-shadow:inset 0 3px 8px rgba(110,60,0,.22)}
+.rail.top{position:absolute;z-index:2;top:6px;left:12px;right:12px;height:24px}
+.rail.bot{position:absolute;z-index:4;bottom:0;left:-2px;right:-2px;height:24px}
+.post{position:absolute;z-index:3;top:-12px;bottom:10px;width:24px;border:2px solid var(--edge);border-radius:13px 13px 5px 5px}
+.post.l{left:0;background:linear-gradient(90deg,#f09a2a 0,#d96d0a 22%,#c35c02 62%,#9c4700 100%);box-shadow:inset 2px 0 0 rgba(255,225,170,.5),inset -2px 0 0 rgba(80,35,0,.35),4px 3px 6px rgba(50,20,0,.45)}
+.post.r{right:0;background:linear-gradient(270deg,#f09a2a 0,#d96d0a 22%,#c35c02 62%,#9c4700 100%);box-shadow:inset -2px 0 0 rgba(255,225,170,.5),inset 2px 0 0 rgba(80,35,0,.35),-4px 3px 6px rgba(50,20,0,.45)}
+.plaque{position:absolute;z-index:5;left:50%;top:-24px;transform:translateX(-50%);min-width:250px;text-align:center;padding:11px 56px 12px;color:#fff;font-weight:800;font-size:24px;letter-spacing:.6px;text-transform:uppercase;text-shadow:0 2px 0 #6a3000,0 3px 4px rgba(0,0,0,.55);background:linear-gradient(#cf6a06 0,#c15f00 45%,#b05200 100%);border:2px solid #7a3800;border-radius:7px;box-shadow:inset 0 2px 0 rgba(255,215,150,.55),inset 0 -3px 0 rgba(90,40,0,.55),0 4px 0 rgba(70,30,0,.45),0 8px 10px rgba(0,0,0,.35)}
+.legend{font-size:13px;color:#7a5a2a;margin:0 0 12px;text-align:center}
+input#q{width:100%;padding:11px 14px;margin-bottom:12px;border:2px solid #e2c56e;border-radius:9px;background:#fbe9b0;color:var(--brown);font-family:inherit;font-size:15px;font-weight:600}
+input#q::placeholder{color:#c2a45c}
+input.qty{width:68px;padding:5px 8px;border:2px solid #e2c56e;border-radius:8px;background:#fbe9b0;color:var(--brown);font-family:inherit;font-size:15px;font-weight:700}
 .wrap{overflow-x:auto}
-button.addbtn,button.rm{border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer;min-width:34px;padding:2px 8px}
-tfoot td{font-weight:600}
+table{border-collapse:collapse;width:100%}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{background:var(--cream2);color:#7a3d00;font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.6px}
+#allView th{cursor:pointer;user-select:none}
+#allView th:hover{color:#c25a00}
+tbody tr:nth-child(even) td{background:rgba(180,140,40,.07)}
+.good{color:var(--good);font-weight:800}.bad{color:var(--bad);font-weight:800}
+#mineRows tr.good td{background:var(--goodbg)}#mineRows tr.bad td{background:var(--badbg)}
+.id{color:#a98b55}
+button.addbtn{width:32px;height:32px;padding:0;border-radius:50%;border:2px solid #2a6f00;background:linear-gradient(#58bd16,#2f8a00);color:#fff;font-size:18px;font-weight:800;line-height:1;cursor:pointer;box-shadow:0 2px 0 #1f5a00}
+button.addbtn.has{background:linear-gradient(#ffd45a,#e09a00);border-color:#9a6400;color:#5a3600;box-shadow:0 2px 0 #7a4f00}
+button.rm{width:32px;height:32px;padding:0;border-radius:50%;border:2px solid #8a2a20;background:linear-gradient(#e8604f,#b83325);color:#fff;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 2px 0 #6a1d15}
+tfoot td{font-weight:800;color:#7a3d00;border-top:2px solid #d9c37c;border-bottom:0;background:var(--cream2)}
+@media(max-width:560px){th,td{padding:6px;font-size:13px}.plaque{font-size:18px;min-width:180px;padding:9px 38px 10px}.post{width:18px}.frame{padding:22px 12px}}
 </style></head><body>
-<h1>Fishao Market Prices</h1>
-<div class="sub">Updated __UPDATED__ &middot; <span id="count"></span></div>
-<div class="sub" id="legend"></div>
+<div class="plank">
+<div class="pill"><span class="dot"></span><span>Updated __UPDATED__ &middot; <span id="count"></span></span></div>
 <div class="tabs"><button id="tabAll" class="on">All fish</button><button id="tabMine">My catches</button></div>
+</div>
+<section class="frame">
+<div class="plaque" id="plaque">Fish Market</div>
+<div class="rail top"></div>
+<div class="post l"></div><div class="post r"></div>
+<div class="paper">
+<div class="legend" id="legend"></div>
 <div id="allView">
 <input id="q" placeholder="Search fish...">
 <div class="wrap"><table><thead><tr>
@@ -35,12 +67,15 @@ tfoot td{font-weight:600}
 </tr></thead><tbody id="allRows"></tbody></table></div>
 </div>
 <div id="mineView" hidden>
-<div id="mineEmpty" class="sub"></div>
+<div id="mineEmpty" class="legend"></div>
 <div class="wrap"><table id="mineTable"><thead><tr>
 <th>Fish</th><th>Qty</th><th>Today</th><th>Max</th><th>% of max</th><th>Value</th><th></th>
 </tr></thead><tbody id="mineRows"></tbody>
 <tfoot><tr><td colspan="5">Total value</td><td id="total"></td><td></td></tr></tfoot></table></div>
 </div>
+</div>
+<div class="rail bot"></div>
+</section>
 <script>
 const DATA = __DATA__;
 const GOOD = 80, BAD = 50;
@@ -69,7 +104,7 @@ function renderAll() {
     const c = cls(f.pct), has = catches[f.id] != null;
     return "<tr><td>" + label(f) + "</td><td>" + f.min + "</td><td>" + f.max +
       '</td><td class="' + c + '">' + f.latest + '</td><td class="' + c + '">' + f.pct + "%</td><td>" + f.shiny +
-      '</td><td><button class="addbtn" data-id="' + f.id + '">' + (has ? "✓" : "+") + "</button></td></tr>";
+      '</td><td><button class="addbtn' + (has ? " has" : "") + '" data-id="' + f.id + '">' + (has ? "✓" : "+") + "</button></td></tr>";
   }).join("");
 }
 
@@ -95,6 +130,7 @@ function show(tab) {
   $("mineView").hidden = tab !== "mine";
   $("tabAll").className = tab === "all" ? "on" : "";
   $("tabMine").className = tab === "mine" ? "on" : "";
+  $("plaque").textContent = tab === "all" ? "Fish Market" : "My Catches";
   if (tab === "all") renderAll(); else renderMine();
   refreshTab();
 }
@@ -109,7 +145,10 @@ $("allRows").addEventListener("click", e => {
   const b = e.target.closest(".addbtn"); if (!b) return;
   const id = b.dataset.id;
   if (catches[id] != null) delete catches[id]; else catches[id] = 1;
-  save(); b.textContent = catches[id] != null ? "✓" : "+"; refreshTab();
+  save();
+  b.textContent = catches[id] != null ? "✓" : "+";
+  b.classList.toggle("has", catches[id] != null);
+  refreshTab();
 });
 $("mineRows").addEventListener("click", e => {
   const b = e.target.closest(".rm"); if (!b) return;
