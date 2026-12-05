@@ -2,618 +2,618 @@ Last updated: 2026-12-05  (615 fish)
 
 Fish                                 ID      Min      Avg      Max    Today
 ---------------------------------------------------------------------------
-Acanthodes                          310        9        -       20        9
+Acanthodes                          310        9        -       20       20
 Achilles Tang                       757        9        -       19       13
-African Arowana                     279       30        -       51       51
-African Butter Catfish              101       12        -       24       14
-African Knifefish                   200       23        -       49       25
-African Mottled Eel                1201      928        -    15452     7996
-Alabama Sturgeon                    306      227        -      492      227
-Albacore Tuna                      1105       90        -      146      137
-Albino Alligator Gar                528      986        -    38949    37368
-Albino Catfish                      262      725        -     1539     1093
-Alligator Gar                       129      933        -     1758     1132
-Allis shad                         1149       12        -       19       16
-Alpine Bullhead                     212        3        -        6        3
-Amazon Leaf Fish                    223       87        -      145       95
-American Barrelfish                1009       67        -      154       72
-Amur Pike                           613      141        -     1578     1507
-Amur Sturgeon                       744      266        -     1055     1055
-Angel Shark                         243      243        -      533      436
-Angler Monkfish                     704      218        -      513      218
-Angler Snake Eel                   1193      225        -     3596     1715
-Antiarchi                           311        9        -       19       10
-Apache Trout                        210      232        -      497      344
-Aphyonidae                         1110      242        -      476      242
-Arandaspis                          326       29        -       51       29
-Arapaima                             15      245        -      507      400
-Arctic Char                          34       27        -       65       56
-Ariidae                              93      100        -      199      101
-Arrowhead Soapfish                 1196       24        -       54       54
-Asian Arowana                       232      228        -      432      432
-Asian Green Arowana                 283      490        -      939      559
-Asp                                1150       28        -       63       49
-Aspidorhynchus                      327       73        -      144       85
-Astraspis                          1159       32        -       50       50
-Atlantic Bluefin Tuna                52       73        -      147      118
-Atlantic Herring                    121        3        -        6        6
-Atlantic Mackerel                  1124       59        -      122       59
-Atlantic Needlefish                 604       10        -       19       16
-Atlantic Wolffish                   130      815        -     1257     1009
-Australian Barracuda                819       70        -      241      241
-Australian Ghostshark               728       31        -       51       49
-Austrolebias Adloffi               1014        9        -       19        9
-Ayu                                 614       31        -       48       41
-Azul Peacock Bass                  1179       28        -       53       30
-Bagarius                            187       69        -      151      140
-Bagrus Bajad                        194       12        -       20       13
-Ballan Wrasse                       265       61        -      129       61
-Banded Butterflyfish                421       11        -       16       12
-Banggai Cardinalfish               1142       78        -      140      140
-Barbel                               16       25        -       52       52
-Barbeled Houndshark                 249       57        -      109       71
-Barnards Lanternfish               1195       31        -       50       50
-Barracuda                            75       67        -      157      126
-Barramundi                         1132      289        -      491      491
-Barreleye                           168      247        -      511      511
-Basketfish                          761        9        -       19       14
-Basking Shark                       255      277        -      516      516
-Beluga Sturgeon                      33      305        -      569      526
-Bermuda Chub                        420       10        -       15       12
-Betta Brownorum                     811        4        -        6        5
-Bigeye Barracuda                    809       37        -       53       37
+African Arowana                     279       30        -       51       36
+African Butter Catfish              101       12        -       24       15
+African Knifefish                   200       23        -       49       45
+African Mottled Eel                1201      928        -    15452    10358
+Alabama Sturgeon                    306      227        -      521      521
+Albacore Tuna                      1105       90        -      146      118
+Albino Alligator Gar                528      986        -    38949    38431
+Albino Catfish                      262      725        -     1539     1197
+Alligator Gar                       129      933        -     1783     1783
+Allis shad                         1149       10        -       19       10
+Alpine Bullhead                     212        3        -        6        4
+Amazon Leaf Fish                    223       87        -      145      132
+American Barrelfish                1009       67        -      154       95
+Amur Pike                           613      141        -     1578     1399
+Amur Sturgeon                       744      266        -     1055     1042
+Angel Shark                         243      243        -      533      486
+Angler Monkfish                     704      218        -      513      492
+Angler Snake Eel                   1193      225        -     3596     2373
+Antiarchi                           311        9        -       19       11
+Apache Trout                        210      232        -      497      292
+Aphyonidae                         1110      242        -      476      281
+Arandaspis                          326       29        -       51       48
+Arapaima                             15      245        -      507      462
+Arctic Char                          34       27        -       65       44
+Ariidae                              93      100        -      199      117
+Arrowhead Soapfish                 1196       24        -       54       34
+Asian Arowana                       232      228        -      432      316
+Asian Green Arowana                 283      490        -      939      539
+Asp                                1150       28        -       63       56
+Aspidorhynchus                      327       73        -      144      144
+Astraspis                          1159       22        -       50       22
+Atlantic Bluefin Tuna                52       73        -      147      109
+Atlantic Herring                    121        3        -        6        3
+Atlantic Mackerel                  1124       59        -      132      132
+Atlantic Needlefish                 604       10        -       19       19
+Atlantic Wolffish                   130      710        -     1257      710
+Australian Barracuda                819       70        -      250      250
+Australian Ghostshark               728       31        -       51       41
+Austrolebias Adloffi               1014        9        -       20       20
+Ayu                                 614       24        -       48       24
+Azul Peacock Bass                  1179       25        -       53       25
+Bagarius                            187       69        -      151       80
+Bagrus Bajad                        194        9        -       20        9
+Ballan Wrasse                       265       61        -      129       87
+Banded Butterflyfish                421       10        -       16       10
+Banggai Cardinalfish               1142       78        -      140       88
+Barbel                               16       25        -       52       28
+Barbeled Houndshark                 249       57        -      109       66
+Barnards Lanternfish               1195       31        -       50       37
+Barracuda                            75       67        -      157      150
+Barramundi                         1132      289        -      491      356
+Barreleye                           168      247        -      511      437
+Basketfish                          761        9        -       19       10
+Basking Shark                       255      277        -      516      351
+Beluga Sturgeon                      33      305        -      633      633
+Bermuda Chub                        420       10        -       15       11
+Betta Brownorum                     811        4        -        6        6
+Bigeye Barracuda                    809       33        -       53       33
 Bigeye Scad                          92        4        -        6        6
-Bigeye Tuna                         801      110        -      774      429
-Bigfin Reef Squid                   425       25        -       48       33
-Bighead Carp                        601      104        -     1229      860
-Bigmouth Buffalo                    131       30        -       54       42
-Bird Wrasse                         413       27        -       51       40
-Birdbeak Dogfish                   1194       65        -      152       98
-Bitterling                           17       11        -       18       13
-Black Acara                          67       28        -       43       28
-Black Alligator Gar                 733      295        -    10651     6530
-Black Arowana                       278      224        -      459      224
-Black Buffalo                       195       10        -       19       14
-Black Bullhead                      167       11        -       14       13
+Bigeye Tuna                         801      110        -      774      486
+Bigfin Reef Squid                   425       22        -       48       22
+Bighead Carp                        601      104        -     1229     1015
+Bigmouth Buffalo                    131       30        -       54       32
+Bird Wrasse                         413       27        -       51       39
+Birdbeak Dogfish                   1194       65        -      152      141
+Bitterling                           17       11        -       19       19
+Black Acara                          67       28        -       43       37
+Black Alligator Gar                 733      295        -    10651     9310
+Black Arowana                       278      224        -      459      404
+Black Buffalo                       195       10        -       19       16
+Black Bullhead                      167       11        -       19       19
 Black Crappy                        189        3        -        6        6
-Black Diamond Cichlid              1012      219        -      519      255
-Black Dragonfish                    715      417        -     5335     2912
-Black Ghost Knifefish               609       96        -      154      142
-Black Marlin                        803      269        -      487      487
-Black Molly                         617       10        -       19       17
-Black Sharkminnow                   603       85        -      145       85
-Black Triggerfish                   452       37        -       49       41
-Blackbar Soldierfish                406       22        -       53       28
-Blackcheek Moray                    513       24        -       53       33
+Black Diamond Cichlid              1012      219        -      519      511
+Black Dragonfish                    715      417        -     5335     5118
+Black Ghost Knifefish               609       78        -      154       78
+Black Marlin                        803      254        -      487      254
+Black Molly                         617       10        -       19       13
+Black Sharkminnow                   603       85        -      145      114
+Black Triggerfish                   452       33        -       49       33
+Blackbar Soldierfish                406       22        -       53       23
+Blackcheek Moray                    513       24        -       53       37
 Blackfin Dartfish                  1116       10        -       19       14
-Blackfin Pearlfish                   70       11        -       17       13
-Blackfin Tuna                      1107       26        -       52       31
-Blacktip Reef Shark                1135       28        -       46       28
-Blind Cave Eel                     1004      264        -      530      319
-Blobfish                            703      503        -    10418     5337
-Blue Catfish                        211       72        -      129      129
-Blue Dot Jawfish                   1143       31        -       53       32
-Blue Lyretail                       218        9        -       14       13
-Blue Malayan Arowana                286      412        -     2360     1161
-Blue Marlin                          22      560        -     1270      897
-Blue Panchax                       1202        9        -       19       10
-Blue Parrotfish                     416      108        -      161      110
-Blue Ring Angelfish                 453       27        -       52       43
-Blue Shark                          252      180        -      295      252
-Blue Striped Grunt                   86        3        -        6        6
-Blue Tang                           400        3        -        7        6
-Blue-bellied Night Wanderer        1008      323        -     2538     2538
-Blue-Green Chromis                  710        9        -       19       13
-Blue-spotted Grouper                412       12        -       20       20
-Bluefin Trevally                    446       27        -       48       43
-Bluegill                             20        3        -        6        4
-Bluehead Wrasse                     403        3        -        7        4
-Bluespine Unicornfish               439       11        -       19       19
-Bluestripe Pipefish                1199       23        -       50       38
-Bluestripe Snapper                  429        8        -       19       18
-Bonnethead Shark                   1006       77        -      150       77
-Boreaspis                          1160       10        -       20       11
-Boulengerella Cuvieri              1174       11        -       20       16
-Bowfin                              224       22        -       46       39
-Bowmouth Guitarfish                 266       66        -      147      147
-Bramble Shark                       240      268        -      516      439
-Bream                                64       10        -       19       18
-Bridled Leatherjacket              1172       71        -      139      104
-Broad-barred Goby                  1147       10        -       18       10
-Brook Trout                         151        3        -        7        5
-Broomtail Wrasse                    524       27        -       53       50
+Blackfin Pearlfish                   70        8        -       17        8
+Blackfin Tuna                      1107       26        -       52       27
+Blacktip Reef Shark                1135       28        -       46       43
+Blind Cave Eel                     1004      252        -      530      252
+Blobfish                            703      503        -    10418     9465
+Blue Catfish                        211       72        -      129       96
+Blue Dot Jawfish                   1143       31        -       53       39
+Blue Lyretail                       218        9        -       19       19
+Blue Malayan Arowana                286      412        -     2609     2609
+Blue Marlin                          22      560        -     1270     1090
+Blue Panchax                       1202        9        -       19       13
+Blue Parrotfish                     416       67        -      161       67
+Blue Ring Angelfish                 453       27        -       52       40
+Blue Shark                          252      180        -      403      403
+Blue Striped Grunt                   86        3        -        6        5
+Blue Tang                           400        3        -        7        4
+Blue-bellied Night Wanderer        1008      323        -     2538     1781
+Blue-Green Chromis                  710        9        -       19       17
+Blue-spotted Grouper                412       12        -       20       19
+Bluefin Trevally                    446       27        -       48       34
+Bluegill                             20        3        -        6        5
+Bluehead Wrasse                     403        3        -        7        7
+Bluespine Unicornfish               439       11        -       19       13
+Bluestripe Pipefish                1199       23        -       50       29
+Bluestripe Snapper                  429        8        -       19        8
+Bonnethead Shark                   1006       66        -      150       66
+Boreaspis                          1160       10        -       20       18
+Boulengerella Cuvieri              1174       10        -       20       10
+Bowfin                              224       22        -       46       41
+Bowmouth Guitarfish                 266       66        -      147       71
+Bramble Shark                       240      268        -      516      357
+Bream                                64        9        -       19        9
+Bridled Leatherjacket              1172       71        -      139       91
+Broad-barred Goby                  1147       10        -       18       16
+Brook Trout                         151        3        -        7        4
+Broomtail Wrasse                    524       27        -       53       28
 Brown Trout                         128        3        -        6        4
-Bull Shark                          205      222        -      510      422
-Bull Trout                          209       24        -       46       24
-Bullet Tuna                        1109       24        -       45       32
-Burbot                              201       35        -       54       44
-Butterfly Cichlid                   720        4        -        6        5
-Candy Basslet                      1100      266        -      509      278
-Carcharocles chubutensis           1154      218        -      443      290
-Catla                               116       17        -       37       33
-Chaca Chaca Catfish                 236       67        -      160      159
-Chain Moray                         512       31        -       47       47
-Checkerboard Wrasse                 441      220        -      508      416
-Cheiracanthus                       329       33        -       54       33
-Cheirolepis                         319      112        -      144      124
-Cherry Salmon                        35       18        -       40       28
-Chevron Butterflyfish               736       30        -       52       51
-Chilhuil Sea Catfish               1120      321        -     1991     1561
-Chinese False Gudgeon               113        6        -       13       10
-Chinese Paddlefish                  261      611        -     1079     1079
-Chinese Sturgeon                    115      181        -      304      205
-Chinook Salmon                       49       59        -      135       59
-Chinstrap Jawfish                  1144       11        -       20       15
-Cladoselache                        328       80        -      161       99
-Clown Featherback                   112       53        -       96       94
-Clown Frogfish                      523      232        -      441      233
-Clown Killi                         619       27        -       41       27
-Clown Loach                         615        9        -       18       15
-Clownfish                           102       11        -       20       13
-Cobelodus                           330      259        -      532      506
-Coccosteus                          331       22        -       53       23
-Coelacanth                           36      228        -      524      228
-Coho Salmon                         526       28        -       66       54
-Common Bleak                        190        4        -        6        4
-Common Carp                          28        9        -       19       15
-Common Dace                          40        3        -        6        3
-Common Dolphinfish                  183       69        -      145       77
-Common Minnow                      1123       12        -       24       12
-Common Nase                        1121        3        -        6        3
-Common Octopus                      154      171        -      392      283
-Common Ponyfish                     739       10        -       19       15
-Common Roach                       1122        5        -        8        7
-Common Rudd                         105        5        -        8        6
-Common Salmon                        60        3        -        7        3
-Common Sawfish                     1002      319        -     1079      442
-Congo Pufferfish                    234        8        -       19       13
-Cookiecutter Shark                  434       26        -       53       53
-Coral Catshark                      251       24        -       41       32
+Bull Shark                          205      222        -      510      345
+Bull Trout                          209       24        -       49       49
+Bullet Tuna                        1109       24        -       45       27
+Burbot                              201       35        -       54       40
+Butterfly Cichlid                   720        4        -        6        6
+Candy Basslet                      1100      266        -      509      384
+Carcharocles chubutensis           1154      218        -      443      306
+Catla                               116       17        -       38       38
+Chaca Chaca Catfish                 236       66        -      160       66
+Chain Moray                         512       31        -       47       41
+Checkerboard Wrasse                 441      220        -      508      220
+Cheiracanthus                       329       33        -       54       35
+Cheirolepis                         319      112        -      159      159
+Cherry Salmon                        35       18        -       40       20
+Chevron Butterflyfish               736       30        -       52       52
+Chilhuil Sea Catfish               1120      321        -     1991     1233
+Chinese False Gudgeon               113        6        -       13       11
+Chinese Paddlefish                  261      451        -     1079      451
+Chinese Sturgeon                    115      181        -      304      295
+Chinook Salmon                       49       59        -      135      132
+Chinstrap Jawfish                  1144       11        -       20       18
+Cladoselache                        328       80        -      161      126
+Clown Featherback                   112       53        -      108      108
+Clown Frogfish                      523      232        -      441      255
+Clown Killi                         619       23        -       41       23
+Clown Loach                         615        9        -       18       13
+Clownfish                           102       11        -       20       17
+Cobelodus                           330      259        -      532      482
+Coccosteus                          331       22        -       53       53
+Coelacanth                           36      228        -      524      449
+Coho Salmon                         526       28        -       66       44
+Common Bleak                        190        3        -        6        3
+Common Carp                          28        9        -       19       10
+Common Dace                          40        3        -        6        6
+Common Dolphinfish                  183       69        -      145      140
+Common Minnow                      1123       12        -       24       13
+Common Nase                        1121        3        -        7        7
+Common Octopus                      154      171        -      392      244
+Common Ponyfish                     739       10        -       19       14
+Common Roach                       1122        4        -        8        4
+Common Rudd                         105        5        -        8        7
+Common Salmon                        60        3        -        7        5
+Common Sawfish                     1002      319        -     1079      956
+Congo Pufferfish                    234        8        -       19       12
+Cookiecutter Shark                  434       26        -       53       26
+Coral Catshark                      251       24        -       41       34
 Coral Hind                           82       14        -       19       19
-Cornish Jack                         99      341        -      689      415
-Cortez Rainbow Wrasse               714        9        -       19       16
-Corydoras Julii                     611       10        -       20       11
-Crested Bullhead Shark              749       68        -      149       96
-Cretoxyrhina                       1155      251        -      414      365
-Crocodile-tooth Pipefish           1203      106        -      153      148
-Crucian Carp                         37        4        -        6        5
-Ctenurella                         1158       34        -       54       51
-Cyclops Shark                       700      352        -     4655     3842
-Cylindrical lanternshark            440      219        -      407      336
-Dab                                  38        7        -       13        9
-Danube Salmon                       197      242        -      490      242
-Dapedium                            332       26        -       50       43
-Dartmuthia                         1161       24        -       48       48
-Death Valley Pupfish                812      306        -     2261     1986
-Deepsea Lizardfish                  732      312        -    24343    24343
-Deepwater Sculpin                   156       31        -       64       31
-Deltoptychius                      1156       82        -      153       82
-Devils Hole Pupfish                 454      244        -     2603     2603
-Discus                              193       14        -       98       98
-Dogfish Shark                       241      272        -      374      374
-Dolly Varden                        170       28        -       50       28
-Doryaspis arctica                  1162       26        -       49       48
-Doryaspis nathorsti                1163       25        -       51       42
-Dragon Moray                        511      347        -      512      493
+Cornish Jack                         99      341        -      767      767
+Cortez Rainbow Wrasse               714        9        -       19       10
+Corydoras Julii                     611       10        -       20       20
+Crested Bullhead Shark              749       68        -      161      161
+Cretoxyrhina                       1155      251        -      414      298
+Crocodile-tooth Pipefish           1203      106        -      153      139
+Crucian Carp                         37        4        -        6        4
+Ctenurella                         1158       32        -       54       32
+Cyclops Shark                       700      352        -     5351     5351
+Cylindrical lanternshark            440      219        -      407      325
+Dab                                  38        7        -       15       15
+Danube Salmon                       197      238        -      490      238
+Dapedium                            332       26        -       50       28
+Dartmuthia                         1161       24        -       48       39
+Death Valley Pupfish                812      306        -     2261     1479
+Deepsea Lizardfish                  732      312        -    24343    23711
+Deepwater Sculpin                   156       31        -       64       38
+Deltoptychius                      1156       82        -      153       87
+Devils Hole Pupfish                 454      244        -     2603     2376
+Discus                              193       14        -       98       91
+Dogfish Shark                       241      272        -      374      320
+Dolly Varden                        170       23        -       50       23
+Doryaspis arctica                  1162       26        -       52       52
+Doryaspis nathorsti                1163       25        -       51       38
+Dragon Moray                        511      347        -      512      500
 Dragon Wrasse                       730        8        -       17       14
-Drepanaspis                         333       76        -      121       76
-Dunkleosteus                        312      249        -      521      345
-Dusky Shark                        1141       66        -      119      101
-Dwarf Moray                        1185      107        -     1472      869
-Dwarf Pufferfish                    228       72        -      120       72
-Eastern Mudminnow                   161        3        -        7        4
-Eel                                  42       23        -       53       50
-Electric Catfish                    127      212        -      417      212
-Electric Eel                         69      934        -     2138     1395
-Elegant Firefish                    735        9        -       18       18
-Elephantfish                        117      303        -      595      595
-Elongate Tigerfish                   98       36        -       69       40
-Emperor Angelfish                   747       27        -       54       46
-Emperor Red Snapper                 760       78        -      156       99
-Enchodus                            334       86        -      152      152
+Drepanaspis                         333       76        -      142      142
+Dunkleosteus                        312      249        -      521      377
+Dusky Shark                        1141       66        -      119      117
+Dwarf Moray                        1185      107        -     1472     1261
+Dwarf Pufferfish                    228       68        -      120       68
+Eastern Mudminnow                   161        3        -        7        3
+Eel                                  42       23        -       53       28
+Electric Catfish                    127      212        -      455      455
+Electric Eel                         69      893        -     2138      893
+Elegant Firefish                    735        9        -       18       14
+Elephantfish                        117      303        -      595      411
+Elongate Tigerfish                   98       36        -       69       47
+Emperor Angelfish                   747       27        -       54       40
+Emperor Red Snapper                 760       78        -      156       81
+Enchodus                            334       86        -      152       99
 Eurasian Ruffe                     1127        8        -       17        8
-European Anchovy                   1125        7        -       16       11
-European Chub                       165       32        -       53       36
-European Conger                     123      362        -      523      362
-European Flounder                   160       10        -       19       10
+European Anchovy                   1125        7        -       16       16
+European Chub                       165       32        -       53       39
+European Conger                     123      362        -      523      373
+European Flounder                   160       10        -       19       13
 European Perch                      162        3        -        6        3
-European Sea Sturgeon               276      674        -     1250     1250
-European Sprat                     1126        8        -       20       20
-Evermannella Balbo                 1177       56        -      132       93
-Fairy Basslet                       443       26        -       49       27
-Fangtooth Moray                     508       81        -      144      144
-Fantail Filefish                    411       34        -       47       41
-Fiddler Ray                         712      233        -      519      285
-Fire Eel                            222      322        -      426      335
-Fish #1000                         1000      255        -      923      923
-Flame Angelfish                     133       22        -       51       51
-Flathead Catfish                    208       24        -       53       32
-Florida Gar                         765      238        -      521      433
-Fluorescing Goatfish               1197      284        -      537      537
-Flying Fish                         184        9        -       49       18
-Fourhorned Sculpin                  215       23        -       45       25
-French Angelfish                     88       79        -      157       79
-French Grunt                        518       38        -       50       45
-Freshwater Angelfish               1129       29        -       49       29
-Freshwater Butterflyfish            221       27        -       51       45
-Freshwater Drum                     111       35        -       65       52
-Freshwater Goby                      43        8        -       17       14
-Freshwater Hatchetfish              188        3        -        6        3
-Freshwater Lionfish                 237      217        -      459      387
-Freshwater Moray                   1189      140        -      312      140
-Frilled Shark                       239      570        -     1278     1160
-Frontosa Cichlid                    620       68        -      151      147
-Gar                                  44       75        -      136      113
-Garish Hind                        1102      267        -      503      267
-Giant Barb                          192       86        -      148      146
-Giant Devil Ray                     745      371        -     2624     2624
-Giant Freshwater Stingray           206      250        -      539      430
-Giant Gourami                        95      153        -      303      303
-Giant Grouper                       267       87        -      152      122
-Giant Kokopu                        743      240        -      474      474
-Giant Moray                         185       99        -      143      117
-Giant Oarfish                       227      223        -      528      528
-Giant Oceanic Manta Ray             305      250        -      505      272
-Giant Salmon Carp                  1171      866        -     5044     5044
-Giant Snakehead                      45       49        -      100       49
-Giant Squid                         307      304        -      515      515
+European Sea Sturgeon               276      674        -     1250     1024
+European Sprat                     1126        8        -       20       17
+Evermannella Balbo                 1177       56        -      134      134
+Fairy Basslet                       443       26        -       49       44
+Fangtooth Moray                     508       81        -      144      100
+Fantail Filefish                    411       34        -       49       49
+Fiddler Ray                         712      233        -      519      431
+Fire Eel                            222      322        -      529      529
+Fish #1000                         1000      255        -      923      565
+Flame Angelfish                     133       22        -       51       28
+Flathead Catfish                    208       24        -       53       25
+Florida Gar                         765      238        -      521      486
+Fluorescing Goatfish               1197      248        -      537      248
+Flying Fish                         184        9        -       49       14
+Fourhorned Sculpin                  215       23        -       45       38
+French Angelfish                     88       79        -      157      149
+French Grunt                        518       38        -       53       53
+Freshwater Angelfish               1129       29        -       49       36
+Freshwater Butterflyfish            221       27        -       51       40
+Freshwater Drum                     111       35        -       65       40
+Freshwater Goby                      43        8        -       17       10
+Freshwater Hatchetfish              188        3        -        6        4
+Freshwater Lionfish                 237      217        -      459      238
+Freshwater Moray                   1189      140        -      312      255
+Frilled Shark                       239      570        -     1278     1086
+Frontosa Cichlid                    620       68        -      151      126
+Gar                                  44       75        -      136      121
+Garish Hind                        1102      267        -      503      453
+Giant Barb                          192       86        -      148      122
+Giant Devil Ray                     745      371        -     2624     2127
+Giant Freshwater Stingray           206      250        -      539      284
+Giant Gourami                        95      153        -      303      239
+Giant Grouper                       267       87        -      152      119
+Giant Kokopu                        743      240        -      474      250
+Giant Moray                         185       72        -      143       72
+Giant Oarfish                       227      223        -      528      359
+Giant Oceanic Manta Ray             305      250        -      505      423
+Giant Salmon Carp                  1171      866        -     5044     2283
+Giant Snakehead                      45       49        -      100      100
+Giant Squid                         307      304        -      515      426
 Glasseye Snapper                    409        5        -        7        5
-Gloved Snailfish                   1117      163        -      398      361
-Goblin Shark                        254      257        -      538      257
-Gold Nugget Pleco                   605      273        -      536      433
-Gold-spotted Rabbitfish             708       22        -       44       24
-Goldcarp                             46      230        -      406      367
-Golden Arowana                       96       71        -      154      121
-Golden Cave Catfish                1169      395        -     4577     4366
-Golden Dorado                        41      279        -      462      353
-Golden Gar                         1198      369        -     2462     2462
-Golden Perch                        134      117        -      209      139
-Golden Pike                         719      354        -     4768     4431
-Golden Trevally                    1005       69        -      156      156
-Golden Trout                        150      223        -      537      298
-Goldentail Moray                    506      260        -      451      308
-Goldfish                            164       29        -       54       54
-Goldsilk Bream                      126       29        -       56       51
-Goliath Tigerfish                   135      251        -      524      524
-Gollumshark                         250       66        -      120       86
-Grammonus Yunokawai                1190      467        -     2538     1242
-Grass Carp                          600       35        -       48       42
-Grass Pickerel                      718      101        -      157      101
-Grayling                            132        8        -       17        9
-Graysby                             444       13        -       19       15
-Great White Shark                   259      762        -     1196      942
+Gloved Snailfish                   1117      163        -      398      331
+Goblin Shark                        254      228        -      538      228
+Gold Nugget Pleco                   605      273        -      536      304
+Gold-spotted Rabbitfish             708       22        -       44       23
+Goldcarp                             46      222        -      406      222
+Golden Arowana                       96       71        -      154       95
+Golden Cave Catfish                1169      395        -     4577     4020
+Golden Dorado                        41      247        -      462      247
+Golden Gar                         1198      369        -     2637     2637
+Golden Perch                        134      117        -      209      204
+Golden Pike                         719      354        -     4768     2837
+Golden Trevally                    1005       69        -      156       95
+Golden Trout                        150      223        -      537      475
+Goldentail Moray                    506      231        -      451      231
+Goldfish                            164       29        -       54       29
+Goldsilk Bream                      126       29        -       56       37
+Goliath Tigerfish                   135      251        -      524      312
+Gollumshark                         250       66        -      120      109
+Grammonus Yunokawai                1190      467        -     2538     1592
+Grass Carp                          600       35        -       48       48
+Grass Pickerel                      718      101        -      157      147
+Grayling                            132        8        -       19       19
+Graysby                             444       13        -       19       14
+Great White Shark                   259      762        -     1196      930
 Greater Blue-ringed Octopus        1139       22        -       52       52
-Green Arowana                       280       87        -      134      134
-Green Birdmouth Wrasse             1191       71        -      144      144
-Green Moray                         502      425        -      520      482
-Green Red Arowana                   281      239        -      511      465
-Green Sawfish                       136      230        -      512      230
-Grideye Fish                       1111      219        -      512      301
-Guachanche Barracuda                816      336        -      492      336
-Guapote                            1166      346        -      536      416
-Gulf Signal Blenny                 1145       28        -       41       37
-Guppy                               191        4        -        6        5
-Gyrodus                             309       25        -       43       34
-Gyrosteus                           335      224        -      503      503
-Haddock                             125       12        -       18       17
-Hairy Pufferfish                    235        8        -       20       14
-Halibut                             268      563        -     1263     1263
-Hammerhead Shark                     47      193        -      360      295
-Harlequin Bass                      519       25        -       52       47
-Helicoprion                         324      219        -      438      305
-Heller's Barracuda                  817       27        -       51       32
-Hogfish                             401       10        -       20       13
+Green Arowana                       280       87        -      134      122
+Green Birdmouth Wrasse             1191       71        -      144       84
+Green Moray                         502      282        -      520      282
+Green Red Arowana                   281      233        -      511      233
+Green Sawfish                       136      230        -      512      488
+Grideye Fish                       1111      219        -      512      305
+Guachanche Barracuda                816      336        -      492      419
+Guapote                            1166      346        -      536      450
+Gulf Signal Blenny                 1145       27        -       41       27
+Guppy                               191        3        -        6        3
+Gyrodus                             309       25        -       43       37
+Gyrosteus                           335      224        -      534      534
+Haddock                             125        9        -       18        9
+Hairy Pufferfish                    235        8        -       20       11
+Halibut                             268      563        -     1263     1230
+Hammerhead Shark                     47      193        -      360      312
+Harlequin Bass                      519       25        -       52       33
+Helicoprion                         324      219        -      465      465
+Heller's Barracuda                  817       27        -       51       31
+Hogfish                             401       10        -       20       18
 Honeycomb Cowfish                    74       33        -       51       51
-Horn Shark                          244       78        -      154      126
+Horn Shark                          244       78        -      154      115
 Horse Mackerel                       48        8        -       15       13
-Horseface Loach                     114       18        -       40       35
-Hound Needlefish                    722       70        -      158       70
-Hucho Taimen                        226      110        -      160      110
-Humpback Anglerfish                 176      239        -      462      400
-Humpback Batfish                    729       68        -      135      126
-Humphead Parrotfish                 269       68        -      153       83
-Hybrid Striped Bass                 530       99        -      194      117
-Hyneria                             323       29        -       52       49
-Indian Glass Fish                   727       14        -       19       14
-Indonesian Speckled Carpetshark    1137       22        -       50       24
-Inlecypris Jayarami                1113      478        -      945      541
-Ischnacanthus                      1157       66        -      153       66
-Isichthys Henryi                   1114      162        -      242      162
-Jack Dempsey                       1165       71        -      134       92
-Jaguar Guapote                     1167       65        -      146      107
-Japanese Eel                        529      139        -      245      157
-Jardini Arowana                     285      103        -      140      140
-Kaluga Sturgeon                      84      457        -      930      659
-Kitefin Shark                      1136       28        -       51       51
-Kuhli Loach                         220       78        -      156       78
-Lake Sturgeon                       137      253        -      456      415
-Lake Trout                          260       68        -      104      100
+Horseface Loach                     114       16        -       40       16
+Hound Needlefish                    722       70        -      158      126
+Hucho Taimen                        226      102        -      160      102
+Humpback Anglerfish                 176      239        -      462      320
+Humpback Batfish                    729       68        -      139      139
+Humphead Parrotfish                 269       65        -      153       65
+Hybrid Striped Bass                 530       99        -      194      146
+Hyneria                             323       29        -       52       52
+Indian Glass Fish                   727       14        -       19       15
+Indonesian Speckled Carpetshark    1137       22        -       50       35
+Inlecypris Jayarami                1113      478        -      963      963
+Ischnacanthus                      1157       66        -      153       94
+Isichthys Henryi                   1114      162        -      242      226
+Jack Dempsey                       1165       71        -      134       86
+Jaguar Guapote                     1167       65        -      146      146
+Japanese Eel                        529      139        -      272      272
+Jardini Arowana                     285      103        -      140      123
+Kaluga Sturgeon                      84      457        -      930      698
+Kitefin Shark                      1136       26        -       51       26
+Kuhli Loach                         220       68        -      156       68
+Lake Sturgeon                       137      253        -      456      331
+Lake Trout                          260       68        -      104       68
 Largemouth Bass                      18        3        -        5        5
-Largemouth Yellowfish               110       82        -      130       82
-Largetooth Sawfish                  616      294        -     1002      705
-Lavender Mbuna                     1112      455        -      763      468
-Leafscale Gulper Shark             1140       90        -      161      130
-Leafy Seadragon                     271      217        -      481      385
-Leedsichthys                        322      245        -      511      245
-Leerfish                             81       28        -       53       53
-Lemon Shark                         435       23        -       49       27
-Lemonpeel Angelfish                 737        3        -        5        5
-Leopard Moray                       505       87        -      159      158
-Lesser Weever                       124        3        -        6        4
-Lionfish                            173      247        -      507      247
-Lionhead Goldfish                   138      327        -      472      404
-Livingston's Cichlid                 94       19        -       29       27
-Long-finned Eel                     527       92        -      753      438
-Long-nosed Chimaera                 300      268        -      522      522
-Long-snouted Lancetfish             533      261        -     2429     1605
-Longfin Mako Shark                  258       85        -      123      123
-Longhorn Cowfish                    713       65        -      112      111
-Longnose Butterfly                  445       22        -       53       53
-Longnose Hawkfish                   755       24        -       36       32
-Longnose Sawshark                   724       23        -       54       54
-Longtail Tuna                      1108       23        -       54       48
-Macropoma                           321       67        -      111      105
-Mad Barb                            157       44        -      106       63
-Malawi Eye Biter                    725       25        -       48       48
-Mandarinfish                        180      244        -      476      266
-Marbled Headstander                  71        4        -        6        6
-Marbled Lungfish                    199       23        -       51       38
-Marcusenius Furcidens              1010      248        -      498      484
-Mariana Snailfish                  1184      595        -     1206     1138
-Marine Betta                        752       27        -       49       49
-Masked Angelfish                   1103      238        -      515      368
-Materpiscis                         320       31        -       54       39
+Largemouth Yellowfish               110       82        -      130      123
+Largetooth Sawfish                  616      294        -     1002      659
+Lavender Mbuna                     1112      336        -      763      336
+Leafscale Gulper Shark             1140       88        -      161       88
+Leafy Seadragon                     271      217        -      481      393
+Leedsichthys                        322      245        -      511      295
+Leerfish                             81       28        -       53       37
+Lemon Shark                         435       23        -       49       49
+Lemonpeel Angelfish                 737        3        -        5        4
+Leopard Moray                       505       87        -      159       88
+Lesser Weever                       124        3        -        7        7
+Lionfish                            173      247        -      507      410
+Lionhead Goldfish                   138      228        -      472      228
+Livingston's Cichlid                 94       19        -       29       28
+Long-finned Eel                     527       92        -      762      762
+Long-nosed Chimaera                 300      268        -      522      309
+Long-snouted Lancetfish             533      261        -     2429     1914
+Longfin Mako Shark                  258       69        -      123       69
+Longhorn Cowfish                    713       65        -      144      144
+Longnose Butterfly                  445       22        -       53       27
+Longnose Hawkfish                   755       24        -       37       37
+Longnose Sawshark                   724       23        -       54       48
+Longtail Tuna                      1108       23        -       54       41
+Macropoma                           321       67        -      141      141
+Mad Barb                            157       44        -      106       64
+Malawi Eye Biter                    725       25        -       48       46
+Mandarinfish                        180      244        -      476      339
+Marbled Headstander                  71        4        -        6        5
+Marbled Lungfish                    199       23        -       51       43
+Marcusenius Furcidens              1010      248        -      502      502
+Mariana Snailfish                  1184      595        -     1206     1190
+Marine Betta                        752       27        -       49       36
+Masked Angelfish                   1103      221        -      515      221
+Materpiscis                         320       28        -       54       28
 Mbu Pufferfish                      608        4        -        6        6
-Meadia Roseni                       702      286        -     2421     1670
-Megalodon                           325      245        -      527      466
-Megamouth Shark                     256      245        -      539      505
-Mekong Giant Catfish                177       81        -      140      136
-Mexican Hogfish                     450       25        -       54       54
-Midas Cichlid                       196       72        -      137      112
-Midnight Parrotfish                 426       82        -      155       82
-Midwater Eelpout                   1183      235        -      377      235
-Milk Shark                          436        9        -       20        9
-Milkfish                            723       25        -       53       30
-Minute Leatherjacket                447      297        -      437      389
-Mirror Carp                         525       47        -      255      114
-Moon Wrasse                         754       10        -       20       10
-Moorish Idol                        414       76        -      158      118
-Moythomasia                         336       14        -       19       17
-Mrigal Carp                         602       22        -       52       30
-Muraena Augusti                     272       75        -      148      118
-Murray Cod                          139       89        -      211      211
-Narrowhead Catshark                1175       83        -      159      133
-Nassau Grouper                       87       27        -       51       42
+Meadia Roseni                       702      286        -     2421     1994
+Megalodon                           325      245        -      527      432
+Megamouth Shark                     256      245        -      539      443
+Mekong Giant Catfish                177       81        -      160      160
+Mexican Hogfish                     450       25        -       54       41
+Midas Cichlid                       196       72        -      149      149
+Midnight Parrotfish                 426       82        -      155      142
+Midwater Eelpout                   1183      235        -      377      269
+Milk Shark                          436        9        -       20       14
+Milkfish                            723       25        -       53       29
+Minute Leatherjacket                447      263        -      437      263
+Mirror Carp                         525       47        -      255      216
+Moon Wrasse                         754       10        -       20       20
+Moorish Idol                        414       76        -      158      115
+Moythomasia                         336       13        -       19       13
+Mrigal Carp                         602       22        -       52       25
+Muraena Augusti                     272       75        -      158      158
+Murray Cod                          139       89        -      211      206
+Narrowhead Catshark                1175       83        -      162      162
+Nassau Grouper                       87       27        -       51       33
 Neon Tetra                          740        4        -        6        6
-Nile Perch                          107      147        -      230      196
-Nile Tilapia                        100        5        -       10        9
-North African Catfish                97       38        -       72       72
-Northern Lampfish                   753       87        -      159      110
-Nurse Shark                         247       65        -      154       89
-Occelate River Stingray             155       67        -      126      102
-Ocean Sunfish                        50       71        -      160      129
-Oceanic Whitetip Shark              431       85        -      137       98
-Ocellated Pufferfish                738       10        -       17       17
-Olive Flounder                       54        9        -       17       10
-Opah                                118       70        -      135       70
-Orange-Banded Pipefish              438      302        -      532      532
-Orange-spotted Snakehead            716       80        -      155      155
-Orangespotted Soapfish             1101      229        -      513      409
-Orangespotted Sunfish                65       78        -      137      125
-Oriental Sweetlips                  734        8        -       19       19
-Ornate Butterflyfish                415        8        -       19       17
-Ornate Ghost Pipefish               748       94        -      141       94
-Orthacanthus                        337      278        -      520      339
-Oscar                               140       90        -      157      157
-Osteolepis                          316       74        -      149       86
-Pacific Barracuda                   815       67        -      123      123
-Pacific Bluefin Tuna                802      295        -      519      404
-Pacuma Toadfish                      80       71        -      133      131
-Paddlefish                          172      245        -      518      392
-Paint-Spotted Moray                 509       76        -      124       94
-Painted Comber                      141        8        -       19        8
-Painted electric ray               1176       35        -       53       53
-Pale Chub                            55        8        -       13        9
-Palometa                            427       25        -       49       28
-Pangio Mariarum                    1118       32        -       54       32
-Panther Grouper                     721      104        -      161      147
-Parachaenichthys charcoti          1133      597        -     1085      597
-Paroon Shark                        230      240        -      498      361
-Parrot Cichlid                     1164       70        -      144      124
-Payara                              142      218        -      477      313
-Peacock Bass                        109       28        -       53       36
-Peacock Flounder                    422       88        -      158       88
-Pearl Danio                         742        3        -        6        5
-Pearly Razorfish                     91        8        -       20       12
-Peled                              1128       22        -       46       22
-Pelican Barracuda                   807       28        -       52       28
-Pelican Eel                         701      478        -     1037     1037
-Pennant Coralfish                   449       26        -       45       41
-Peppermint Angelfish               1104      320        -      533      498
-Persian Carpet Sole                 759       71        -      155      133
-Persian Sturgeon                    273      286        -      619      619
-Phantom Bannerfish                  430        3        -        7        3
-Pharyngolepis                       338       10        -       19       16
-Picasso Triggerfish                 417       31        -       53       33
-Pickhandle Barracuda                818      102        -      288      279
-Pictus Catfish                     1170       29        -       53       53
-Pikaia                              339       24        -       51       51
-Pike                                 63       83        -      156       83
-Pike Cichlid                         72        3        -        7        7
-Pineapplefish                       751       79        -      156       79
-Pink Frogfish                       750      243        -      379      243
-Pink Salmon                         143      104        -      161      104
-Pinktail Triggerfish                419       32        -       49       49
-Piranha                              14       66        -      154      136
-Piraya                             1013       77        -     1353     1353
-Piraíba Catfish                     607      276        -      533      474
-Platinum Golden Arowana             284      216        -      530      514
-Platysomus                          318        9        -       18        9
-Pond Smelt                           56       22        -       53       50
-Porkfish                            522       36        -       47       36
-Potter's Angelfish                  711       79        -      161      157
-Prickly Shark                       242       71        -      130      101
-Pteraspis                           317      227        -      528      528
-Puffer Fish                          57        3        -        7        4
-Pumpkinseed Sunfish                 214       10        -       19       10
-Queen Angelfish                      85       26        -       46       31
-Queen Parrotfish                    405       23        -       53       26
-Queen Triggerfish                   274       27        -       40       39
-Rainbow Darter                      198        9        -       19        9
-Rainbow Parrotfish                  175       65        -      132       90
-Rainbow Runner                       77       68        -      129       96
-Rainbow Trout                        58        9        -       20       15
-Rainbowfish                         229       77        -      148       94
-Razorback Sucker                   1119      265        -      402      266
-Red Bellied Pacu                    287       71        -      157      157
-Red Indianfish                      731       72        -      157       72
-Red Irish lord                     1146       23        -       43       34
-Red Phantom Tetra                  1011       30        -       54       52
-Red Rainbowfish                    1192      219        -      514      256
-Red Scorpionfish                    169      325        -      487      373
-Red Snapper                          59       11        -       18       15
-Red Wolf Fish                      1180       80        -      162      103
-Red-lipped batfish                  437      245        -      536      502
-Red-striped Goby                    762        3        -        6        3
-Red-Striped Rasbora                 216      100        -      160      120
-Red-Tail Golden Arowana             277      236        -      461      416
-Redfin Pickerel                     717       68        -      155       83
-Redhead Cichlid                    1168       26        -       43       29
-Redtail Catfish                     455       28        -       48       38
-RibbonEel                           304       88        -      147      113
-Ripsaw Catfish                      202       28        -       52       52
-Risso's Smooth-head                1173      214        -     1897     1307
-Rock Bass                           179        9        -       20       12
-Rock Beauty                         423       25        -       54       30
-Roosterfish                         456       34        -       51       34
-Ruby Seadragon                     1131      251        -     2669     1304
-Rusty Parrotfish                    746       84        -      162       84
-Sailfish                            144      623        -     1210      931
-Sailray                             159       22        -       50       50
-Salpa Maggiore                      517      244        -    35240    33912
-Sand Diver                          521       72        -      127       73
-Sand Tilefish                       407        3        -        5        5
-Sandbar Shark                       432       11        -       19       14
-Sarcastic Fringehead                706       71        -      150      150
+Nile Perch                          107      147        -      238      238
+Nile Tilapia                        100        5        -       10        7
+North African Catfish                97       38        -       76       76
+Northern Lampfish                   753       87        -      159      137
+Nurse Shark                         247       65        -      154      108
+Occelate River Stingray             155       67        -      126      126
+Ocean Sunfish                        50       66        -      160       66
+Oceanic Whitetip Shark              431       71        -      137       71
+Ocellated Pufferfish                738       10        -       17       16
+Olive Flounder                       54        9        -       18       18
+Opah                                118       70        -      135      114
+Orange-Banded Pipefish              438      278        -      532      278
+Orange-spotted Snakehead            716       76        -      155       76
+Orangespotted Soapfish             1101      229        -      513      355
+Orangespotted Sunfish                65       78        -      149      149
+Oriental Sweetlips                  734        8        -       19       16
+Ornate Butterflyfish                415        8        -       19       10
+Ornate Ghost Pipefish               748       94        -      141      125
+Orthacanthus                        337      278        -      520      364
+Oscar                               140       90        -      157       95
+Osteolepis                          316       74        -      149      110
+Pacific Barracuda                   815       67        -      123      113
+Pacific Bluefin Tuna                802      295        -      519      421
+Pacuma Toadfish                      80       71        -      133       93
+Paddlefish                          172      245        -      518      311
+Paint-Spotted Moray                 509       76        -      124      110
+Painted Comber                      141        8        -       19       15
+Painted electric ray               1176       35        -       53       36
+Pale Chub                            55        6        -       13        6
+Palometa                            427       25        -       49       38
+Pangio Mariarum                    1118       32        -       54       39
+Panther Grouper                     721       86        -      161       86
+Parachaenichthys charcoti          1133      597        -     1085     1019
+Paroon Shark                        230      240        -      498      398
+Parrot Cichlid                     1164       70        -      155      155
+Payara                              142      218        -      488      488
+Peacock Bass                        109       28        -       53       43
+Peacock Flounder                    422       88        -      158      120
+Pearl Danio                         742        3        -        6        4
+Pearly Razorfish                     91        8        -       20       13
+Peled                              1128       22        -       46       37
+Pelican Barracuda                   807       28        -       53       53
+Pelican Eel                         701      478        -     1037      953
+Pennant Coralfish                   449       26        -       45       28
+Peppermint Angelfish               1104      320        -      533      467
+Persian Carpet Sole                 759       71        -      155      140
+Persian Sturgeon                    273      286        -      619      319
+Phantom Bannerfish                  430        3        -        7        6
+Pharyngolepis                       338       10        -       19       15
+Picasso Triggerfish                 417       31        -       53       44
+Pickhandle Barracuda                818      102        -      292      292
+Pictus Catfish                     1170       29        -       53       33
+Pikaia                              339       24        -       51       24
+Pike                                 63       83        -      156      156
+Pike Cichlid                         72        3        -        7        3
+Pineapplefish                       751       79        -      156      118
+Pink Frogfish                       750      243        -      379      343
+Pink Salmon                         143       90        -      161       90
+Pinktail Triggerfish                419       32        -       49       32
+Piranha                              14       66        -      154      111
+Piraya                             1013       77        -     1353     1350
+Piraíba Catfish                     607      224        -      533      224
+Platinum Golden Arowana             284      216        -      530      418
+Platysomus                          318        9        -       19       19
+Pond Smelt                           56       22        -       53       25
+Porkfish                            522       24        -       47       24
+Potter's Angelfish                  711       74        -      161       74
+Prickly Shark                       242       71        -      149      149
+Pteraspis                           317      227        -      528      421
+Puffer Fish                          57        3        -        7        5
+Pumpkinseed Sunfish                 214       10        -       19       16
+Queen Angelfish                      85       26        -       47       47
+Queen Parrotfish                    405       23        -       53       43
+Queen Triggerfish                   274       27        -       40       37
+Rainbow Darter                      198        9        -       19       12
+Rainbow Parrotfish                  175       65        -      132       97
+Rainbow Runner                       77       68        -      129      124
+Rainbow Trout                        58        9        -       20       12
+Rainbowfish                         229       77        -      148       78
+Razorback Sucker                   1119      265        -      530      530
+Red Bellied Pacu                    287       71        -      157      105
+Red Indianfish                      731       72        -      157      125
+Red Irish lord                     1146       23        -       48       48
+Red Phantom Tetra                  1011       30        -       54       38
+Red Rainbowfish                    1192      219        -      514      443
+Red Scorpionfish                    169      325        -      487      330
+Red Snapper                          59       11        -       18       11
+Red Wolf Fish                      1180       80        -      162       90
+Red-lipped batfish                  437      245        -      536      259
+Red-striped Goby                    762        3        -        6        5
+Red-Striped Rasbora                 216      100        -      160      130
+Red-Tail Golden Arowana             277      236        -      461      256
+Redfin Pickerel                     717       68        -      155       96
+Redhead Cichlid                    1168       26        -       52       52
+Redtail Catfish                     455       28        -       48       28
+RibbonEel                           304       88        -      147       88
+Ripsaw Catfish                      202       28        -       52       34
+Risso's Smooth-head                1173      214        -     1897     1674
+Rock Bass                           179        9        -       20        9
+Rock Beauty                         423       25        -       54       47
+Roosterfish                         456       34        -       51       43
+Ruby Seadragon                     1131      251        -     2669     1133
+Rusty Parrotfish                    746       67        -      162       67
+Sailfish                            144      623        -     1210     1144
+Sailray                             159       22        -       50       28
+Salpa Maggiore                      517      244        -    35694    35694
+Sand Diver                          521       72        -      127      109
+Sand Tilefish                       407        3        -        5        4
+Sandbar Shark                       432       11        -       19       11
+Sarcastic Fringehead                706       71        -      150      122
 Sardinella                           83        3        -        5        3
-Sargassum Triggerfish                90       22        -       53       53
-Satanoperca                         741        9        -       19       19
-Saurichthys                         340      288        -      490      441
-Sawback Angelshark                 1138      390        -      487      464
-Schoolmaster Snapper                520       30        -       50       33
+Sargassum Triggerfish                90       22        -       54       54
+Satanoperca                         741        9        -       19       10
+Saurichthys                         340      288        -      490      313
+Sawback Angelshark                 1138      322        -      487      322
+Schoolmaster Snapper                520       30        -       50       38
 Scrawled Filefish                   302       25        -       53       31
-Sea Bass                             61        3        -        6        3
-Semionotus                          341       79        -      162       79
-Senegal Bichir                      606       71        -    14771    12555
-Sergeant Major                       73       11        -       19       19
-Shark                                62      218        -      361      218
-Sharpfin Barracuda                  806        8        -       19       12
-Sharpnose Sevengill Shark           238       26        -       54       26
-Shortdorsal Cutthroat Eel          1188      708        -    10608     8024
-Shortnose Sturgeon                  764      218        -      401      271
-Siamese Fighting Fish               233       26        -       48       30
-Siamese Tigerfish                   158       39        -       78       54
-Siberian Sturgeon                   763      247        -     2697     1104
-Silver Arowana                      231      248        -      533      417
-Silver Carp                         263      247        -      433      343
-Silver Scabbardfish                 119       67        -      156      113
-Sleepy Cod                          145       38        -       75       38
-Smallmouth Bass                     181       11        -       20       11
-Smalltooth Sawfish                 1001      297        -      955      547
-Smooth Trunkfish                    174       10        -       16       11
-Smoothtail Mobula                  1186      291        -     2188     1696
-Snowflake Moray                     501       32        -       52       48
-Sockeye Salmon                      146       85        -      133       98
-South American Lungfish             264       65        -      136      135
-Southern Bluefin Tuna              1106      229        -      526      340
-Spanish Hogfish                     404       10        -       18       16
-Spearfish Remora                    301       12        -       20       14
-Spikefin Goby                       814        9        -       19       13
-Spinner Shark                      1134       66        -      142       96
-Spot-tail Shark                     433       67        -      137      104
-Spotted Bass                        182       11        -       17       17
-Spotted Eagle Ray                   424      248        -      487      248
-Spotted Gar                         810      306        -      492      386
-Spotted Handfish                    270      235        -      483      235
-Spotted Moray                       503       79        -      158      104
-Spotted Pike-characin               813       25        -       39       25
-Spotted Sicklefish                 1003        9        -       20       17
-Spotted Sorubim                      68       33        -       42       33
+Sea Bass                             61        3        -        6        5
+Semionotus                          341       79        -      162      109
+Senegal Bichir                      606       71        -    14771     7870
+Sergeant Major                       73       10        -       19       10
+Shark                                62      218        -      361      297
+Sharpfin Barracuda                  806        8        -       19       16
+Sharpnose Sevengill Shark           238       23        -       54       23
+Shortdorsal Cutthroat Eel          1188      708        -    10608     6769
+Shortnose Sturgeon                  764      218        -      412      412
+Siamese Fighting Fish               233       26        -       48       45
+Siamese Tigerfish                   158       39        -       78       46
+Siberian Sturgeon                   763      247        -     2697     1877
+Silver Arowana                      231      248        -      533      392
+Silver Carp                         263      247        -      433      413
+Silver Scabbardfish                 119       67        -      156      137
+Sleepy Cod                          145       38        -       75       42
+Smallmouth Bass                     181       11        -       20       16
+Smalltooth Sawfish                 1001      297        -      955      649
+Smooth Trunkfish                    174       10        -       16       13
+Smoothtail Mobula                  1186      291        -     2188     1485
+Snowflake Moray                     501       32        -       52       36
+Sockeye Salmon                      146       85        -      157      157
+South American Lungfish             264       65        -      136      103
+Southern Bluefin Tuna              1106      229        -      526      327
+Spanish Hogfish                     404       10        -       18       10
+Spearfish Remora                    301       12        -       20       12
+Spikefin Goby                       814        9        -       19       12
+Spinner Shark                      1134       66        -      142      115
+Spot-tail Shark                     433       67        -      139      139
+Spotted Bass                        182       11        -       17       16
+Spotted Eagle Ray                   424      248        -      487      404
+Spotted Gar                         810      306        -      527      527
+Spotted Handfish                    270      235        -      483      329
+Spotted Moray                       503       79        -      158      136
+Spotted Pike-characin               813       25        -       44       44
+Spotted Sicklefish                 1003        9        -       20       10
+Spotted Sorubim                      68       31        -       42       31
 Spotted Tiger Shovelnose Catfish   1181       72        -      145      145
-Spotted Wobbegong                   245       27        -       53       41
-Stareater                           705      259        -      465      272
-Starry Sturgeon                     275      237        -      487      487
-Stethacanthus                       342      321        -      526      486
-Stone Loach                        1153        9        -       17        9
-Striped Bass                        532       11        -       23       21
-Striped Headstander                 217       15        -       20       18
-Striped Marlin                      804      110        -     1384      981
-Suckermouth Catfish                 171       89        -      144      144
-Sulawesi Coelacanth                1200      512        -     2561     2046
-Sunbleak                           1151       12        -       17       12
-Swordfish                           308      216        -      531      252
-Tadpole Snailfish                  1182      881        -    10892    10001
-Tailspot Ctenopoma                  147       33        -       75       66
-Tambaqui                            148       47        -       78       69
-Tarpon Atlantic                      76      184        -      346      346
-Taylor's Inflator Filefish         1187       23        -       53       49
-Tench                                66       22        -       40       23
-Texas Cichlid                       207       13        -       20       14
-Thelodus                            315        9        -       20       19
-Thicklip Grey Mullet                120        9        -       17       17
-Three-spined Stickleback           1130       33        -       63       33
-Thresher Shark                      257      278        -      507      507
-Tiger Grouper                       442       31        -       48       31
-Tiger Muskellunge                   204       82        -      162      127
-Tiger Shark                         253      601        -     1096      887
-Tiger Trout                         152      221        -      539      539
-Tire Track Eel                      621       85        -      160       85
-Titan Triggerfish                   428       22        -       45       36
-Titanichthys                        314      248        -      534      366
-Tomato Clownfish                    709       28        -       52       41
-Tope Shark                          122       33        -       48       48
-Treefish                            303       28        -       49       41
-Trumpetfish                         402       76        -      141      141
-Twin-spot Goby                     1148       78        -      149      149
-Unicorn Crestfish                  1178      225        -     1935     1935
-Vandellia                           203       85        -      158       85
-Vimba Bream                        1152       22        -       51       24
-Viper Moray                         514      236        -      527      500
-Walleye                             108       32        -       66       40
-Weedy Seadragon                     726      340        -      508      495
-Weever Fish                         149       24        -       53       46
-Wels Catfish                         32      121        -      167      121
-Wenchman                             89       22        -       48       48
-Whale Shark                         248      334        -      442      341
-White Bass                          531        3        -        6        6
-White Crappie                       618        8        -       16       15
-White Marlin                        805       85        -      159      107
-White Sturgeon                      225      298        -      466      298
-White-Eyed Moray                    516       10        -       16       13
-White-Spotted Damsel                448       27        -       51       47
-White-spotted Puffer                707       22        -       53       49
-Whitebar Eelpout                   1115      172        -      400      400
-Whitebarred Catfish                 219       27        -       51       44
-Whitemouth Moray                    510       10        -       20       12
-Whitespotted boxfish                451       79        -      149      127
-Winghead Shark                     1007      307        -     1061      503
-Wrestling Halfbeak                  612       11        -       18       11
-Xenacanthus                         343       86        -      158       86
-Xiphactinus                         313       71        -      157      136
-Yangtze Sturgeon                    758      335        -     5196     3475
-Yellow Boxfish                      756      101        -      157      101
+Spotted Wobbegong                   245       27        -       53       33
+Stareater                           705      259        -      465      421
+Starry Sturgeon                     275      237        -      487      425
+Stethacanthus                       342      321        -      537      537
+Stone Loach                        1153        9        -       17       12
+Striped Bass                        532       11        -       24       24
+Striped Headstander                 217       11        -       20       11
+Striped Marlin                      804      110        -     1384     1078
+Suckermouth Catfish                 171       69        -      144       69
+Sulawesi Coelacanth                1200      512        -     2561     1389
+Sunbleak                           1151       10        -       17       10
+Swordfish                           308      216        -      531      530
+Tadpole Snailfish                  1182      881        -    10892     7846
+Tailspot Ctenopoma                  147       33        -       75       62
+Tambaqui                            148       47        -       78       57
+Tarpon Atlantic                      76      184        -      346      241
+Taylor's Inflator Filefish         1187       23        -       53       47
+Tench                                66       22        -       40       28
+Texas Cichlid                       207       13        -       20       16
+Thelodus                            315        9        -       20        9
+Thicklip Grey Mullet                120        9        -       17       15
+Three-spined Stickleback           1130       29        -       63       29
+Thresher Shark                      257      278        -      507      360
+Tiger Grouper                       442       31        -       48       35
+Tiger Muskellunge                   204       82        -      162      113
+Tiger Shark                         253      601        -     1096      804
+Tiger Trout                         152      221        -      539      430
+Tire Track Eel                      621       85        -      160      102
+Titan Triggerfish                   428       22        -       49       49
+Titanichthys                        314      248        -      534      368
+Tomato Clownfish                    709       28        -       52       50
+Tope Shark                          122       33        -       49       49
+Treefish                            303       28        -       49       40
+Trumpetfish                         402       76        -      141       86
+Twin-spot Goby                     1148       78        -      149      117
+Unicorn Crestfish                  1178      225        -     1960     1960
+Vandellia                           203       85        -      158      129
+Vimba Bream                        1152       22        -       51       33
+Viper Moray                         514      236        -      527      358
+Walleye                             108       32        -       66       44
+Weedy Seadragon                     726      340        -      508      458
+Weever Fish                         149       24        -       53       34
+Wels Catfish                         32       81        -      167       81
+Wenchman                             89       22        -       48       33
+Whale Shark                         248      334        -      442      384
+White Bass                          531        3        -        6        4
+White Crappie                       618        8        -       16       11
+White Marlin                        805       83        -      159       83
+White Sturgeon                      225      298        -      466      326
+White-Eyed Moray                    516       10        -       16       16
+White-Spotted Damsel                448       27        -       51       39
+White-spotted Puffer                707       22        -       53       34
+Whitebar Eelpout                   1115      172        -      400      180
+Whitebarred Catfish                 219       27        -       51       37
+Whitemouth Moray                    510       10        -       20       15
+Whitespotted boxfish                451       79        -      149       88
+Winghead Shark                     1007      307        -     1061      704
+Wrestling Halfbeak                  612       11        -       19       19
+Xenacanthus                         343       86        -      158      115
+Xiphactinus                         313       71        -      157      129
+Yangtze Sturgeon                    758      335        -     5196     3770
+Yellow Boxfish                      756      101        -      157      148
 Yellow Perch                         51        4        -        7        4
-Yellow Tang                         410       22        -       51       47
-Yellow-mouth Moray                  507        3        -        7        3
-Yellow-Tail Arowana                 282      230        -      526      250
-Yellowfin Tuna                      800       28        -       50       48
-Yellowhead Moray                    515       24        -       50       46
-Yellowhead Wrasse                   408       10        -       19       19
-Yellowmargin Moray                  504       12        -       18       17
-Yellowtail Barracuda                808       40        -       50       48
-Yellowtail Wrasse                   418       12        -       18       16
-Zander                              166      106        -      160      118
-Zebra Moray                         500       25        -       45       38
-Zebra Pleco                         610       29        -       46       37
-Zebra Shark                         246       78        -      128      128
-Zingel Streber                      213        9        -       19        9
+Yellow Tang                         410       22        -       51       22
+Yellow-mouth Moray                  507        3        -        7        6
+Yellow-Tail Arowana                 282      230        -      526      517
+Yellowfin Tuna                      800       25        -       50       25
+Yellowhead Moray                    515       24        -       50       40
+Yellowhead Wrasse                   408       10        -       19       15
+Yellowmargin Moray                  504       12        -       18       14
+Yellowtail Barracuda                808       40        -       50       43
+Yellowtail Wrasse                   418       12        -       19       19
+Zander                              166      106        -      160      125
+Zebra Moray                         500       25        -       53       53
+Zebra Pleco                         610       29        -       46       30
+Zebra Shark                         246       78        -      128      116
+Zingel Streber                      213        9        -       19       17
