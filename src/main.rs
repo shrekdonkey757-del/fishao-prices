@@ -13,7 +13,7 @@ use std::{
 
 use anyhow::{anyhow, bail, Context, Result};
 
-use chrono::Local;
+use chrono::Utc;
 
 use regex::Regex;
 
@@ -550,7 +550,7 @@ fn refresh_info(client: &Client) -> Result<()> {
 
     }
 
-    info.updated = Local::now().format("%Y-%m-%d").to_string();
+    info.updated = Utc::now().format("%Y-%m-%d").to_string();
 
     save_json(INFO_FILE, &info)?;
 
@@ -568,7 +568,7 @@ fn refresh_info_if_needed(client: &Client, prices: &[(u32, f64, f64)]) -> Result
 
     let info: InfoStore = load_json(INFO_FILE);
 
-    let today = Local::now().date_naive();
+    let today = Utc::now().date_naive();
 
     let age_days = chrono::NaiveDate::parse_from_str(&info.updated, "%Y-%m-%d")
 
@@ -756,7 +756,7 @@ fn run_update(text: &str) -> Result<usize> {
 
 
 
-    let today = Local::now().format("%Y-%m-%d").to_string();
+    let today = Utc::now().format("%Y-%m-%d").to_string();
 
     let mut store = load_store();
 
@@ -908,7 +908,7 @@ fn main() {
 
     loop {
 
-        let today = Local::now().format("%Y-%m-%d").to_string();
+        let today = Utc::now().format("%Y-%m-%d").to_string();
 
         if force || load_store().last_fetch != today {
 
